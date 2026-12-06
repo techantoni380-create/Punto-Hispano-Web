@@ -1,0 +1,329 @@
+{
+  "gestoria": {
+    "title": "Gestoría y asesoría",
+    "eyebrow": "Gestiones, con claridad",
+    "headline": "Tus gestiones en Suiza, más claras.",
+    "intro": "Cuéntanos qué necesitas. Te ayudamos a ordenar tu situación y a entender los siguientes pasos, en tu idioma.",
+    "image": "service-gestoria.jpg",
+    "cards": [
+      {
+        "title": "Trámites administrativos",
+        "description": "Orientación para entender una comunicación, preparar una solicitud o saber por dónde empezar.",
+        "image": "service-gestoria.jpg",
+        "topic": "Trámites administrativos"
+      },
+      {
+        "title": "Declaración de impuestos",
+        "description": "Consulta qué documentación necesitas preparar y qué apoyo puede encajar con tu situación.",
+        "image": "service-legal.jpg",
+        "topic": "Declaración de impuestos"
+      },
+      {
+        "title": "Documentación y formularios",
+        "description": "Revisa los requisitos de tu gestión y organiza los documentos antes de dar el siguiente paso.",
+        "image": "service-gestoria.jpg",
+        "topic": "Documentación y formularios"
+      },
+      {
+        "title": "Currículum y empleo",
+        "description": "Presenta tu experiencia con claridad y consulta cómo preparar tu candidatura para el mercado suizo.",
+        "image": "service-digital.jpg",
+        "topic": "Currículum y empleo"
+      },
+      {
+        "title": "Llegada a Suiza",
+        "description": "Pon en orden tus primeras dudas sobre instalación, documentación y servicios cotidianos.",
+        "image": "family.jpg",
+        "topic": "Llegada a Suiza"
+      },
+      {
+        "title": "Gestiones para empresas",
+        "description": "Cuéntanos qué tareas administrativas necesita tu negocio y revisamos cómo acompañarte.",
+        "image": "service-empresas.jpg",
+        "topic": "Gestiones para empresas"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cuéntanos tu caso",
+        "description": "Explica la gestión, el plazo y las dudas que necesitas resolver."
+      },
+      {
+        "title": "Revisamos lo que necesitas",
+        "description": "Identificamos la información y la documentación relevante."
+      },
+      {
+        "title": "Aclaramos los siguientes pasos",
+        "description": "Conoce el alcance de la ayuda y el presupuesto antes de decidir."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué documentación necesito?",
+        "answer": "Depende de la gestión. En la primera consulta basta con explicar tu situación y los plazos. Evita enviar documentos sensibles hasta que se confirme qué hace falta y cómo compartirlos."
+      },
+      {
+        "question": "¿Cómo se prepara el presupuesto?",
+        "answer": "Primero se revisan tu solicitud y la documentación necesaria. El alcance, el importe y las condiciones se concretan antes de iniciar un servicio."
+      },
+      {
+        "question": "¿Puedo consultar si todavía estoy fuera de Suiza?",
+        "answer": "Puedes explicar dónde te encuentras y qué estás preparando. El equipo te indicará qué orientación puede ofrecerte y qué gestiones requieren una actuación presencial."
+      }
+    ]
+  },
+  "seguros": {
+    "title": "Seguros y pensiones",
+    "eyebrow": "Tu tranquilidad, bien informada",
+    "headline": "Protege lo que más importa.",
+    "intro": "Orientación sobre seguros y previsión en Suiza. Entiende tus opciones y plantea tus dudas, en tu idioma.",
+    "image": "hero-seguros.jpg",
+    "cards": [
+      {
+        "title": "Salud",
+        "description": "Aclara tus dudas sobre las opciones de cobertura y los aspectos que debes revisar antes de elegir.",
+        "image": "insurance-health.jpg",
+        "topic": "Seguro de salud"
+      },
+      {
+        "title": "Hogar",
+        "description": "Consulta las alternativas para proteger tus pertenencias y las necesidades de tu vivienda.",
+        "image": "insurance-home.jpg",
+        "topic": "Seguro de hogar"
+      },
+      {
+        "title": "Responsabilidad civil",
+        "description": "Infórmate sobre las coberturas y exclusiones que conviene conocer en tu vida cotidiana.",
+        "image": "insurance-civil.jpg",
+        "topic": "Responsabilidad civil"
+      },
+      {
+        "title": "Vehículos",
+        "description": "Explora qué aspectos valorar según tu vehículo, su uso y la protección que buscas.",
+        "image": "insurance-car.jpg",
+        "topic": "Seguro de vehículos"
+      },
+      {
+        "title": "Vida",
+        "description": "Plantea tus objetivos de protección familiar y consulta qué opciones pueden ajustarse a ellos.",
+        "image": "insurance-life.jpg",
+        "topic": "Seguro de vida"
+      },
+      {
+        "title": "Pensiones y previsión",
+        "description": "Ordena tus preguntas sobre previsión y conoce los puntos que requieren una revisión personal.",
+        "image": "insurance-pension.jpg",
+        "topic": "Pensiones y previsión"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cuéntanos tus necesidades",
+        "description": "Comparte qué quieres proteger y qué dudas tienes."
+      },
+      {
+        "title": "Revisamos las opciones",
+        "description": "Ponemos el foco en los aspectos relevantes para tu situación."
+      },
+      {
+        "title": "Resolvemos tus dudas",
+        "description": "Revisa coberturas y condiciones antes de tomar una decisión."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Puedo consultar varias opciones?",
+        "answer": "Sí. Indica los seguros o temas de previsión sobre los que quieres informarte. La consulta permite concretar qué información necesitas revisar en cada caso."
+      },
+      {
+        "question": "¿Qué información debo preparar?",
+        "answer": "Empieza por indicar el tipo de seguro y el motivo de la consulta. No incluyas datos médicos ni documentos sensibles en este formulario; se acordará un canal adecuado si son necesarios."
+      },
+      {
+        "question": "¿Enviar una consulta supone contratar un seguro?",
+        "answer": "No. La consulta sirve para solicitar información. Cualquier contratación requiere revisar y aceptar las condiciones y la documentación correspondiente."
+      }
+    ]
+  },
+  "idiomas": {
+    "title": "Cursos de idiomas",
+    "eyebrow": "Más confianza en tu día a día",
+    "headline": "Abre nuevas puertas con el alemán.",
+    "intro": "Da el siguiente paso para tu vida y tu trabajo en Suiza. Cuéntanos tu nivel, tus objetivos y cuándo puedes dedicar tiempo a aprender.",
+    "image": "hero-idiomas.jpg",
+    "cards": [
+      {
+        "title": "Estoy empezando",
+        "description": "Da tus primeros pasos y familiarízate con expresiones útiles para situaciones cotidianas.",
+        "image": "idiomas-inicial.jpg",
+        "topic": "Alemán inicial"
+      },
+      {
+        "title": "Quiero ganar confianza",
+        "description": "Consulta opciones para practicar conversación y expresarte con mayor soltura.",
+        "image": "idiomas-conversacion.jpg",
+        "topic": "Conversación en alemán"
+      },
+      {
+        "title": "Alemán para el trabajo",
+        "description": "Orienta tu aprendizaje hacia las situaciones y el vocabulario de tu entorno profesional.",
+        "image": "idiomas-trabajo.jpg",
+        "topic": "Alemán para el trabajo"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Encuentra tu punto de partida",
+        "description": "Indica qué has estudiado y en qué situaciones utilizas el idioma."
+      },
+      {
+        "title": "Practica lo que necesitas",
+        "description": "Define objetivos relacionados con tu vida y tu trabajo."
+      },
+      {
+        "title": "Avanza a tu ritmo",
+        "description": "Consulta las opciones que encajan con tu disponibilidad."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo sé cuál es mi nivel?",
+        "answer": "Si no lo conoces, selecciona la opción correspondiente y explica tu experiencia con el alemán. El equipo te indicará cómo orientar tu elección."
+      },
+      {
+        "question": "¿Dónde consulto horarios y precios?",
+        "answer": "Envía tus preferencias de nivel, modalidad y disponibilidad. Los horarios, importes y plazas se confirman antes de realizar una inscripción."
+      },
+      {
+        "question": "¿Puedo indicar una modalidad preferida?",
+        "answer": "Sí. Puedes expresar tu preferencia por clases presenciales u online. La modalidad y la oferta disponible deben confirmarse con el equipo."
+      }
+    ]
+  },
+  "movilidad": {
+    "title": "Movilidad y taller",
+    "eyebrow": "En marcha, con tranquilidad",
+    "headline": "Muévete con tranquilidad en Suiza.",
+    "intro": "Alquiler de vehículos y atención para tu coche. Consulta las opciones para tus desplazamientos o cuéntanos qué necesita tu vehículo.",
+    "image": "hero-movilidad.jpg",
+    "cards": [
+      {
+        "title": "Alquiler de vehículos",
+        "description": "Indica qué vehículo necesitas y las fechas de tu desplazamiento para consultar disponibilidad y condiciones.",
+        "image": "movilidad-alquiler.jpg",
+        "topic": "Alquiler de vehículos"
+      },
+      {
+        "title": "Taller y mantenimiento",
+        "description": "Explica el motivo de la visita y propone una fecha. El equipo confirmará la atención y los detalles.",
+        "image": "movilidad-taller.jpg",
+        "topic": "Taller y mantenimiento"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Envía tu consulta",
+        "description": "Incluye el tipo de vehículo o servicio y las fechas que necesitas."
+      },
+      {
+        "title": "Recibe las opciones",
+        "description": "Consulta disponibilidad, alcance y condiciones del servicio."
+      },
+      {
+        "title": "Confirma los detalles",
+        "description": "Acuerda la reserva o la cita directamente con el equipo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué necesito para alquilar?",
+        "answer": "Los requisitos dependen del vehículo y las condiciones del alquiler. Consulta la documentación, el permiso de conducir, la fianza y las coberturas antes de confirmar."
+      },
+      {
+        "question": "¿Cómo confirmo mi cita?",
+        "answer": "La fecha del formulario es una preferencia. La cita queda pendiente hasta recibir la confirmación del equipo, con el horario y los detalles de la visita."
+      },
+      {
+        "question": "¿Puedo conocer el precio antes de reservar?",
+        "answer": "Sí. Pide el presupuesto y las condiciones para las fechas o el servicio que necesitas. El envío del formulario no realiza una reserva ni un cobro."
+      }
+    ]
+  },
+  "digital": {
+    "title": "Soluciones digitales",
+    "eyebrow": "Tu negocio, conectado",
+    "headline": "Haz crecer tu negocio en digital.",
+    "intro": "Web, herramientas y comunicación para tu empresa. Empezamos por entender lo que necesitas y dar forma a un proyecto con objetivos claros.",
+    "image": "hero-digital.jpg",
+    "cards": [
+      {
+        "title": "Diseño web",
+        "description": "Una presencia digital que explique tus servicios, refleje tu marca y facilite el contacto desde cualquier pantalla.",
+        "image": "digital-web.jpg",
+        "topic": "Diseño web"
+      },
+      {
+        "title": "Tiendas online",
+        "description": "Organiza tu catálogo y define cómo presentar tus productos y gestionar el proceso de compra.",
+        "image": "digital-shop.jpg",
+        "topic": "Tiendas online"
+      },
+      {
+        "title": "CRM y automatización",
+        "description": "Centraliza consultas y seguimiento. Identifica tareas repetitivas que puedan simplificarse.",
+        "image": "digital-crm.jpg",
+        "topic": "CRM y automatización"
+      },
+      {
+        "title": "Marketing digital",
+        "description": "Conecta tus objetivos de negocio con contenidos y acciones de comunicación coherentes.",
+        "image": "digital-marketing.jpg",
+        "topic": "Marketing digital"
+      },
+      {
+        "title": "Identidad visual",
+        "description": "Da consistencia a tu marca con una dirección visual que puedas aplicar en tus canales.",
+        "image": "digital-identity.jpg",
+        "topic": "Identidad visual"
+      },
+      {
+        "title": "Soporte y mantenimiento",
+        "description": "Consulta cómo mantener tus herramientas, resolver incidencias y planificar futuras mejoras.",
+        "image": "digital-support.jpg",
+        "topic": "Soporte y mantenimiento"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Escuchamos",
+        "description": "Conocemos tu negocio, tus usuarios y lo que quieres conseguir."
+      },
+      {
+        "title": "Proponemos",
+        "description": "Definimos alcance, prioridades, presupuesto y entregables."
+      },
+      {
+        "title": "Desarrollamos",
+        "description": "Convertimos la propuesta acordada en una solución que puedas revisar."
+      },
+      {
+        "title": "Acompañamos",
+        "description": "Preparamos la puesta en marcha y concretamos el soporte necesario."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Puedo mejorar una web que ya tengo?",
+        "answer": "Sí. Comparte la dirección de tu web y explica qué te gustaría cambiar. La revisión inicial permite valorar qué se puede aprovechar y qué necesita actualizarse."
+      },
+      {
+        "question": "¿Qué necesito para pedir una propuesta?",
+        "answer": "Una breve descripción del negocio, el objetivo del proyecto y las funciones que necesitas. Si tienes referencias, contenidos o una fecha prevista, también ayudan a concretar el alcance."
+      },
+      {
+        "question": "¿Se puede conectar la web con un CRM?",
+        "answer": "Puede estudiarse según la plataforma, las funciones y los accesos disponibles. Las integraciones y sus costes se concretan en la propuesta antes del desarrollo."
+      }
+    ]
+  }
+}

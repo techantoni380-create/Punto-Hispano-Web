@@ -1,0 +1,7 @@
+IMÁGENES DE LA PROPUESTA DE PUNTO HISPANO
+
+Las fotografías JPG son recortes de las imágenes ilustrativas de los mockups del dossier facilitado por el cliente (páginas 27 y 31–35). Se han extraído sin ampliar su resolución. No representan viviendas disponibles, personal real, proyectos realizados ni ofertas confirmadas. Sustituir por fotografías autorizadas de mayor resolución antes de la publicación comercial.
+
+logo.png: logotipo recortado del dossier; logo.svg: recreación provisional en SVG del signo y texto, sustituir por el original vectorial de la empresa. favicon.svg: adaptación provisional del signo.
+
+Para sustituir una fotografía, conservar su nombre y formato o modificar la ruta correspondiente en el HTML. Resoluciones recomendadas: portada 1600×900; tarjetas 800×600; logotipo SVG original.
