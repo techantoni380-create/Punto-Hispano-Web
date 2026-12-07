@@ -2,7 +2,7 @@
   "gestoria": {
     "title": "Gestoría y asesoría",
     "eyebrow": "Gestiones, con claridad",
-    "headline": "Tus gestiones en Suiza, más claras.",
+    "headline": "Tus gestiones en Suiza, <strong>más claras.</strong>",
     "intro": "Cuéntanos qué necesitas. Te ayudamos a ordenar tu situación y a entender los siguientes pasos, en tu idioma.",
     "image": "service-gestoria.jpg",
     "cards": [
@@ -25,10 +25,10 @@
         "topic": "Documentación y formularios"
       },
       {
-        "title": "Currículum y empleo",
-        "description": "Presenta tu experiencia con claridad y consulta cómo preparar tu candidatura para el mercado suizo.",
+        "title": "Currículum adaptado a Suiza",
+        "description": "Adaptamos tu CV al mercado suizo y mejoramos tu foto de perfil para que se vea más profesional. Incluye una carta de recomendación y hasta 50 fotocopias. No es un servicio de búsqueda de empleo.",
         "image": "service-digital.jpg",
-        "topic": "Currículum y empleo"
+        "topic": "Currículum adaptado a Suiza"
       },
       {
         "title": "Llegada a Suiza",
@@ -148,7 +148,7 @@
   "idiomas": {
     "title": "Cursos de idiomas",
     "eyebrow": "Más confianza en tu día a día",
-    "headline": "Abre nuevas puertas con el alemán.",
+    "headline": "Abre nuevas puertas <strong>con el alemán.</strong>",
     "intro": "Da el siguiente paso para tu vida y tu trabajo en Suiza. Cuéntanos tu nivel, tus objetivos y cuándo puedes dedicar tiempo a aprender.",
     "image": "hero-idiomas.jpg",
     "cards": [
@@ -192,7 +192,7 @@
       },
       {
         "question": "¿Dónde consulto horarios y precios?",
-        "answer": "Envía tus preferencias de nivel, modalidad y disponibilidad. Los horarios, importes y plazas se confirman antes de realizar una inscripción."
+        "answer": "Los grupos de enero a abril de 2027 y el precio (290 CHF al mes, más 60 CHF del libro) están en esta misma página. Las plazas son limitadas: escríbenos para reservar la tuya."
       },
       {
         "question": "¿Puedo indicar una modalidad preferida?",
