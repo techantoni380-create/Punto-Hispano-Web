@@ -14,7 +14,7 @@ window.PH_HOUSES = [
  {id:'h12',title:'Piso luminoso en Opfikon',city:'Opfikon',type:'Piso',price:2050,area:80,rooms:3,image:'house-flat-2.jpg',features:['Salón','Luz natural'],description:'Vivienda ilustrativa para demostrar la ficha de detalle y los filtros del catálogo.'}
 ];
 window.PH_SEARCH = [
- ['Gestoría y asesoría','Trámites, impuestos, documentación, currículum y empleo','gestoria.html'],
+ ['Gestoría y asesoría','Trámites, impuestos, documentación y currículum adaptado a Suiza','gestoria.html'],
  ['Seguros y pensiones','Salud, hogar, responsabilidad civil, vida, vehículos y previsión','seguros.html'],
  ['Viviendas y habitaciones','Alquiler de habitaciones, estudios y pisos en Suiza','viviendas.html'],
  ['Cursos de idiomas','Alemán, conversación y lengua para el trabajo','idiomas.html'],
@@ -22,7 +22,6 @@ window.PH_SEARCH = [
  ['Soluciones digitales','Web, tiendas online, CRM, automatización y marketing','digital.html'],
  ['Particulares','Llegar, vivir y dar el siguiente paso en Suiza','particulares.html'],
  ['Empresas','Emprender, creación y administración de empresas','empresas.html'],
- ['Tienda y packs','Pack Express de relocalización para la llegada a Suiza','tienda.html'],
- ['Sobre nosotros','Equipo, atención en español y acompañamiento','nosotros.html'],
+ ['Sobre nosotros','Nuestra historia, equipo y opiniones en Google','nosotros.html'],
  ['Contacto','Correo, consulta, horarios, ubicación y oficina en Opfikon','contacto.html']
 ];

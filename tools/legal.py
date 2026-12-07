@@ -40,7 +40,7 @@ AVISO_LEGAL = f'''
 
 <h2>Datos de identificación</h2>
 <p><strong>{C["holding"]}</strong> ({C["entities"][0][1]})<br>Gestoría y asesoría en Suiza<br>{ADDRESS}</p>
-<p><strong>Email:</strong> <a href="mailto:{C["email"]}">{C["email"]}</a><br><strong>Teléfono:</strong> <a href="tel:{C["phone_href"]}">{C["phone"]}</a><br><strong>Horario de atención:</strong> lunes a viernes de 9:00 a 18:00 y sábados de 10:00 a 14:00. Recomendamos concertar cita previa.</p>
+<p><strong>Email:</strong> <a href="mailto:{C["email"]}">{C["email"]}</a><br><strong>Teléfono:</strong> <a href="tel:{C["phone_href"]}">{C["phone"]}</a><br><strong>Horario de atención:</strong> lunes a viernes de 8:00 a 18:00. Recomendamos concertar cita previa.</p>
 <p>Las sociedades del grupo y sus números de identificación (UID) figuran al pie de esta página.</p>
 
 <h2>Condiciones de uso del sitio web</h2>
@@ -145,10 +145,8 @@ COOKIES = f'''
 <p>Las cookies son pequeños archivos de texto que un sitio web guarda en tu dispositivo. Existe una tecnología parecida, el almacenamiento local del navegador, que permite recordar datos entre páginas.</p>
 
 <h2>¿Qué utiliza esta web?</h2>
-<p>Actualmente, esta web <strong>no utiliza cookies de analítica, publicidad ni de terceros</strong>. Solo guarda un dato técnico necesario para que funcione el carrito:</p>
-<div class="table-wrap"><table class="legal-table"><thead><tr><th>Nombre</th><th>Proveedor</th><th>Finalidad</th><th>Duración</th><th>Tipo</th></tr></thead>
-<tbody><tr><td>ph-cart-v1</td><td>Punto Hispano</td><td>Recuerda cuántos packs has añadido al carrito (no guarda datos personales)</td><td>Hasta que vacíes el carrito o borres los datos del sitio</td><td>Necesaria (almacenamiento local)</td></tr></tbody></table></div>
-<p>Como es técnicamente necesario, no requiere tu consentimiento. Si en el futuro incorporamos herramientas de analítica o marketing, actualizaremos esta política y te pediremos el consentimiento antes de activarlas.</p>
+<p>Actualmente, esta web <strong>no utiliza cookies de analítica, publicidad ni de terceros</strong>. Tampoco guarda datos en el almacenamiento local de tu navegador.</p>
+<p>Si en el futuro incorporamos herramientas de analítica o marketing, actualizaremos esta política y te pediremos el consentimiento antes de activarlas.</p>
 <p>Al abrir enlaces externos (por ejemplo WhatsApp o la web del taller), esos servicios pueden usar sus propias cookies según sus políticas.</p>
 
 <h2>¿Cómo controlar las cookies?</h2>

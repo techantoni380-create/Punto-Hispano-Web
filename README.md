@@ -1,6 +1,6 @@
 # Punto Hispano · Web HTML, CSS y JavaScript
 
-Primera versión de la web basada en el dossier de diseño facilitado. El proyecto contiene **17 páginas HTML**, estilos compartidos y JavaScript sin frameworks ni dependencias de ejecución. Las fotografías y los contenidos comerciales son ilustrativos y deben validarse antes del lanzamiento.
+Primera versión de la web basada en el dossier de diseño facilitado. El proyecto contiene **15 páginas HTML**, estilos compartidos y JavaScript sin frameworks ni dependencias de ejecución. Las fotografías y los contenidos comerciales son ilustrativos y deben validarse antes del lanzamiento.
 
 ## Abrir la web
 
@@ -8,7 +8,7 @@ Primera versión de la web basada en el dossier de diseño facilitado. El proyec
 2. Abre `dist/index.html` con tu navegador. Puedes recorrer las páginas directamente.
 3. Para trabajar en Visual Studio Code, abre la carpeta del proyecto y usa **Live Server** sobre `dist/index.html` si ya tienes esa extensión instalada.
 
-La web actual no necesita PHP, una base de datos ni un proceso de instalación. JavaScript debe estar habilitado para el buscador, los filtros de viviendas, los detalles y el carrito.
+La web actual no necesita PHP, una base de datos ni un proceso de instalación. JavaScript debe estar habilitado para el buscador, los filtros de viviendas y los detalles.
 
 ## Organización
 
@@ -19,18 +19,21 @@ La web actual no necesita PHP, una base de datos ni un proceso de instalación. 
 | `dist/gestoria.html`, `dist/seguros.html` | Gestoría y seguros |
 | `dist/idiomas.html`, `dist/movilidad.html`, `dist/digital.html` | Idiomas, alquiler/taller y soluciones digitales |
 | `dist/viviendas.html`, `dist/vivienda.html` | Catálogo y detalle de vivienda |
-| `dist/tienda.html`, `dist/carrito.html`, `dist/datos.html` | Pack, carrito y preparación de consulta |
-| `dist/nosotros.html`, `dist/contacto.html` | Presentación y contacto |
+| `dist/nosotros.html`, `dist/contacto.html` | Sobre nosotros (historia y reseñas de Google) y contacto |
 | `dist/privacidad.html`, `dist/aviso-legal.html` | Información provisional de privacidad y aviso legal |
 | `dist/css/styles.css` | Diseño, paleta, estados y adaptación a pantallas |
 | `dist/js/config.js` | Configuración pública de contacto |
-| `dist/js/data.js` | Datos de ejemplo del catálogo y productos |
+| `dist/js/data.js` | Datos de ejemplo del catálogo de viviendas y del buscador |
 | `dist/js/app.js` | Interacciones compartidas |
 | `dist/assets/img/` | Fotografías locales sustituibles |
 | `tools/content.json` | Textos de las cinco áreas de servicios |
 | `tools/build.py` | Generador de las páginas HTML |
 
-## Cambiar colores, imágenes y textos
+## Cambiar colores, tipografía, imágenes y textos
+
+La tipografía es **Montserrat** (licencia OFL), alojada en `dist/assets/fonts/` para no depender de Google Fonts. Para cambiarla, sustituye el archivo `.woff2` y las variables `--font-body` y `--font-heading` al principio de `dist/css/styles.css`.
+
+**Reseñas de Google y nuestra historia:** en `tools/build.py`, `GOOGLE_RATING`, `GOOGLE_REVIEWS_URL` y `REVIEWS` controlan el bloque de opiniones (inicio y Sobre nosotros), y `HISTORY` los tres bloques de «Nuestra historia». Los textos actuales son provisionales: sustitúyelos por reseñas reales de Google y por la historia que facilite Punto Hispano, y quita las notas de «ejemplo»/«provisional».
 
 La paleta sigue el dossier: rojo `#AC0808`, hover `#920707`, rojo profundo `#820606`, rojo suave `#FCECEC`, blanco `#FFFFFF`, gris cálido `#F6F5F3`, carbón `#252525`, texto secundario `#666666` y bordes `#D9D9D9`. Edita las variables al principio de `dist/css/styles.css` para ajustar la identidad de forma centralizada.
 
@@ -50,7 +53,7 @@ La web está en español en `dist/` y en alemán, francés, italiano, portugués
 
 - Las traducciones están en `tools/i18n/de.json`, `fr.json`, `it.json`, `pt.json` y `en.json` (texto en español → traducción). Para corregir un texto, edítalo ahí y ejecuta `python3 tools/build.py`: se regeneran las páginas en español y después las de los otros idiomas con `tools/i18n.py`.
 - Si añades un texto nuevo en español sin traducirlo, el generador lo deja en español y lo muestra en la consola como «sin traducir».
-- Los textos de JavaScript (carrito, buscador, viviendas, formularios) usan los mismos diccionarios a través de `dist/js/i18n.<idioma>.js`, que se genera automáticamente.
+- Los textos de JavaScript (buscador, viviendas, formularios) usan los mismos diccionarios a través de `dist/js/i18n.<idioma>.js`, que se genera automáticamente.
 - Las traducciones conviene que las revise una persona nativa antes de publicar. El alemán usa «Sie» y la ortografía suiza (ss en lugar de ß); el francés, «vous»; el italiano y el portugués (de Portugal), «tu», como el español; el inglés es británico.
 
 ## Textos legales y datos de la empresa
@@ -68,13 +71,13 @@ La web está en español en `dist/` y en alemán, francés, italiano, portugués
 
 Nunca añadas contraseñas, claves privadas, tokens de Zoho ni credenciales SMTP a los archivos JavaScript: cualquier visitante puede leerlos.
 
-## Formularios, viviendas y carrito
+## Formularios y viviendas
 
 Los formularios preparan una consulta para revisar y abrir en una aplicación de correo mediante `mailto:`. También permiten conservar el texto preparado. **No envían mensajes automáticamente**, no registran solicitudes en una base de datos y no confirman que Punto Hispano haya recibido nada. Para enviar el mensaje, la persona debe hacerlo desde su correo; abrir `mailto:` requiere una aplicación o servicio de correo configurado.
 
 El catálogo de viviendas sirve para probar filtros, ordenación, paginación y detalles. Los anuncios, características y precios son ejemplos, sin disponibilidad real confirmada.
 
-El Pack Express utiliza **199 CHF como precio de ejemplo del dossier**. El carrito permite preparar una selección y continuar a los datos de consulta. El recorrido termina en una consulta; no ejecuta pagos, contratos ni reservas. Solo la selección del carrito se conserva mediante `localStorage` en ese navegador. Los datos personales de los formularios no se guardan en `localStorage`. El navegador puede restringir ese almacenamiento, especialmente al abrir archivos locales o en navegación privada.
+La tienda, los packs y el carrito se retiraron porque los packs ya no existen.
 
 ## Subir a Hostinger
 
