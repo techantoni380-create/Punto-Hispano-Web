@@ -31,7 +31,7 @@ La web actual no necesita PHP, una base de datos ni un proceso de instalación. 
 
 ## Cambiar colores, tipografía, imágenes y textos
 
-La tipografía es **Montserrat** (licencia OFL), alojada en `dist/assets/fonts/` para no depender de Google Fonts. Para cambiarla, sustituye el archivo `.woff2` y las variables `--font-body` y `--font-heading` al principio de `dist/css/styles.css`.
+La tipografía es **Inter** (la misma línea que el Instagram de Punto Hispano) (licencia OFL), alojada en `dist/assets/fonts/` para no depender de Google Fonts. Para cambiarla, sustituye el archivo `.woff2` y las variables `--font-body` y `--font-heading` al principio de `dist/css/styles.css`.
 
 **Reseñas de Google y nuestra historia:** en `tools/build.py`, `GOOGLE_RATING`, `GOOGLE_REVIEWS_URL` y `REVIEWS` controlan el bloque de opiniones (inicio y Sobre nosotros), y `HISTORY` los tres bloques de «Nuestra historia». Los textos actuales son provisionales: sustitúyelos por reseñas reales de Google y por la historia que facilite Punto Hispano, y quita las notas de «ejemplo»/«provisional».
 
