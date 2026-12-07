@@ -81,3 +81,16 @@ footer{padding-bottom:40px}@media(max-width:680px){footer{padding-bottom:90px}}
 @media(max-width:960px){.rating-head{flex-direction:column;align-items:flex-start}}
 /* Titulares estilo Instagram: fino con palabras clave en negrita (<strong>) */
 h1 strong,h2 strong{font-weight:800;letter-spacing:-.05em}h3{letter-spacing:-.025em}
+/* Cursos de alemán */
+.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.course-card{background:#fff;border:1px solid #e2e0dd;border-radius:14px;padding:24px 26px;display:flex;flex-direction:column;gap:10px}.course-wide{grid-column:1/-1}
+.course-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.course-days{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--color-text-muted)}
+.course-dates{font-size:.9rem;color:var(--color-text-muted)}.course-slot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;border-top:1px solid #eeece9}.course-head+.course-slot{border-top:0;padding-top:0}
+.course-time{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:300;letter-spacing:-.045em;line-height:1.1;color:var(--color-text)}
+.course-level{font-size:.8rem;font-weight:800;background:var(--color-primary-soft);color:var(--color-primary);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.course-price{background:var(--color-primary);border-color:var(--color-primary)}.course-price .course-days,.course-price .course-dates{color:#f8dcdc}
+.course-amount{font-size:clamp(2.2rem,4vw,3rem);font-weight:800;letter-spacing:-.05em;line-height:1;color:#fff;margin:auto 0 0}.course-amount span{font-size:1.1rem;font-weight:400;letter-spacing:0}
+.course-private{font-size:1.8rem;font-weight:300;letter-spacing:-.04em;line-height:1.15;color:var(--color-text);margin:auto 0 0}
+.course-bar{display:flex;align-items:center;gap:20px 28px;flex-wrap:wrap;background:#fff;border:1px solid #e2e0dd;border-radius:14px;padding:16px 26px;margin:18px 0 14px}.course-bar>span{color:var(--color-text-muted)}
+.course-phone{font-size:1.5rem;font-weight:700;letter-spacing:-.03em;margin-left:auto}.course-bar .button{margin:0}
+@media(max-width:680px){.course-grid{grid-template-columns:1fr}.course-phone{margin-left:0}.course-bar .button{width:100%}}
