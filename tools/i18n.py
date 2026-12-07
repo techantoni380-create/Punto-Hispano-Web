@@ -91,8 +91,8 @@ def translate_page(src, d, lang, missing, file):
             missing.add(key)
             out.append(p)
     page = ''.join(out)
-    page = page.replace('<script src="../js/app.js" defer></script>',
-                        f'<script src="../js/i18n.{lang}.js" defer></script><script src="../js/app.js" defer></script>')
+    page = re.sub(r'<script src="\.\./js/app\.js(\?v=\w+)?" defer></script>',
+                  lambda m: f'<script src="../js/i18n.{lang}.js{m.group(1) or ""}" defer></script>{m.group(0)}', page, count=1)
     return page.replace('@@LANGSWITCH@@', langswitch(file, lang), 1)
 
 
