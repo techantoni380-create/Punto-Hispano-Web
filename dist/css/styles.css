@@ -97,3 +97,10 @@ h1 strong,h2 strong{font-weight:800;letter-spacing:-.05em}h3{letter-spacing:-.02
 /* Menú con 10 enlaces: tamaños fluidos para que quepa en todos los idiomas */
 @media(min-width:961px){.nav-inner{gap:clamp(12px,1.4vw,22px)}.nav-inner nav{gap:clamp(8px,calc(2vw - 12px),18px)}.nav-inner nav>a{font-size:clamp(.74rem,calc(.49rem + .4vw),.86rem)}.nav-inner nav>a.nav-sep{margin-left:clamp(6px,.8vw,12px)}.nav-inner nav>a.nav-sep::before{left:clamp(-14px,-1vw,-8px)}.nav-inner .brand-header{padding-left:clamp(12px,1.4vw,22px)}}
 @media(min-width:961px) and (max-width:1250px){html:is([lang=de],[lang=fr],[lang=pt]) .nav-inner .brand-name{display:none}}
+/* Avisos rotativos de la barra superior */
+.utility-inner>.announce{display:block;flex:1;min-width:0;overflow:hidden;margin:0;padding-right:20px}
+.announce-item{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--color-text);animation:announce-in .45s ease}.announce-item[hidden]{display:none}
+.announce-item:hover{color:var(--color-primary)}
+@keyframes announce-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.announce-item{animation:none}}
+@media(max-width:680px){.announce-item{font-size:.72rem}}
