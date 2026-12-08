@@ -24,11 +24,13 @@
  search.addEventListener('close',()=>searchOpener?.focus());
  function showSearch(query){const q=normalize(query.trim());const pages=(window.PH_SEARCH||[]).filter(x=>normalize(x[0]+' '+x[1]).includes(q));const properties=q?houses.filter(x=>normalize(x.title).includes(q)).map(x=>[x.title,t('Vivienda de ejemplo')+' · '+x.city,'vivienda.html?id='+x.id]):[];const rows=[...pages,...properties];$('#search-results').innerHTML=rows.length?rows.map(x=>`<a href="${esc(x[2])}">${esc(x[0])}<small>${esc(x[1])}</small></a>`).join(''):'<p>'+t('No encontramos resultados. Prueba con «vivienda», «alemán» o')+' <a href="contacto.html">'+t('cuéntanos tu caso')+'</a>.</p>';}
  searchInput.addEventListener('input',()=>showSearch(searchInput.value));
- // Avisos de la barra superior: cambian cada 5 s, se pausan al pasar el ratón o con el foco y no rotan con «reducir movimiento».
- const announce=$('[data-announce]');if(announce){const items=$$('.announce-item',announce);let current=0,paused=false;const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
- const show=n=>{items[current].hidden=true;current=(n+items.length)%items.length;items[current].hidden=false;};
+ // Avisos de la barra superior: el aviso visible se calcula con el reloj (cambia cada 5 s), así sigue la misma secuencia al cambiar de página sin guardar nada en el navegador.
+ // Se pausa al pasar el ratón o con el foco y no rota con «reducir movimiento».
+ const announce=$('[data-announce]');if(announce){const items=$$('.announce-item',announce),STEP=5000;let current=0,paused=false;const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+ const show=(n,animate)=>{if(n===current)return;items[current].hidden=true;current=n;const el=items[current];if(!animate)el.style.animation='none';el.hidden=false;if(!animate)requestAnimationFrame(()=>el.style.animation='');};
+ const slot=()=>Math.floor(Date.now()/STEP)%items.length;
  ['mouseenter','focusin'].forEach(ev=>announce.addEventListener(ev,()=>paused=true));['mouseleave','focusout'].forEach(ev=>announce.addEventListener(ev,()=>paused=false));
- if(items.length>1)setInterval(()=>{if(!paused&&!reduce.matches&&!document.hidden)show(current+1);},5000);}
+ if(items.length>1&&!reduce.matches){show(slot(),false);const tick=()=>{if(!paused&&!reduce.matches&&!document.hidden)show(slot(),true);setTimeout(tick,STEP-Date.now()%STEP+30);};setTimeout(tick,STEP-Date.now()%STEP+30);}}
  // Viviendas y carrusel manual (sin desplazamientos automáticos).
  function houseCard(h){return `<article class="card house-card"><a href="vivienda.html?id=${h.id}" tabindex="-1" aria-hidden="true"><img src="${ROOT}assets/img/${h.image}" alt="" loading="lazy" width="800" height="520" style="width:100%;aspect-ratio:1.8;object-fit:cover"></a><div class="card-body"><span class="eyebrow">${esc(h.type)} · ${t('EJEMPLO')}</span><h3><a href="vivienda.html?id=${h.id}">${esc(h.title)}</a></h3><p class="house-meta">${esc(h.city)}<br>${h.features.map(esc).join(' · ')}</p><div class="house-bottom"><strong>${money(h.price)}<small>/ ${t('mes')} · ${t('precio ilustrativo')}</small></strong><a class="text-link" href="vivienda.html?id=${h.id}">${t('Ver detalles')}</a></div></div></article>`;}
  const carousel=$('[data-home-houses]');let carouselPage=0;
