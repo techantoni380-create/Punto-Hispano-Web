@@ -1,4 +1,122 @@
 {
+  "gestoria-tramites": {
+    "parent": "gestoria",
+    "parent_title": "Gestoría",
+    "area": "Gestoría",
+    "title": "Trámites administrativos",
+    "eyebrow": "GESTORÍA · TRÁMITES",
+    "headline": "Entiende cada carta <strong>y responde a tiempo.</strong>",
+    "intro": "¿Te ha llegado una carta en alemán y no sabes qué te piden? Te la explicamos en español, preparamos la respuesta o la solicitud que haga falta y te decimos qué hacer y cuándo.",
+    "description": "Trámites administrativos en Suiza en español: cartas oficiales, solicitudes, respuestas a la administración y seguimiento. Punto Hispano, Opfikon.",
+    "image": "service-legal.jpg",
+    "image_alt": "Asesor explicando un trámite a una pareja",
+    "includes": [
+      {
+        "icon": "mail",
+        "title": "Lectura de cartas oficiales",
+        "text": "Te explicamos en español qué dice la carta, qué te piden y qué plazo tienes."
+      },
+      {
+        "icon": "doc",
+        "title": "Redacción de respuestas",
+        "text": "Preparamos contigo la respuesta, la reclamación o la solicitud en alemán."
+      },
+      {
+        "icon": "search",
+        "title": "Qué oficina lleva tu caso",
+        "text": "Te orientamos sobre a quién dirigirte: municipio, cantón, caja de compensación, seguro médico…"
+      },
+      {
+        "icon": "clock",
+        "title": "Control de plazos",
+        "text": "Te ayudamos a no perder un plazo de respuesta, de pago o de recurso."
+      },
+      {
+        "icon": "chat",
+        "title": "Llamadas y gestiones",
+        "text": "Si hace falta, te acompañamos para hablar con la administración y aclarar tu caso."
+      },
+      {
+        "icon": "check",
+        "title": "Seguimiento",
+        "text": "Revisamos contigo la contestación cuando llegue y vemos el siguiente paso."
+      }
+    ],
+    "audience": [
+      "Personas que no dominan todavía el alemán administrativo",
+      "Quienes han recibido una carta, una factura o una resolución que no entienden",
+      "Quienes necesitan presentar una solicitud o un cambio de datos",
+      "Personas mayores o familias que prefieren que alguien revise sus papeles",
+      "Pequeños negocios con correspondencia oficial"
+    ],
+    "documents": [
+      "La carta o el documento que has recibido (también el sobre, si indica la fecha)",
+      "Tu permiso de residencia y tu documento de identidad",
+      "Cartas anteriores relacionadas con el mismo asunto",
+      "Números de referencia, de cliente o de expediente",
+      "Si ya respondiste, una copia de lo que enviaste"
+    ],
+    "steps": [
+      {
+        "title": "Nos traes la carta",
+        "description": "En la oficina, por el formulario o por WhatsApp."
+      },
+      {
+        "title": "Te la explicamos",
+        "description": "Qué dice, qué te piden y qué plazo tienes."
+      },
+      {
+        "title": "Preparamos la respuesta",
+        "description": "Redactamos contigo lo que haya que enviar."
+      },
+      {
+        "title": "Hacemos seguimiento",
+        "description": "Revisamos la contestación y el siguiente paso."
+      }
+    ],
+    "box": {
+      "icon": "mail",
+      "title": "Cartas que nos traen a menudo",
+      "items": [
+        {
+          "date": "Municipio",
+          "text": "Registro, cambio de domicilio, certificados de residencia."
+        },
+        {
+          "date": "Migración",
+          "text": "Renovación o cambio de permiso, peticiones de documentos."
+        },
+        {
+          "date": "Impuestos",
+          "text": "Liquidaciones, recordatorios y peticiones de información."
+        },
+        {
+          "date": "Seguros y cobros",
+          "text": "Seguro médico, facturas, recordatorios de pago y requerimientos."
+        }
+      ],
+      "note": "Si tu carta tiene un plazo, no esperes: tráenosla cuanto antes."
+    },
+    "price": "Te decimos el precio antes de empezar, según el trámite. Una primera revisión de tu carta te ayuda a saber qué necesitas.",
+    "faqs": [
+      {
+        "question": "¿Me podéis representar ante la administración?",
+        "answer": "Depende del trámite. En muchos casos podemos preparar y enviar la documentación contigo; algunas gestiones requieren que vayas en persona o firmes tú. Te lo explicamos en la primera consulta."
+      },
+      {
+        "question": "La carta tiene un plazo muy corto, ¿qué hago?",
+        "answer": "Escríbenos o pásate cuanto antes con la carta. Muchas veces se puede pedir más tiempo o enviar una respuesta provisional mientras se reúne la documentación."
+      },
+      {
+        "question": "¿Puedo enviaros la carta por WhatsApp?",
+        "answer": "Sí, una foto clara de la carta nos sirve para una primera orientación. Para documentos con datos sensibles, te indicamos cómo compartirlos de forma segura."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende del trámite y del tiempo que requiera. Te damos el precio antes de empezar, sin compromiso."
+      }
+    ]
+  },
   "gestoria-impuestos": {
     "parent": "gestoria",
     "parent_title": "Gestoría",
@@ -11,12 +129,36 @@
     "image": "service-gestoria.jpg",
     "image_alt": "Preparación de documentos para la declaración de impuestos",
     "includes": [
-      {"icon": "search", "title": "Revisión de tu situación", "text": "Analizamos tu caso: permiso de residencia, estado civil, hijos, ingresos y patrimonio."},
-      {"icon": "doc", "title": "Preparación y presentación", "text": "Rellenamos contigo la declaración del cantón y la presentamos dentro de plazo."},
-      {"icon": "coins", "title": "Deducciones", "text": "Revisamos los gastos deducibles: desplazamientos, comidas fuera de casa, 3.er pilar, seguro médico, guardería, formación…"},
-      {"icon": "percent", "title": "Impuesto en la fuente", "text": "Si tributas en la fuente (Quellensteuer), te orientamos sobre la declaración ordinaria posterior y las correcciones."},
-      {"icon": "clock", "title": "Prórroga del plazo", "text": "¿Te falta algún certificado? Solicitamos la prórroga para que no se te pase la fecha."},
-      {"icon": "check", "title": "Revisión de la liquidación", "text": "Cuando llegue la resolución de Hacienda (Veranlagung), la revisamos contigo y te explicamos el resultado."}
+      {
+        "icon": "search",
+        "title": "Revisión de tu situación",
+        "text": "Analizamos tu caso: permiso de residencia, estado civil, hijos, ingresos y patrimonio."
+      },
+      {
+        "icon": "doc",
+        "title": "Preparación y presentación",
+        "text": "Rellenamos contigo la declaración del cantón y la presentamos dentro de plazo."
+      },
+      {
+        "icon": "coins",
+        "title": "Deducciones",
+        "text": "Revisamos los gastos deducibles: desplazamientos, comidas fuera de casa, 3.er pilar, seguro médico, guardería, formación…"
+      },
+      {
+        "icon": "percent",
+        "title": "Impuesto en la fuente",
+        "text": "Si tributas en la fuente (Quellensteuer), te orientamos sobre la declaración ordinaria posterior y las correcciones."
+      },
+      {
+        "icon": "clock",
+        "title": "Prórroga del plazo",
+        "text": "¿Te falta algún certificado? Solicitamos la prórroga para que no se te pase la fecha."
+      },
+      {
+        "icon": "check",
+        "title": "Revisión de la liquidación",
+        "text": "Cuando llegue la resolución de Hacienda (Veranlagung), la revisamos contigo y te explicamos el resultado."
+      }
     ],
     "audience": [
       "Personas asalariadas con permiso B, C o L",
@@ -36,26 +178,507 @@
       "La declaración del año anterior, si la tienes"
     ],
     "steps": [
-      {"title": "Pides cita", "description": "Por el formulario, por WhatsApp o pasando por la oficina en Opfikon."},
-      {"title": "Reúnes tus documentos", "description": "Te indicamos exactamente qué necesitas según tu caso."},
-      {"title": "Preparamos tu declaración", "description": "Aplicamos las deducciones y te la explicamos antes de presentarla."},
-      {"title": "La presentamos y hacemos seguimiento", "description": "Y revisamos contigo la liquidación cuando llegue."}
+      {
+        "title": "Pides cita",
+        "description": "Por el formulario, por WhatsApp o pasando por la oficina en Opfikon."
+      },
+      {
+        "title": "Reúnes tus documentos",
+        "description": "Te indicamos exactamente qué necesitas según tu caso."
+      },
+      {
+        "title": "Preparamos tu declaración",
+        "description": "Aplicamos las deducciones y te la explicamos antes de presentarla."
+      },
+      {
+        "title": "La presentamos y hacemos seguimiento",
+        "description": "Y revisamos contigo la liquidación cuando llegue."
+      }
     ],
-    "deadlines": {
-      "title": "Fechas importantes en el cantón de Zúrich",
-      "items": [
-        {"date": "31 de marzo", "text": "Plazo habitual para presentar la declaración del año anterior. Se puede pedir prórroga."},
-        {"date": "31 de marzo", "text": "Si tributas en la fuente y ganas menos de 120.000 CHF al año, último día para pedir la declaración ordinaria posterior."}
-      ],
-      "note": "Otros cantones pueden tener plazos distintos. Te lo confirmamos en la cita."
-    },
     "price": "Te damos el precio antes de empezar, según la complejidad de tu caso y sin compromiso.",
     "faqs": [
-      {"question": "¿Tengo que hacer la declaración si tributo en la fuente?", "answer": "Si ganas más de 120.000 CHF brutos al año, sí: la declaración ordinaria posterior es obligatoria. Si ganas menos, no es obligatoria, pero puedes pedirla antes del 31 de marzo del año siguiente. A veces conviene por las deducciones (3.er pilar, gastos profesionales…). Te ayudamos a valorarlo."},
-      {"question": "¿Qué pasa si no llego a tiempo?", "answer": "Se puede pedir una prórroga. Si no presentas la declaración, Hacienda puede ponerte una multa y calcular tus impuestos de oficio, normalmente en tu contra. Avísanos cuanto antes y lo organizamos."},
-      {"question": "Tengo una vivienda o cuentas en mi país, ¿tengo que declararlas?", "answer": "Sí. En Suiza se declara el patrimonio en todo el mundo. Los inmuebles en el extranjero no tributan aquí, pero se tienen en cuenta para calcular tu tipo impositivo. Te explicamos cómo declararlos correctamente."},
-      {"question": "¿Puedo hacerlo sin ir a la oficina?", "answer": "Cuéntanos tu caso y te indicamos cómo compartir los documentos de forma segura. Si lo prefieres, también puedes venir a nuestra oficina en Opfikon."},
-      {"question": "¿Cuánto cuesta?", "answer": "Depende de tu situación (ingresos, patrimonio, impuesto en la fuente, bienes en el extranjero…). Te damos el precio antes de empezar, sin compromiso."}
+      {
+        "question": "¿Tengo que hacer la declaración si tributo en la fuente?",
+        "answer": "Si ganas más de 120.000 CHF brutos al año, sí: la declaración ordinaria posterior es obligatoria. Si ganas menos, no es obligatoria, pero puedes pedirla antes del 31 de marzo del año siguiente. A veces conviene por las deducciones (3.er pilar, gastos profesionales…). Te ayudamos a valorarlo."
+      },
+      {
+        "question": "¿Qué pasa si no llego a tiempo?",
+        "answer": "Se puede pedir una prórroga. Si no presentas la declaración, Hacienda puede ponerte una multa y calcular tus impuestos de oficio, normalmente en tu contra. Avísanos cuanto antes y lo organizamos."
+      },
+      {
+        "question": "Tengo una vivienda o cuentas en mi país, ¿tengo que declararlas?",
+        "answer": "Sí. En Suiza se declara el patrimonio en todo el mundo. Los inmuebles en el extranjero no tributan aquí, pero se tienen en cuenta para calcular tu tipo impositivo. Te explicamos cómo declararlos correctamente."
+      },
+      {
+        "question": "¿Puedo hacerlo sin ir a la oficina?",
+        "answer": "Cuéntanos tu caso y te indicamos cómo compartir los documentos de forma segura. Si lo prefieres, también puedes venir a nuestra oficina en Opfikon."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende de tu situación (ingresos, patrimonio, impuesto en la fuente, bienes en el extranjero…). Te damos el precio antes de empezar, sin compromiso."
+      }
+    ],
+    "box": {
+      "icon": "calendar",
+      "title": "Fechas importantes en el cantón de Zúrich",
+      "items": [
+        {
+          "date": "31 de marzo",
+          "text": "Plazo habitual para presentar la declaración del año anterior. Se puede pedir prórroga."
+        },
+        {
+          "date": "31 de marzo",
+          "text": "Si tributas en la fuente y ganas menos de 120.000 CHF al año, último día para pedir la declaración ordinaria posterior."
+        }
+      ],
+      "note": "Otros cantones pueden tener plazos distintos. Te lo confirmamos en la cita."
+    }
+  },
+  "gestoria-documentacion": {
+    "parent": "gestoria",
+    "parent_title": "Gestoría",
+    "area": "Gestoría",
+    "title": "Documentación y formularios",
+    "eyebrow": "GESTORÍA · DOCUMENTACIÓN",
+    "headline": "Tus formularios, <strong>bien rellenados a la primera.</strong>",
+    "intro": "Te ayudamos a saber qué documentos necesitas, a rellenar los formularios oficiales sin errores y a organizarlo todo para que tu solicitud no se retrase.",
+    "description": "Ayuda con documentación y formularios en Suiza en español: permisos, ayudas, subsidios y solicitudes oficiales. Punto Hispano, Opfikon.",
+    "image": "idiomas-inicial.jpg",
+    "image_alt": "Persona rellenando un formulario",
+    "includes": [
+      {
+        "icon": "search",
+        "title": "Lista de requisitos",
+        "text": "Te decimos exactamente qué documentos pide tu trámite, sin sorpresas."
+      },
+      {
+        "icon": "doc",
+        "title": "Formularios rellenados",
+        "text": "Rellenamos contigo los formularios oficiales, en papel o en línea."
+      },
+      {
+        "icon": "id",
+        "title": "Permisos de residencia",
+        "text": "Te orientamos en la documentación para renovar o cambiar tu permiso."
+      },
+      {
+        "icon": "coins",
+        "title": "Ayudas y subsidios",
+        "text": "Revisamos si puedes pedir ayudas como la reducción de la prima del seguro médico o las asignaciones familiares."
+      },
+      {
+        "icon": "copy",
+        "title": "Orden y copias",
+        "text": "Organizamos tus documentos y preparamos las copias que hagan falta."
+      },
+      {
+        "icon": "check",
+        "title": "Revisión final",
+        "text": "Comprobamos que no falte nada antes de que lo envíes."
+      }
+    ],
+    "audience": [
+      "Quienes tienen que renovar o cambiar su permiso de residencia",
+      "Familias que quieren pedir ayudas o asignaciones",
+      "Personas que se pierden con los formularios en alemán",
+      "Quienes ya han tenido una solicitud rechazada por falta de documentos",
+      "Cualquiera que quiera hacerlo bien a la primera"
+    ],
+    "documents": [
+      "El formulario o la carta en la que te piden documentación",
+      "Tu documento de identidad y tu permiso de residencia",
+      "Tu contrato de trabajo y tus últimas nóminas, si te los piden",
+      "Tu contrato de alquiler, si el trámite lo requiere",
+      "Certificados de nacimiento, matrimonio o similares, si los tienes"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas el trámite",
+        "description": "Qué quieres pedir y para cuándo lo necesitas."
+      },
+      {
+        "title": "Te damos la lista",
+        "description": "Qué documentos reunir y dónde conseguirlos."
+      },
+      {
+        "title": "Rellenamos los formularios",
+        "description": "Contigo, revisando cada dato."
+      },
+      {
+        "title": "Revisamos y envías",
+        "description": "Comprobamos que esté completo antes de presentarlo."
+      }
+    ],
+    "box": {
+      "icon": "doc",
+      "title": "Algunos trámites con los que ayudamos",
+      "items": [
+        {
+          "date": "Permisos",
+          "text": "Renovación o cambio del permiso de residencia."
+        },
+        {
+          "date": "Familia",
+          "text": "Asignaciones familiares y cambios de situación familiar."
+        },
+        {
+          "date": "Seguro médico",
+          "text": "Solicitud de reducción de la prima, si cumples los requisitos."
+        },
+        {
+          "date": "Otros",
+          "text": "Certificados, cambios de datos y solicitudes oficiales."
+        }
+      ],
+      "note": "Si tu trámite no aparece aquí, pregúntanos igualmente."
+    },
+    "price": "Te decimos el precio antes de empezar, según el trámite y el número de formularios.",
+    "faqs": [
+      {
+        "question": "¿Traducís documentos?",
+        "answer": "Cuéntanos qué documento necesitas y para qué trámite. Te indicaremos si hace falta una traducción y cuál es la mejor forma de conseguirla."
+      },
+      {
+        "question": "¿Me aseguráis que la solicitud será aprobada?",
+        "answer": "La decisión es siempre de la administración. Lo que sí hacemos es preparar una solicitud completa y correcta, que es lo que evita la mayoría de retrasos y rechazos."
+      },
+      {
+        "question": "¿Puedo hacerlo todo a distancia?",
+        "answer": "Muchos formularios se pueden preparar a distancia. Te indicamos cómo compartir los documentos de forma segura y cuándo hace falta tu firma original."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende del trámite. Te damos el precio antes de empezar, sin compromiso."
+      }
+    ]
+  },
+  "gestoria-curriculum": {
+    "parent": "gestoria",
+    "parent_title": "Gestoría",
+    "area": "Gestoría",
+    "title": "Currículum adaptado a Suiza",
+    "eyebrow": "GESTORÍA · CURRÍCULUM",
+    "headline": "Un currículum <strong>a la suiza.</strong>",
+    "intro": "Adaptamos tu currículum a lo que esperan las empresas en Suiza, mejoramos tu foto de perfil y te preparamos una carta de recomendación. Además, te llevas 50 copias impresas.",
+    "description": "Currículum adaptado al mercado suizo en español: CV, foto de perfil mejorada, carta de recomendación y 50 fotocopias. Punto Hispano, Opfikon.",
+    "image": "idiomas-trabajo.jpg",
+    "image_alt": "Persona revisando su currículum en el portátil",
+    "includes": [
+      {
+        "icon": "doc",
+        "title": "CV adaptado al mercado suizo",
+        "text": "Estructura, extensión y datos como los esperan las empresas en Suiza."
+      },
+      {
+        "icon": "camera",
+        "title": "Foto de perfil mejorada",
+        "text": "Mejoramos tu foto para que se vea profesional, como se suele incluir en Suiza."
+      },
+      {
+        "icon": "mail",
+        "title": "Carta de recomendación",
+        "text": "Preparamos una carta de recomendación que acompañe tu candidatura."
+      },
+      {
+        "icon": "copy",
+        "title": "50 fotocopias",
+        "text": "Te entregamos 50 copias impresas de tu currículum, listas para repartir."
+      }
+    ],
+    "audience": [
+      "Personas recién llegadas que buscan su primer trabajo en Suiza",
+      "Quienes tienen un CV hecho para otro país",
+      "Quienes quieren cambiar de sector o de empresa",
+      "Personas que no saben qué foto o qué datos poner"
+    ],
+    "documents": [
+      "Tu currículum actual (en cualquier idioma)",
+      "Una foto tuya reciente, de buena calidad",
+      "Tus títulos, diplomas y certificados de idiomas",
+      "Certificados de trabajo de empleos anteriores, si los tienes",
+      "Datos de una persona de referencia, si quieres incluirla"
+    ],
+    "steps": [
+      {
+        "title": "Pides cita",
+        "description": "Por el formulario, por WhatsApp o en la oficina."
+      },
+      {
+        "title": "Nos traes tu CV y tu foto",
+        "description": "Y hablamos de tu experiencia y lo que buscas."
+      },
+      {
+        "title": "Lo adaptamos",
+        "description": "CV, foto y carta de recomendación, revisados contigo."
+      },
+      {
+        "title": "Te lo llevas impreso",
+        "description": "Con tus 50 fotocopias y la versión digital."
+      }
+    ],
+    "box": {
+      "icon": "check",
+      "title": "Qué te llevas",
+      "items": [
+        {
+          "date": "CV",
+          "text": "Adaptado al mercado suizo."
+        },
+        {
+          "date": "Foto",
+          "text": "Tu foto de perfil, mejorada."
+        },
+        {
+          "date": "Carta",
+          "text": "Una carta de recomendación."
+        },
+        {
+          "date": "Copias",
+          "text": "50 fotocopias de tu currículum."
+        }
+      ],
+      "note": "Importante: no es un servicio de búsqueda de empleo ni de colocación."
+    },
+    "price": "Te informamos del precio antes de empezar, sin compromiso.",
+    "faqs": [
+      {
+        "question": "¿Me buscáis trabajo?",
+        "answer": "No. Este servicio prepara tu currículum y tu candidatura para que te presentes con la mejor imagen, pero no incluye búsqueda de empleo ni colocación."
+      },
+      {
+        "question": "¿En qué idioma hacéis el currículum?",
+        "answer": "Cuéntanos a qué empresas o zonas te diriges y te recomendamos el idioma más adecuado."
+      },
+      {
+        "question": "¿Por qué una foto en el currículum?",
+        "answer": "En Suiza es habitual incluir una foto profesional en el CV. Por eso mejoramos la tuya para que dé buena impresión."
+      },
+      {
+        "question": "¿Cuánto tarda?",
+        "answer": "Depende de tu caso y de la documentación que nos traigas. Te damos una fecha de entrega en la cita."
+      }
+    ]
+  },
+  "gestoria-llegada": {
+    "parent": "gestoria",
+    "parent_title": "Gestoría",
+    "area": "Gestoría",
+    "title": "Llegada a Suiza",
+    "eyebrow": "GESTORÍA · LLEGADA A SUIZA",
+    "headline": "Tus primeros pasos en Suiza, <strong>en orden.</strong>",
+    "intro": "Llegar a un país nuevo trae muchas preguntas a la vez. Te ayudamos a saber qué hacer primero, qué documentos necesitas y dónde hacer cada gestión, en español.",
+    "description": "Ayuda para llegar a Suiza en español: registro en el municipio, permiso, seguro médico y primeras gestiones. Punto Hispano, Opfikon.",
+    "image": "insurance-life.jpg",
+    "image_alt": "Familia contemplando un lago y las montañas en Suiza",
+    "includes": [
+      {
+        "icon": "home",
+        "title": "Registro en el municipio",
+        "text": "Te explicamos cómo darte de alta en tu municipio y qué llevar."
+      },
+      {
+        "icon": "id",
+        "title": "Permiso de residencia",
+        "text": "Te orientamos sobre el permiso que corresponde a tu caso y los documentos."
+      },
+      {
+        "icon": "shield",
+        "title": "Seguro médico",
+        "text": "Te ayudamos a entender el seguro médico obligatorio y a no pasarte del plazo."
+      },
+      {
+        "icon": "doc",
+        "title": "Primeras gestiones",
+        "text": "Cuenta bancaria, número de seguridad social, colegio de los niños…: por dónde empezar."
+      },
+      {
+        "icon": "search",
+        "title": "Vivienda",
+        "text": "Te orientamos en la búsqueda y en los documentos que piden para alquilar."
+      },
+      {
+        "icon": "chat",
+        "title": "Un punto de referencia",
+        "text": "Un equipo que habla tu idioma para las dudas de los primeros meses."
+      }
+    ],
+    "audience": [
+      "Personas y familias que acaban de llegar a Suiza",
+      "Quienes están preparando su llegada desde otro país",
+      "Quienes se han mudado de cantón",
+      "Quienes vienen por un contrato de trabajo"
+    ],
+    "documents": [
+      "Pasaporte o documento de identidad de cada miembro de la familia",
+      "Contrato de trabajo o carta de la empresa",
+      "Contrato de alquiler o dirección en Suiza",
+      "Certificados de nacimiento y de matrimonio, si vienes en familia",
+      "Fotos tipo carné recientes"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu situación",
+        "description": "Desde Suiza o antes de llegar."
+      },
+      {
+        "title": "Hacemos tu plan",
+        "description": "Qué hacer primero y en qué orden."
+      },
+      {
+        "title": "Preparamos los documentos",
+        "description": "Formularios y papeles para cada gestión."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "Resolvemos las dudas que vayan saliendo."
+      }
+    ],
+    "box": {
+      "icon": "calendar",
+      "title": "Plazos clave al llegar",
+      "items": [
+        {
+          "date": "14 días",
+          "text": "Para registrarte en el municipio tras mudarte (en la mayoría de municipios de Zúrich)."
+        },
+        {
+          "date": "3 meses",
+          "text": "Para contratar el seguro médico obligatorio desde tu llegada."
+        }
+      ],
+      "note": "Los plazos pueden variar según el municipio y tu situación. Te lo confirmamos en la cita."
+    },
+    "price": "Te informamos del precio antes de empezar, según lo que necesites.",
+    "faqs": [
+      {
+        "question": "¿Puedo consultaros antes de llegar a Suiza?",
+        "answer": "Sí. Cuéntanos dónde estás y qué estás preparando, y te indicamos qué puedes adelantar y qué gestiones hay que hacer en persona al llegar."
+      },
+      {
+        "question": "¿Qué pasa si no contrato el seguro médico a tiempo?",
+        "answer": "El seguro médico básico es obligatorio. Si se contrata fuera de plazo, puede haber recargos y el cantón puede asignarte uno. Por eso conviene hacerlo cuanto antes."
+      },
+      {
+        "question": "¿Me ayudáis a buscar piso?",
+        "answer": "Sí, en nuestra sección de viviendas puedes ver opciones y te orientamos sobre los documentos que suelen pedir para alquilar."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende de las gestiones que necesites. Te damos el precio antes de empezar, sin compromiso."
+      }
+    ]
+  },
+  "gestoria-empresas": {
+    "parent": "gestoria",
+    "parent_title": "Gestoría",
+    "area": "Gestoría",
+    "title": "Gestiones para empresas",
+    "eyebrow": "GESTORÍA · EMPRESAS",
+    "headline": "Más tiempo para tu negocio, <strong>menos papeleo.</strong>",
+    "intro": "Si tienes un negocio o trabajas por tu cuenta en Suiza, te ayudamos con las gestiones administrativas del día a día para que puedas centrarte en tus clientes.",
+    "description": "Gestiones administrativas para empresas y autónomos en Suiza en español: altas, correspondencia, documentación y organización. Punto Hispano, Opfikon.",
+    "image": "service-empresas.jpg",
+    "image_alt": "Pareja de emprendedores revisando gestiones en el portátil",
+    "includes": [
+      {
+        "icon": "briefcase",
+        "title": "Alta como autónomo",
+        "text": "Te orientamos sobre los pasos para trabajar por tu cuenta y la documentación."
+      },
+      {
+        "icon": "mail",
+        "title": "Correspondencia oficial",
+        "text": "Te explicamos las cartas de la administración y preparamos las respuestas."
+      },
+      {
+        "icon": "doc",
+        "title": "Documentación ordenada",
+        "text": "Organizamos facturas y justificantes para que tu contabilidad no se atasque."
+      },
+      {
+        "icon": "user",
+        "title": "Trámites de personal",
+        "text": "Te orientamos en las gestiones al contratar a alguien."
+      },
+      {
+        "icon": "shield",
+        "title": "Seguros del negocio",
+        "text": "Revisamos con nuestro equipo de seguros qué coberturas necesita tu actividad."
+      },
+      {
+        "icon": "building",
+        "title": "Si vas a crear una empresa",
+        "text": "Te acompañamos desde la idea hasta los primeros trámites."
+      }
+    ],
+    "audience": [
+      "Autónomos que empiezan su actividad en Suiza",
+      "Pequeños negocios: hostelería, limpieza, construcción, comercio…",
+      "Emprendedores que quieren crear su empresa",
+      "Negocios que quieren delegar el papeleo"
+    ],
+    "documents": [
+      "Datos de tu negocio o de tu actividad",
+      "Las cartas oficiales que hayas recibido",
+      "Facturas y justificantes del periodo",
+      "Contratos de trabajo, si tienes personal",
+      "Tu permiso de residencia"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu negocio",
+        "description": "Qué haces y qué gestiones te quitan tiempo."
+      },
+      {
+        "title": "Vemos qué necesitas",
+        "description": "Ordenamos las prioridades y los plazos."
+      },
+      {
+        "title": "Nos ponemos con ello",
+        "description": "Preparamos las gestiones y te las explicamos."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "Un punto de apoyo cuando surja algo nuevo."
+      }
+    ],
+    "box": {
+      "icon": "building",
+      "title": "Todo en un solo lugar",
+      "items": [
+        {
+          "date": "Seguros",
+          "text": "Coberturas para tu actividad con nuestro equipo de seguros."
+        },
+        {
+          "date": "Digital",
+          "text": "Web, redes y marketing con nuestro equipo digital."
+        },
+        {
+          "date": "Vehículos",
+          "text": "Alquiler de furgonetas y taller para tu flota."
+        }
+      ],
+      "note": "Así no tienes que buscar un proveedor distinto para cada cosa."
+    },
+    "price": "Te preparamos un presupuesto según las gestiones que necesite tu negocio.",
+    "faqs": [
+      {
+        "question": "¿Lleváis la contabilidad completa?",
+        "answer": "Cuéntanos qué necesita tu negocio y te diremos cómo podemos ayudarte y con qué profesionales trabajamos si hace falta."
+      },
+      {
+        "question": "Todavía no tengo empresa, ¿podéis ayudarme?",
+        "answer": "Sí. Te orientamos desde la idea: forma jurídica, primeros trámites y lo que necesitas para empezar."
+      },
+      {
+        "question": "¿Puedo contratar solo una gestión puntual?",
+        "answer": "Sí. Puedes consultarnos por una gestión concreta o buscar un acompañamiento continuo."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende de las gestiones. Te damos el presupuesto antes de empezar, sin compromiso."
+      }
     ]
   }
 }

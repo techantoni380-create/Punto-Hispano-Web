@@ -162,7 +162,7 @@ h1 strong,h2 strong{font-weight:800;letter-spacing:-.05em}h3{letter-spacing:-.02
 .sd-box-price{background:var(--color-primary-soft);border-color:#f3d3d3}
 .sd-box-price .button{margin-top:6px}
 .sd-dates{margin:0;display:grid;gap:12px}
-.sd-dates div{display:grid;grid-template-columns:110px 1fr;gap:14px}
+.sd-dates div{display:grid;grid-template-columns:140px 1fr;gap:14px}
 .sd-dates dt{font-weight:800;color:var(--color-primary)}
 .sd-dates dd{margin:0;line-height:1.55}
 .sd-related{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:28px}
@@ -174,3 +174,4 @@ h1 strong,h2 strong{font-weight:800;letter-spacing:-.05em}h3{letter-spacing:-.02
 @media(max-width:960px){.sd-hero-grid,.sd-two,.sd-info{grid-template-columns:1fr;gap:36px}.sd-hero-media{order:-1}.sd-includes{grid-template-columns:repeat(2,minmax(0,1fr))}.sd-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.sd-hero{padding-block:10px 40px}.sd-includes,.sd-steps{grid-template-columns:1fr}.sd-panel,.sd-box{padding:24px}.sd-box{flex-direction:column}.sd-dates div{grid-template-columns:1fr;gap:2px}.sd-actions .button{flex:1 1 100%}}
 @media(max-width:680px){.sd-trust{flex-direction:column;gap:8px}.sd-trust li+li:before{display:none}.sd-includes article{display:grid;grid-template-columns:44px 1fr;gap:4px 16px;padding:20px}.sd-includes .sd-icon{width:44px;height:44px;grid-row:span 2}.sd-includes h3{margin:2px 0 4px}}
+@media(min-width:961px){.sd-includes.sd-n4{grid-template-columns:repeat(4,minmax(0,1fr))}}

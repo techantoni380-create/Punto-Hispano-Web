@@ -10,7 +10,8 @@
         "title": "Trámites administrativos",
         "description": "Orientación para entender una comunicación, preparar una solicitud o saber por dónde empezar.",
         "image": "service-legal.jpg",
-        "topic": "Trámites administrativos"
+        "topic": "Trámites administrativos",
+        "page": "gestoria-tramites"
       },
       {
         "title": "Declaración de impuestos",
@@ -23,25 +24,29 @@
         "title": "Documentación y formularios",
         "description": "Revisa los requisitos de tu gestión y organiza los documentos antes de dar el siguiente paso.",
         "image": "idiomas-inicial.jpg",
-        "topic": "Documentación y formularios"
+        "topic": "Documentación y formularios",
+        "page": "gestoria-documentacion"
       },
       {
         "title": "Currículum adaptado a Suiza",
         "description": "Adaptamos tu CV al mercado suizo y mejoramos tu foto de perfil para que se vea más profesional. Incluye una carta de recomendación y hasta 50 fotocopias. No es un servicio de búsqueda de empleo.",
         "image": "idiomas-trabajo.jpg",
-        "topic": "Currículum adaptado a Suiza"
+        "topic": "Currículum adaptado a Suiza",
+        "page": "gestoria-curriculum"
       },
       {
         "title": "Llegada a Suiza",
         "description": "Pon en orden tus primeras dudas sobre instalación, documentación y servicios cotidianos.",
         "image": "insurance-life.jpg",
-        "topic": "Llegada a Suiza"
+        "topic": "Llegada a Suiza",
+        "page": "gestoria-llegada"
       },
       {
         "title": "Gestiones para empresas",
         "description": "Cuéntanos qué tareas administrativas necesita tu negocio y revisamos cómo acompañarte.",
         "image": "service-empresas.jpg",
-        "topic": "Gestiones para empresas"
+        "topic": "Gestiones para empresas",
+        "page": "gestoria-empresas"
       }
     ],
     "steps": [
