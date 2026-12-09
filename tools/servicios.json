@@ -1,0 +1,61 @@
+{
+  "gestoria-impuestos": {
+    "parent": "gestoria",
+    "parent_title": "Gestoría",
+    "area": "Gestoría",
+    "title": "Declaración de impuestos",
+    "eyebrow": "GESTORÍA · IMPUESTOS",
+    "headline": "Tu declaración de impuestos, <strong>sin complicaciones.</strong>",
+    "intro": "Preparamos contigo tu declaración de impuestos en Suiza (Steuererklärung): revisamos tus documentos, aplicamos las deducciones que te corresponden y te explicamos cada paso en español.",
+    "description": "Declaración de impuestos en Suiza en español: preparación, deducciones, impuesto en la fuente (Quellensteuer) y prórrogas. Punto Hispano, Opfikon.",
+    "image": "service-gestoria.jpg",
+    "image_alt": "Preparación de documentos para la declaración de impuestos",
+    "includes": [
+      {"icon": "search", "title": "Revisión de tu situación", "text": "Analizamos tu caso: permiso de residencia, estado civil, hijos, ingresos y patrimonio."},
+      {"icon": "doc", "title": "Preparación y presentación", "text": "Rellenamos contigo la declaración del cantón y la presentamos dentro de plazo."},
+      {"icon": "coins", "title": "Deducciones", "text": "Revisamos los gastos deducibles: desplazamientos, comidas fuera de casa, 3.er pilar, seguro médico, guardería, formación…"},
+      {"icon": "percent", "title": "Impuesto en la fuente", "text": "Si tributas en la fuente (Quellensteuer), te orientamos sobre la declaración ordinaria posterior y las correcciones."},
+      {"icon": "clock", "title": "Prórroga del plazo", "text": "¿Te falta algún certificado? Solicitamos la prórroga para que no se te pase la fecha."},
+      {"icon": "check", "title": "Revisión de la liquidación", "text": "Cuando llegue la resolución de Hacienda (Veranlagung), la revisamos contigo y te explicamos el resultado."}
+    ],
+    "audience": [
+      "Personas asalariadas con permiso B, C o L",
+      "Quienes tributan en la fuente y deben o quieren pedir la declaración ordinaria",
+      "Familias con hijos y parejas con dos sueldos",
+      "Personas que llegan a Suiza o se van durante el año",
+      "Quienes tienen cuentas o una vivienda en su país de origen"
+    ],
+    "documents": [
+      "El formulario o la carta de la oficina de impuestos (Steueramt) con tu código de acceso",
+      "El certificado de salario (Lohnausweis) de cada empleador",
+      "Los certificados del 3.er pilar (3a) y de aportaciones voluntarias al 2.º pilar",
+      "Los extractos de tus cuentas bancarias a 31 de diciembre",
+      "Las primas del seguro médico y las facturas médicas no reembolsadas",
+      "Los gastos de guardería, formación y donaciones",
+      "Si tienes bienes en el extranjero: su valor y lo que rinden",
+      "La declaración del año anterior, si la tienes"
+    ],
+    "steps": [
+      {"title": "Pides cita", "description": "Por el formulario, por WhatsApp o pasando por la oficina en Opfikon."},
+      {"title": "Reúnes tus documentos", "description": "Te indicamos exactamente qué necesitas según tu caso."},
+      {"title": "Preparamos tu declaración", "description": "Aplicamos las deducciones y te la explicamos antes de presentarla."},
+      {"title": "La presentamos y hacemos seguimiento", "description": "Y revisamos contigo la liquidación cuando llegue."}
+    ],
+    "deadlines": {
+      "title": "Fechas importantes en el cantón de Zúrich",
+      "items": [
+        {"date": "31 de marzo", "text": "Plazo habitual para presentar la declaración del año anterior. Se puede pedir prórroga."},
+        {"date": "31 de marzo", "text": "Si tributas en la fuente y ganas menos de 120.000 CHF al año, último día para pedir la declaración ordinaria posterior."}
+      ],
+      "note": "Otros cantones pueden tener plazos distintos. Te lo confirmamos en la cita."
+    },
+    "price": "Te damos el precio antes de empezar, según la complejidad de tu caso y sin compromiso.",
+    "faqs": [
+      {"question": "¿Tengo que hacer la declaración si tributo en la fuente?", "answer": "Si ganas más de 120.000 CHF brutos al año, sí: la declaración ordinaria posterior es obligatoria. Si ganas menos, no es obligatoria, pero puedes pedirla antes del 31 de marzo del año siguiente. A veces conviene por las deducciones (3.er pilar, gastos profesionales…). Te ayudamos a valorarlo."},
+      {"question": "¿Qué pasa si no llego a tiempo?", "answer": "Se puede pedir una prórroga. Si no presentas la declaración, Hacienda puede ponerte una multa y calcular tus impuestos de oficio, normalmente en tu contra. Avísanos cuanto antes y lo organizamos."},
+      {"question": "Tengo una vivienda o cuentas en mi país, ¿tengo que declararlas?", "answer": "Sí. En Suiza se declara el patrimonio en todo el mundo. Los inmuebles en el extranjero no tributan aquí, pero se tienen en cuenta para calcular tu tipo impositivo. Te explicamos cómo declararlos correctamente."},
+      {"question": "¿Puedo hacerlo sin ir a la oficina?", "answer": "Cuéntanos tu caso y te indicamos cómo compartir los documentos de forma segura. Si lo prefieres, también puedes venir a nuestra oficina en Opfikon."},
+      {"question": "¿Cuánto cuesta?", "answer": "Depende de tu situación (ingresos, patrimonio, impuesto en la fuente, bienes en el extranjero…). Te damos el precio antes de empezar, sin compromiso."}
+    ]
+  }
+}
