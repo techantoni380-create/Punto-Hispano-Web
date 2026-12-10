@@ -175,3 +175,20 @@ h1 strong,h2 strong{font-weight:800;letter-spacing:-.05em}h3{letter-spacing:-.02
 @media(max-width:680px){.sd-hero{padding-block:10px 40px}.sd-includes,.sd-steps{grid-template-columns:1fr}.sd-panel,.sd-box{padding:24px}.sd-box{flex-direction:column}.sd-dates div{grid-template-columns:1fr;gap:2px}.sd-actions .button{flex:1 1 100%}}
 @media(max-width:680px){.sd-trust{flex-direction:column;gap:8px}.sd-trust li+li:before{display:none}.sd-includes article{display:grid;grid-template-columns:44px 1fr;gap:4px 16px;padding:20px}.sd-includes .sd-icon{width:44px;height:44px;grid-row:span 2}.sd-includes h3{margin:2px 0 4px}}
 @media(min-width:961px){.sd-includes.sd-n4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Página «Nuestros servicios» (sv-) */
+.sv-nav{position:sticky;top:0;z-index:5;background:#fff;border-block:1px solid #ebe8e4}
+.sv-nav .container{display:flex;gap:6px 26px;overflow-x:auto;padding-block:14px;scrollbar-width:none}
+.sv-nav a{flex:none;font-weight:700;font-size:.92rem;color:var(--color-text);white-space:nowrap}
+.sv-nav a:hover{color:var(--color-primary)}
+.sv-area{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.sv-intro h2{margin-bottom:12px}
+.sv-lead{font-size:1.15rem;font-weight:600;color:var(--color-text)}
+.sv-intro p{line-height:1.75}
+.sv-list{display:grid;gap:12px}
+.sv-item{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#fff;border:1px solid #e7e4e0;border-radius:10px;padding:18px 22px;color:var(--color-text);transition:border-color .2s,box-shadow .2s}
+.sv-item:hover{border-color:var(--color-primary);box-shadow:var(--shadow)}
+.sv-item strong{display:block;margin-bottom:3px}
+.sv-item small{display:block;color:var(--color-text-muted);font-size:.88rem;line-height:1.5}
+.sv-item svg{color:var(--color-primary);flex-shrink:0}
+[id]{scroll-margin-top:70px}
+@media(max-width:960px){.sv-area{grid-template-columns:1fr;gap:26px}}

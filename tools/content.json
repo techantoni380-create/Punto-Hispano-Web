@@ -86,40 +86,46 @@
     "image": "hero-seguros.jpg",
     "cards": [
       {
-        "title": "Salud",
-        "description": "Aclara tus dudas sobre las opciones de cobertura y los aspectos que debes revisar antes de elegir.",
+        "title": "Seguro de salud",
+        "description": "El seguro médico obligatorio, franquicias, modelos y complementarios, explicados en español.",
         "image": "insurance-health.jpg",
-        "topic": "Seguro de salud"
+        "topic": "Seguro de salud",
+        "page": "seguros-salud"
       },
       {
-        "title": "Hogar",
-        "description": "Consulta las alternativas para proteger tus pertenencias y las necesidades de tu vivienda.",
+        "title": "Seguro de hogar",
+        "description": "Protege tus muebles y pertenencias frente a incendio, agua y robo.",
         "image": "insurance-home.jpg",
-        "topic": "Seguro de hogar"
+        "topic": "Seguro de hogar",
+        "page": "seguros-hogar"
       },
       {
         "title": "Responsabilidad civil",
-        "description": "Infórmate sobre las coberturas y exclusiones que conviene conocer en tu vida cotidiana.",
+        "description": "Los daños que causas sin querer a otros, también en tu piso de alquiler.",
         "image": "insurance-civil.jpg",
-        "topic": "Responsabilidad civil"
+        "topic": "Responsabilidad civil",
+        "page": "seguros-responsabilidad-civil"
       },
       {
-        "title": "Vehículos",
-        "description": "Explora qué aspectos valorar según tu vehículo, su uso y la protección que buscas.",
+        "title": "Seguro de vehículos",
+        "description": "Responsabilidad civil obligatoria, casco parcial y casco total para tu coche o moto.",
         "image": "insurance-car.jpg",
-        "topic": "Seguro de vehículos"
+        "topic": "Seguro de vehículos",
+        "page": "seguros-vehiculos"
       },
       {
-        "title": "Vida",
-        "description": "Plantea tus objetivos de protección familiar y consulta qué opciones pueden ajustarse a ellos.",
+        "title": "Seguro de vida",
+        "description": "Protección para tu familia si te pasa algo, con o sin ahorro.",
         "image": "insurance-life.jpg",
-        "topic": "Seguro de vida"
+        "topic": "Seguro de vida",
+        "page": "seguros-vida"
       },
       {
         "title": "Pensiones y previsión",
-        "description": "Ordena tus preguntas sobre previsión y conoce los puntos que requieren una revisión personal.",
+        "description": "Los tres pilares, el 3a y tu jubilación en Suiza, sin sorpresas.",
         "image": "insurance-pension.jpg",
-        "topic": "Pensiones y previsión"
+        "topic": "Pensiones y previsión",
+        "page": "seguros-pensiones"
       }
     ],
     "steps": [
@@ -159,22 +165,25 @@
     "image": "hero-idiomas.jpg",
     "cards": [
       {
-        "title": "Estoy empezando",
-        "description": "Da tus primeros pasos y familiarízate con expresiones útiles para situaciones cotidianas.",
+        "title": "Alemán desde cero",
+        "description": "Grupos A1 para empezar desde cero, con apoyo en español.",
         "image": "idiomas-inicial.jpg",
-        "topic": "Alemán inicial"
+        "topic": "Alemán inicial",
+        "page": "idiomas-inicial"
       },
       {
-        "title": "Quiero ganar confianza",
-        "description": "Consulta opciones para practicar conversación y expresarte con mayor soltura.",
+        "title": "Ganar confianza en alemán",
+        "description": "Grupos A2 y clases para hablar con más soltura.",
         "image": "idiomas-conversacion.jpg",
-        "topic": "Conversación en alemán"
+        "topic": "Conversación en alemán",
+        "page": "idiomas-conversacion"
       },
       {
         "title": "Alemán para el trabajo",
-        "description": "Orienta tu aprendizaje hacia las situaciones y el vocabulario de tu entorno profesional.",
+        "description": "Vocabulario de tu sector, clientes y entrevistas. Clases a tu medida.",
         "image": "idiomas-trabajo.jpg",
-        "topic": "Alemán para el trabajo"
+        "topic": "Alemán para el trabajo",
+        "page": "idiomas-trabajo"
       }
     ],
     "steps": [
@@ -217,13 +226,15 @@
         "title": "Alquiler de vehículos",
         "description": "Indica qué vehículo necesitas y las fechas de tu desplazamiento para consultar disponibilidad y condiciones.",
         "image": "movilidad-alquiler.jpg",
-        "topic": "Alquiler de vehículos"
+        "topic": "Alquiler de vehículos",
+        "page": "movilidad-alquiler"
       },
       {
         "title": "Taller y mantenimiento",
         "description": "Explica el motivo de la visita y propone una fecha. El equipo confirmará la atención y los detalles.",
         "image": "movilidad-taller.jpg",
-        "topic": "Taller y mantenimiento"
+        "topic": "Taller y mantenimiento",
+        "page": "movilidad-taller"
       }
     ],
     "steps": [
@@ -266,37 +277,43 @@
         "title": "Diseño web",
         "description": "Una presencia digital que explique tus servicios, refleje tu marca y facilite el contacto desde cualquier pantalla.",
         "image": "digital-web.jpg",
-        "topic": "Diseño web"
+        "topic": "Diseño web",
+        "page": "digital-web"
       },
       {
         "title": "Tiendas online",
         "description": "Organiza tu catálogo y define cómo presentar tus productos y gestionar el proceso de compra.",
         "image": "digital-shop.jpg",
-        "topic": "Tiendas online"
+        "topic": "Tiendas online",
+        "page": "digital-tienda"
       },
       {
         "title": "CRM y automatización",
         "description": "Centraliza consultas y seguimiento. Identifica tareas repetitivas que puedan simplificarse.",
         "image": "digital-crm.jpg",
-        "topic": "CRM y automatización"
+        "topic": "CRM y automatización",
+        "page": "digital-crm"
       },
       {
         "title": "Marketing digital",
         "description": "Conecta tus objetivos de negocio con contenidos y acciones de comunicación coherentes.",
         "image": "digital-marketing.jpg",
-        "topic": "Marketing digital"
+        "topic": "Marketing digital",
+        "page": "digital-marketing"
       },
       {
         "title": "Identidad visual",
         "description": "Da consistencia a tu marca con una dirección visual que puedas aplicar en tus canales.",
         "image": "digital-identity.jpg",
-        "topic": "Identidad visual"
+        "topic": "Identidad visual",
+        "page": "digital-identidad"
       },
       {
         "title": "Soporte y mantenimiento",
         "description": "Consulta cómo mantener tus herramientas, resolver incidencias y planificar futuras mejoras.",
         "image": "digital-support.jpg",
-        "topic": "Soporte y mantenimiento"
+        "topic": "Soporte y mantenimiento",
+        "page": "digital-soporte"
       }
     ],
     "steps": [

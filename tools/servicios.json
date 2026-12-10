@@ -680,5 +680,1857 @@
         "answer": "Depende de las gestiones. Te damos el presupuesto antes de empezar, sin compromiso."
       }
     ]
+  },
+  "seguros-salud": {
+    "parent": "seguros",
+    "parent_title": "Seguros",
+    "area": "Seguros",
+    "cta": "Pedir asesoramiento",
+    "form_title": "Pide tu asesoramiento",
+    "price_title": "Sin compromiso",
+    "price_cta": "Pedir comparativa",
+    "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
+    "title": "Seguro de salud",
+    "eyebrow": "SEGUROS · SALUD",
+    "headline": "Tu seguro médico, <strong>bien elegido.</strong>",
+    "intro": "En Suiza el seguro médico básico es obligatorio y las diferencias de precio entre compañías y modelos son grandes. Te explicamos en español cómo funciona y te ayudamos a elegir el que mejor encaja contigo.",
+    "description": "Seguro médico en Suiza en español: seguro básico obligatorio, franquicias, modelos y seguros complementarios. Punto Hispano, Opfikon.",
+    "image": "insurance-health.jpg",
+    "image_alt": "Botiquín y fonendoscopio sobre una mesa",
+    "includes": [
+      {
+        "icon": "shield",
+        "title": "Seguro básico obligatorio",
+        "text": "Te explicamos qué cubre el seguro básico y cómo contratarlo dentro de plazo."
+      },
+      {
+        "icon": "coins",
+        "title": "Franquicia adecuada",
+        "text": "Calculamos contigo qué franquicia te conviene según tu salud y tu presupuesto."
+      },
+      {
+        "icon": "search",
+        "title": "Modelo de seguro",
+        "text": "Médico de familia, consulta telefónica, centro de salud…: te explicamos cada modelo y lo que ahorras."
+      },
+      {
+        "icon": "doc",
+        "title": "Seguros complementarios",
+        "text": "Dental, hospitalización, medicina alternativa…: revisamos qué te interesa añadir."
+      },
+      {
+        "icon": "clock",
+        "title": "Cambio de compañía",
+        "text": "Te avisamos de los plazos para cambiar de seguro sin perder cobertura."
+      },
+      {
+        "icon": "check",
+        "title": "Ayudas a la prima",
+        "text": "Revisamos si puedes pedir la reducción de la prima del seguro médico."
+      }
+    ],
+    "audience": [
+      "Personas recién llegadas que tienen que contratar su seguro",
+      "Familias que quieren revisar el seguro de todos",
+      "Quienes pagan mucho y quieren ahorrar",
+      "Quienes no entienden su póliza o sus facturas"
+    ],
+    "documents": [
+      "Tu póliza actual, si ya tienes seguro",
+      "Tu permiso de residencia y la fecha de llegada a Suiza",
+      "Los datos de los miembros de la familia que quieres asegurar",
+      "Las últimas facturas o la liquidación anual, si quieres revisarlas"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu situación",
+        "description": "Qué tienes ahora y qué quieres proteger."
+      },
+      {
+        "title": "Comparamos opciones",
+        "description": "Te explicamos coberturas, franquicias y precios."
+      },
+      {
+        "title": "Eliges con calma",
+        "description": "Sin presión: tú decides qué te conviene."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "En los cambios, en los siniestros y en cada renovación."
+      }
+    ],
+    "box": {
+      "icon": "calendar",
+      "title": "Plazos que conviene conocer",
+      "items": [
+        {
+          "date": "3 meses",
+          "text": "Para contratar el seguro básico desde que llegas a Suiza."
+        },
+        {
+          "date": "30 de noviembre",
+          "text": "Fecha habitual para cambiar de seguro básico para el 1 de enero (la carta debe llegar antes)."
+        },
+        {
+          "date": "Septiembre",
+          "text": "Las compañías comunican las primas del año siguiente: buen momento para comparar."
+        }
+      ],
+      "note": "Los seguros complementarios tienen sus propios plazos de cancelación. Te los revisamos."
+    },
+    "price": "Te explicamos las opciones y su coste antes de decidir. Pedir información no te obliga a contratar nada.",
+    "faqs": [
+      {
+        "question": "¿Es obligatorio el seguro médico?",
+        "answer": "Sí. Toda persona que reside en Suiza debe tener el seguro básico. Si llegas, tienes tres meses para contratarlo y la cobertura se aplica desde tu llegada."
+      },
+      {
+        "question": "¿Qué es la franquicia?",
+        "answer": "Es la parte de los gastos médicos que pagas tú cada año antes de que el seguro empiece a pagar. Una franquicia alta abarata la prima, pero te conviene solo si vas poco al médico."
+      },
+      {
+        "question": "¿Puedo cambiar de compañía?",
+        "answer": "Sí. El seguro básico se puede cambiar cada año respetando los plazos. Las compañías no pueden rechazarte para el seguro básico."
+      },
+      {
+        "question": "¿Los complementarios son obligatorios?",
+        "answer": "No. Son voluntarios y la compañía puede pedirte un cuestionario de salud. Te ayudamos a ver si te compensan."
+      }
+    ]
+  },
+  "seguros-hogar": {
+    "parent": "seguros",
+    "parent_title": "Seguros",
+    "area": "Seguros",
+    "cta": "Pedir asesoramiento",
+    "form_title": "Pide tu asesoramiento",
+    "price_title": "Sin compromiso",
+    "price_cta": "Pedir comparativa",
+    "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
+    "title": "Seguro de hogar",
+    "eyebrow": "SEGUROS · HOGAR",
+    "headline": "Lo que hay en tu casa, <strong>protegido.</strong>",
+    "intro": "El seguro de hogar protege tus muebles, aparatos y objetos personales frente a incendios, daños por agua, robos y otros imprevistos. Te ayudamos a asegurar lo que tienes, ni más ni menos.",
+    "description": "Seguro de hogar en Suiza en español: protección de tus pertenencias frente a incendio, agua, robo y rotura de cristales. Punto Hispano, Opfikon.",
+    "image": "insurance-home.jpg",
+    "image_alt": "Salón luminoso de una vivienda",
+    "includes": [
+      {
+        "icon": "home",
+        "title": "Valor de tus pertenencias",
+        "text": "Calculamos contigo cuánto vale lo que tienes, para no quedarte corto."
+      },
+      {
+        "icon": "shield",
+        "title": "Incendio y daños por agua",
+        "text": "Las coberturas básicas que todo hogar debería tener."
+      },
+      {
+        "icon": "search",
+        "title": "Robo",
+        "text": "Robo en casa y, si quieres, también fuera de ella (por ejemplo, la bici)."
+      },
+      {
+        "icon": "doc",
+        "title": "Cristales y extras",
+        "text": "Te explicamos las coberturas opcionales y si te compensan."
+      },
+      {
+        "icon": "percent",
+        "title": "Combinado con responsabilidad civil",
+        "text": "Muchas compañías lo ofrecen junto con la RC privada: lo comparamos."
+      },
+      {
+        "icon": "check",
+        "title": "Ayuda en los siniestros",
+        "text": "Si pasa algo, te orientamos para declararlo correctamente."
+      }
+    ],
+    "audience": [
+      "Quienes se mudan a un piso nuevo",
+      "Personas que viven de alquiler o en propiedad",
+      "Quienes tienen bicicletas, aparatos o equipos de valor",
+      "Quienes tienen un seguro antiguo y no saben qué cubre"
+    ],
+    "documents": [
+      "Tu póliza actual, si tienes una",
+      "Tu dirección y el tamaño de la vivienda",
+      "Una idea del valor de tus muebles y aparatos",
+      "Facturas de objetos de valor (joyas, bicicletas, equipos)"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu situación",
+        "description": "Qué tienes ahora y qué quieres proteger."
+      },
+      {
+        "title": "Comparamos opciones",
+        "description": "Te explicamos coberturas, franquicias y precios."
+      },
+      {
+        "title": "Eliges con calma",
+        "description": "Sin presión: tú decides qué te conviene."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "En los cambios, en los siniestros y en cada renovación."
+      }
+    ],
+    "box": {
+      "icon": "home",
+      "title": "Antes de contratar, revisa",
+      "items": [
+        {
+          "date": "Suma asegurada",
+          "text": "Que cubra el valor real de todo lo que tienes."
+        },
+        {
+          "date": "Franquicia",
+          "text": "Cuánto pagas tú en cada siniestro."
+        },
+        {
+          "date": "Fuera de casa",
+          "text": "Si te cubre el robo fuera de la vivienda."
+        }
+      ],
+      "note": "Te lo explicamos con tu póliza delante."
+    },
+    "price": "Te explicamos las opciones y su coste antes de decidir. Pedir información no te obliga a contratar nada.",
+    "faqs": [
+      {
+        "question": "¿Es obligatorio el seguro de hogar?",
+        "answer": "En la mayoría de cantones no es obligatorio, pero es muy recomendable. En algunos cantones sí lo es el seguro de incendio de los bienes. Te confirmamos lo que se aplica a tu caso."
+      },
+      {
+        "question": "¿Me cubre si se me inunda el piso?",
+        "answer": "Los daños por agua en tus pertenencias suelen estar cubiertos. Los daños al edificio corresponden al seguro del propietario. Te explicamos qué cubre cada uno."
+      },
+      {
+        "question": "¿Y si me roban la bicicleta?",
+        "answer": "Depende de si tienes contratada la cobertura de robo fuera de casa. Lo revisamos contigo."
+      },
+      {
+        "question": "¿Qué hago si tengo un siniestro?",
+        "answer": "Avisa cuanto antes a la compañía, guarda las pruebas (fotos, facturas, denuncia si hay robo) y escríbenos: te ayudamos con la declaración."
+      }
+    ]
+  },
+  "seguros-responsabilidad-civil": {
+    "parent": "seguros",
+    "parent_title": "Seguros",
+    "area": "Seguros",
+    "cta": "Pedir asesoramiento",
+    "form_title": "Pide tu asesoramiento",
+    "price_title": "Sin compromiso",
+    "price_cta": "Pedir comparativa",
+    "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
+    "title": "Responsabilidad civil",
+    "eyebrow": "SEGUROS · RESPONSABILIDAD CIVIL",
+    "headline": "Si causas un daño, <strong>que no te cueste caro.</strong>",
+    "intro": "El seguro de responsabilidad civil privada paga los daños que tú o tu familia causáis sin querer a otras personas o a sus cosas. En Suiza es casi imprescindible, sobre todo si vives de alquiler.",
+    "description": "Seguro de responsabilidad civil privada en Suiza en español: daños a terceros y daños en la vivienda de alquiler. Punto Hispano, Opfikon.",
+    "image": "insurance-civil.jpg",
+    "image_alt": "Padre e hijo jugando al fútbol en un parque",
+    "includes": [
+      {
+        "icon": "shield",
+        "title": "Daños a terceros",
+        "text": "Cubre los daños que causas sin querer a otras personas o a sus cosas."
+      },
+      {
+        "icon": "home",
+        "title": "Daños en tu piso de alquiler",
+        "text": "Revisamos que cubra los desperfectos en la vivienda que alquilas."
+      },
+      {
+        "icon": "user",
+        "title": "Toda la familia",
+        "text": "Puede incluir a tu pareja y a tus hijos en la misma póliza."
+      },
+      {
+        "icon": "search",
+        "title": "Defensa ante reclamaciones",
+        "text": "El seguro también te defiende si te reclaman algo injustificado."
+      },
+      {
+        "icon": "percent",
+        "title": "Junto con el seguro de hogar",
+        "text": "Comparamos si te sale mejor combinarlo con el seguro de hogar."
+      },
+      {
+        "icon": "check",
+        "title": "Ayuda si pasa algo",
+        "text": "Te orientamos para declarar el daño correctamente."
+      }
+    ],
+    "audience": [
+      "Quienes alquilan un piso (muchos propietarios lo piden)",
+      "Familias con niños",
+      "Personas con mascotas",
+      "Quienes practican deporte o van en bicicleta"
+    ],
+    "documents": [
+      "Tu póliza actual, si tienes una",
+      "Los miembros de la familia que quieres incluir",
+      "Si tienes perro u otros animales",
+      "Tu contrato de alquiler, si te piden el seguro"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu situación",
+        "description": "Qué tienes ahora y qué quieres proteger."
+      },
+      {
+        "title": "Comparamos opciones",
+        "description": "Te explicamos coberturas, franquicias y precios."
+      },
+      {
+        "title": "Eliges con calma",
+        "description": "Sin presión: tú decides qué te conviene."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "En los cambios, en los siniestros y en cada renovación."
+      }
+    ],
+    "box": {
+      "icon": "search",
+      "title": "Ejemplos de lo que suele cubrir",
+      "items": [
+        {
+          "date": "En casa",
+          "text": "Una mancha o un daño en el parqué del piso alquilado."
+        },
+        {
+          "date": "En la calle",
+          "text": "Golpeas un coche aparcado con la bicicleta."
+        },
+        {
+          "date": "Niños",
+          "text": "Tu hijo rompe algo en casa de un amigo."
+        }
+      ],
+      "note": "Cada póliza tiene sus condiciones y exclusiones: te las explicamos."
+    },
+    "price": "Te explicamos las opciones y su coste antes de decidir. Pedir información no te obliga a contratar nada.",
+    "faqs": [
+      {
+        "question": "¿Es obligatorio?",
+        "answer": "No por ley, pero muchos propietarios lo exigen para alquilar y es muy recomendable porque un solo daño puede salir muy caro."
+      },
+      {
+        "question": "¿Cubre los daños que yo me causo?",
+        "answer": "No. La responsabilidad civil cubre daños a otros. Para tus propias cosas está el seguro de hogar."
+      },
+      {
+        "question": "¿Cubre al conducir un coche?",
+        "answer": "Para el coche existe un seguro de responsabilidad civil propio y obligatorio. Algunas pólizas privadas cubren ocasionalmente vehículos prestados: lo revisamos."
+      },
+      {
+        "question": "¿Puedo incluir a mi pareja?",
+        "answer": "Sí, normalmente se puede asegurar a toda la familia que vive contigo en la misma póliza."
+      }
+    ]
+  },
+  "seguros-vehiculos": {
+    "parent": "seguros",
+    "parent_title": "Seguros",
+    "area": "Seguros",
+    "cta": "Pedir asesoramiento",
+    "form_title": "Pide tu asesoramiento",
+    "price_title": "Sin compromiso",
+    "price_cta": "Pedir comparativa",
+    "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
+    "title": "Seguro de vehículos",
+    "eyebrow": "SEGUROS · VEHÍCULOS",
+    "headline": "Tu coche asegurado, <strong>a tu medida.</strong>",
+    "intro": "Para circular en Suiza necesitas al menos el seguro de responsabilidad civil del vehículo. Te explicamos las coberturas adicionales y te ayudamos a elegir la que conviene según tu coche y cómo lo usas.",
+    "description": "Seguro de coche y moto en Suiza en español: responsabilidad civil obligatoria, casco parcial y casco total. Punto Hispano, Opfikon.",
+    "image": "insurance-car.jpg",
+    "image_alt": "Coche aparcado junto a un lago con montañas al fondo",
+    "includes": [
+      {
+        "icon": "shield",
+        "title": "Responsabilidad civil obligatoria",
+        "text": "El seguro mínimo para matricular y circular con tu vehículo."
+      },
+      {
+        "icon": "search",
+        "title": "Casco parcial",
+        "text": "Robo, incendio, cristales, fenómenos naturales y daños de animales."
+      },
+      {
+        "icon": "doc",
+        "title": "Casco total",
+        "text": "También los daños de tu propio vehículo, aunque el accidente sea culpa tuya."
+      },
+      {
+        "icon": "coins",
+        "title": "Bonificación y franquicia",
+        "text": "Te explicamos cómo afectan tu historial y la franquicia al precio."
+      },
+      {
+        "icon": "clock",
+        "title": "Cambio y matriculación",
+        "text": "Te orientamos al importar un vehículo, cambiar de coche o de compañía."
+      },
+      {
+        "icon": "check",
+        "title": "Ayuda en los siniestros",
+        "text": "Si tienes un accidente, te orientamos para declararlo."
+      }
+    ],
+    "audience": [
+      "Quienes compran o importan un coche o una moto",
+      "Conductores recién llegados a Suiza",
+      "Quienes quieren revisar si pagan demasiado",
+      "Autónomos con furgoneta de trabajo"
+    ],
+    "documents": [
+      "El permiso de circulación o los datos del vehículo",
+      "Tu permiso de conducir",
+      "Tu póliza actual y tu historial de siniestros",
+      "Si vienes de otro país, el certificado de siniestralidad de tu aseguradora"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu situación",
+        "description": "Qué tienes ahora y qué quieres proteger."
+      },
+      {
+        "title": "Comparamos opciones",
+        "description": "Te explicamos coberturas, franquicias y precios."
+      },
+      {
+        "title": "Eliges con calma",
+        "description": "Sin presión: tú decides qué te conviene."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "En los cambios, en los siniestros y en cada renovación."
+      }
+    ],
+    "box": {
+      "icon": "search",
+      "title": "Las tres coberturas, de un vistazo",
+      "items": [
+        {
+          "date": "RC",
+          "text": "Obligatoria. Daños que causas a otros."
+        },
+        {
+          "date": "Casco parcial",
+          "text": "Robo, incendio, cristales, granizo, animales."
+        },
+        {
+          "date": "Casco total",
+          "text": "Además, los daños a tu propio vehículo."
+        }
+      ],
+      "note": "Para coches nuevos o de valor, el casco total suele tener sentido."
+    },
+    "price": "Te explicamos las opciones y su coste antes de decidir. Pedir información no te obliga a contratar nada.",
+    "faqs": [
+      {
+        "question": "¿Sirve mi historial de mi país?",
+        "answer": "Muchas aseguradoras tienen en cuenta el certificado de siniestralidad de tu compañía anterior. Tráelo y lo valoramos."
+      },
+      {
+        "question": "¿Qué seguro necesito para matricular?",
+        "answer": "La responsabilidad civil del vehículo. La aseguradora emite un justificante que necesitas para la oficina de tráfico."
+      },
+      {
+        "question": "¿Me conviene el casco total?",
+        "answer": "Depende del valor y la antigüedad del vehículo y de cómo lo financias. Te ayudamos a decidir."
+      },
+      {
+        "question": "¿Tenéis también alquiler y taller?",
+        "answer": "Sí. En nuestra sección de movilidad tienes alquiler de vehículos y taller."
+      }
+    ]
+  },
+  "seguros-vida": {
+    "parent": "seguros",
+    "parent_title": "Seguros",
+    "area": "Seguros",
+    "cta": "Pedir asesoramiento",
+    "form_title": "Pide tu asesoramiento",
+    "price_title": "Sin compromiso",
+    "price_cta": "Pedir comparativa",
+    "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
+    "title": "Seguro de vida",
+    "eyebrow": "SEGUROS · VIDA",
+    "headline": "Tranquilidad <strong>para los tuyos.</strong>",
+    "intro": "Un seguro de vida protege a tu familia si te pasa algo y, en algunos casos, también te ayuda a ahorrar. Te explicamos las opciones con claridad para que decidas qué necesitas de verdad.",
+    "description": "Seguro de vida en Suiza en español: seguro de riesgo, ahorro vinculado y protección familiar. Punto Hispano, Opfikon.",
+    "image": "insurance-life.jpg",
+    "image_alt": "Familia contemplando un lago y las montañas",
+    "includes": [
+      {
+        "icon": "user",
+        "title": "Protección familiar",
+        "text": "Calculamos qué capital necesitaría tu familia si faltaras."
+      },
+      {
+        "icon": "shield",
+        "title": "Seguro de riesgo",
+        "text": "Protección pura en caso de fallecimiento o invalidez, a un precio ajustado."
+      },
+      {
+        "icon": "coins",
+        "title": "Seguro con ahorro",
+        "text": "Te explicamos los seguros que combinan protección y ahorro, y sus condiciones."
+      },
+      {
+        "icon": "home",
+        "title": "Hipoteca y préstamos",
+        "text": "Protección para que tu familia pueda mantener la vivienda."
+      },
+      {
+        "icon": "percent",
+        "title": "Ventajas fiscales",
+        "text": "Te orientamos sobre cómo encaja con el 3.er pilar y tu declaración."
+      },
+      {
+        "icon": "check",
+        "title": "Revisión de pólizas",
+        "text": "Revisamos lo que ya tienes para que no pagues de más."
+      }
+    ],
+    "audience": [
+      "Familias con hijos",
+      "Parejas que dependen de dos sueldos",
+      "Quienes tienen una hipoteca o un préstamo",
+      "Autónomos que quieren proteger su negocio y su familia"
+    ],
+    "documents": [
+      "Tus pólizas actuales, si tienes alguna",
+      "Datos de tu familia y de tus ingresos aproximados",
+      "Tu hipoteca o préstamos, si los tienes",
+      "Tu certificado de pensiones (2.º pilar), si lo tienes a mano"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu situación",
+        "description": "Qué tienes ahora y qué quieres proteger."
+      },
+      {
+        "title": "Comparamos opciones",
+        "description": "Te explicamos coberturas, franquicias y precios."
+      },
+      {
+        "title": "Eliges con calma",
+        "description": "Sin presión: tú decides qué te conviene."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "En los cambios, en los siniestros y en cada renovación."
+      }
+    ],
+    "box": {
+      "icon": "search",
+      "title": "Antes de firmar, pregúntate",
+      "items": [
+        {
+          "date": "¿Cuánto?",
+          "text": "Qué capital necesitaría tu familia."
+        },
+        {
+          "date": "¿Cuánto tiempo?",
+          "text": "Hasta cuándo necesitas la protección."
+        },
+        {
+          "date": "¿Riesgo o ahorro?",
+          "text": "Si solo quieres protección o también ahorrar."
+        }
+      ],
+      "note": "Te ayudamos a responderlo con números."
+    },
+    "price": "Te explicamos las opciones y su coste antes de decidir. Pedir información no te obliga a contratar nada.",
+    "faqs": [
+      {
+        "question": "¿Necesito un seguro de vida?",
+        "answer": "Si alguien depende de tus ingresos (hijos, pareja, una hipoteca), suele ser recomendable. Si no, puede que no lo necesites. Te lo decimos con sinceridad."
+      },
+      {
+        "question": "¿Qué diferencia hay entre riesgo y ahorro?",
+        "answer": "El seguro de riesgo solo protege y suele ser más barato. El de ahorro combina protección y ahorro, pero tiene compromisos a largo plazo que conviene entender bien."
+      },
+      {
+        "question": "¿Me piden revisión médica?",
+        "answer": "Normalmente hay un cuestionario de salud y, según el capital, puede haber pruebas. Te explicamos el proceso."
+      },
+      {
+        "question": "¿Puedo cancelarlo?",
+        "answer": "Depende del tipo de seguro. En los de ahorro, cancelar pronto puede tener costes. Lo revisamos antes de firmar."
+      }
+    ]
+  },
+  "seguros-pensiones": {
+    "parent": "seguros",
+    "parent_title": "Seguros",
+    "area": "Seguros",
+    "cta": "Pedir asesoramiento",
+    "form_title": "Pide tu asesoramiento",
+    "price_title": "Sin compromiso",
+    "price_cta": "Pedir comparativa",
+    "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
+    "title": "Pensiones y previsión",
+    "eyebrow": "SEGUROS · PENSIONES",
+    "headline": "Tu jubilación en Suiza, <strong>sin sorpresas.</strong>",
+    "intro": "El sistema de pensiones suizo tiene tres pilares y no siempre es fácil saber cuánto vas a cobrar. Te explicamos cómo funciona en español y te ayudamos a planificar tu previsión.",
+    "description": "Pensiones y previsión en Suiza en español: los tres pilares, 3.er pilar (3a), lagunas de cotización y planificación de la jubilación. Punto Hispano, Opfikon.",
+    "image": "insurance-pension.jpg",
+    "image_alt": "Pareja mayor sentada en un banco frente a un lago",
+    "includes": [
+      {
+        "icon": "search",
+        "title": "Los tres pilares",
+        "text": "Te explicamos el AVS/AHV, la previsión profesional y el 3.er pilar."
+      },
+      {
+        "icon": "doc",
+        "title": "Tu certificado de pensiones",
+        "text": "Leemos contigo tu certificado del 2.º pilar y lo que significa."
+      },
+      {
+        "icon": "coins",
+        "title": "3.er pilar (3a)",
+        "text": "Ahorro para la jubilación que además reduce tus impuestos."
+      },
+      {
+        "icon": "clock",
+        "title": "Lagunas de cotización",
+        "text": "Revisamos si te faltan años de cotización y cómo afecta a tu pensión."
+      },
+      {
+        "icon": "percent",
+        "title": "Si dejas Suiza",
+        "text": "Te orientamos sobre qué pasa con tus ahorros de pensión si te vas."
+      },
+      {
+        "icon": "check",
+        "title": "Plan de previsión",
+        "text": "Ordenamos tus opciones para que decidas con información."
+      }
+    ],
+    "audience": [
+      "Personas que trabajan en Suiza y quieren entender su pensión",
+      "Quienes quieren ahorrar impuestos con el 3.er pilar",
+      "Quienes llegaron a Suiza ya adultos",
+      "Quienes piensan volver a su país en el futuro"
+    ],
+    "documents": [
+      "Tu certificado de pensiones (2.º pilar) de este año",
+      "Tu extracto de cuenta individual del AVS/AHV, si lo tienes",
+      "Tus cuentas o pólizas del 3.er pilar",
+      "Tu último certificado de salario"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu situación",
+        "description": "Qué tienes ahora y qué quieres proteger."
+      },
+      {
+        "title": "Comparamos opciones",
+        "description": "Te explicamos coberturas, franquicias y precios."
+      },
+      {
+        "title": "Eliges con calma",
+        "description": "Sin presión: tú decides qué te conviene."
+      },
+      {
+        "title": "Te acompañamos",
+        "description": "En los cambios, en los siniestros y en cada renovación."
+      }
+    ],
+    "box": {
+      "icon": "search",
+      "title": "Los tres pilares, en breve",
+      "items": [
+        {
+          "date": "1.er pilar",
+          "text": "AVS/AHV: pensión pública básica, obligatoria."
+        },
+        {
+          "date": "2.º pilar",
+          "text": "Previsión profesional a través de tu empresa."
+        },
+        {
+          "date": "3.er pilar",
+          "text": "Ahorro privado voluntario, con ventajas fiscales en el 3a."
+        }
+      ],
+      "note": "Juntos deberían permitirte mantener tu nivel de vida al jubilarte."
+    },
+    "price": "Te explicamos las opciones y su coste antes de decidir. Pedir información no te obliga a contratar nada.",
+    "faqs": [
+      {
+        "question": "¿Cuánto puedo aportar al 3a?",
+        "answer": "Hay un máximo anual que fija la Confederación y que depende de si tienes 2.º pilar. Te confirmamos el importe vigente en la cita."
+      },
+      {
+        "question": "¿Qué pasa con mi pensión si me voy de Suiza?",
+        "answer": "Depende del país al que vayas y del pilar. En algunos casos se puede retirar el capital y en otros no. Te lo explicamos según tu caso."
+      },
+      {
+        "question": "¿Cómo sé si tengo lagunas en el AVS?",
+        "answer": "Puedes pedir un extracto de tu cuenta individual. Te ayudamos a pedirlo y a interpretarlo."
+      },
+      {
+        "question": "¿Es mejor el 3a en banco o en seguro?",
+        "answer": "Cada opción tiene ventajas e inconvenientes. Te ayudamos a compararlas según tu edad y tus objetivos."
+      }
+    ]
+  },
+  "idiomas-inicial": {
+    "parent": "idiomas",
+    "parent_title": "Idiomas",
+    "area": "Idiomas",
+    "cta": "Inscríbete",
+    "whatsapp": "https://wa.me/41772054980",
+    "form": "courses",
+    "form_title": "Inscríbete o pide información",
+    "price_title": "Precio",
+    "price": "Cursos en grupo: 290 CHF al mes, más 60 CHF del libro. Las clases particulares se presupuestan según tus necesidades.",
+    "price_cta": "Reservar plaza",
+    "documents_eyebrow": "ANTES DE EMPEZAR",
+    "documents_title": "Lo que necesitas",
+    "documents_note": "Si no sabes tu nivel, te ayudamos a averiguarlo antes de empezar.",
+    "box_courses": true,
+    "title": "Alemán desde cero",
+    "eyebrow": "IDIOMAS · NIVEL INICIAL",
+    "headline": "Tus primeras palabras <strong>en alemán.</strong>",
+    "intro": "Si estás empezando, nuestros grupos de nivel A1 te dan la base para defenderte en el día a día: presentarte, comprar, ir al médico o entender una carta sencilla. Con explicaciones también en español.",
+    "description": "Cursos de alemán para principiantes (A1) en Opfikon, con apoyo en español. Grupos reducidos, horarios de tarde y sábados.",
+    "image": "idiomas-inicial.jpg",
+    "image_alt": "Alumna tomando apuntes en clase de alemán",
+    "levels": [
+      "Inicial / A1",
+      "No lo sé",
+      "A2"
+    ],
+    "levels_filter": [
+      "A1"
+    ],
+    "includes": [
+      {
+        "icon": "chat",
+        "title": "Alemán para el día a día",
+        "text": "Frases y situaciones que vas a usar desde el primer día."
+      },
+      {
+        "icon": "doc",
+        "title": "Gramática sin miedo",
+        "text": "Las bases explicadas paso a paso, con apoyo en español."
+      },
+      {
+        "icon": "user",
+        "title": "Grupos reducidos",
+        "text": "Para que puedas participar y preguntar en cada clase."
+      },
+      {
+        "icon": "calendar",
+        "title": "Horarios compatibles",
+        "text": "Grupos entre semana por la tarde y los sábados."
+      },
+      {
+        "icon": "copy",
+        "title": "Libro de curso",
+        "text": "Material completo para seguir el curso y repasar en casa."
+      },
+      {
+        "icon": "check",
+        "title": "Paso a paso hasta A2",
+        "text": "Al terminar, puedes continuar en el siguiente nivel."
+      }
+    ],
+    "audience": [
+      "Personas que empiezan desde cero",
+      "Quienes saben algo pero sin base",
+      "Recién llegados que necesitan defenderse cuanto antes",
+      "Quienes prefieren aprender con explicaciones en español"
+    ],
+    "documents": [
+      "Ganas de aprender",
+      "Disponibilidad para el horario del grupo",
+      "El libro del curso (te lo damos nosotros)"
+    ],
+    "steps": [
+      {
+        "title": "Nos escribes",
+        "description": "Por el formulario o por WhatsApp."
+      },
+      {
+        "title": "Vemos tu nivel",
+        "description": "Y elegimos el grupo o las clases que te encajan."
+      },
+      {
+        "title": "Reservas tu plaza",
+        "description": "Las plazas de cada grupo son limitadas."
+      },
+      {
+        "title": "Empiezas a aprender",
+        "description": "Con un grupo pequeño y en un ambiente cercano."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Necesito saber algo de alemán?",
+        "answer": "No. Los grupos A1.1 empiezan desde cero. Si ya sabes algo, te orientamos al grupo A1.2 o A1."
+      },
+      {
+        "question": "¿Las clases son en español?",
+        "answer": "Las clases son de alemán, pero el profesorado puede apoyarse en el español para explicar lo que haga falta."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "290 CHF al mes, más 60 CHF del libro."
+      },
+      {
+        "question": "¿Hay clases particulares?",
+        "answer": "Sí. Si los horarios no te encajan o prefieres ir a tu ritmo, pregúntanos por las clases particulares."
+      }
+    ]
+  },
+  "idiomas-conversacion": {
+    "parent": "idiomas",
+    "parent_title": "Idiomas",
+    "area": "Idiomas",
+    "cta": "Inscríbete",
+    "whatsapp": "https://wa.me/41772054980",
+    "form": "courses",
+    "form_title": "Inscríbete o pide información",
+    "price_title": "Precio",
+    "price": "Cursos en grupo: 290 CHF al mes, más 60 CHF del libro. Las clases particulares se presupuestan según tus necesidades.",
+    "price_cta": "Reservar plaza",
+    "documents_eyebrow": "ANTES DE EMPEZAR",
+    "documents_title": "Lo que necesitas",
+    "documents_note": "Si no sabes tu nivel, te ayudamos a averiguarlo antes de empezar.",
+    "box_courses": true,
+    "title": "Ganar confianza en alemán",
+    "eyebrow": "IDIOMAS · CONVERSACIÓN",
+    "headline": "Atrévete a hablar <strong>alemán.</strong>",
+    "intro": "Si ya tienes una base pero te cuesta hablar, nuestros grupos A2 y las clases particulares te ayudan a ganar soltura, ampliar vocabulario y entender mejor lo que te dicen.",
+    "description": "Cursos de alemán A2 y clases de conversación en Opfikon, con apoyo en español. Gana soltura para tu vida en Suiza.",
+    "image": "idiomas-conversacion.jpg",
+    "image_alt": "Grupo de alumnos conversando en clase",
+    "levels": [
+      "A2",
+      "B1",
+      "B2 o superior",
+      "No lo sé"
+    ],
+    "levels_filter": [
+      "A2"
+    ],
+    "includes": [
+      {
+        "icon": "chat",
+        "title": "Más práctica oral",
+        "text": "Clases pensadas para que hables desde el primer minuto."
+      },
+      {
+        "icon": "search",
+        "title": "Comprensión",
+        "text": "Entender conversaciones, avisos y llamadas de la vida real."
+      },
+      {
+        "icon": "doc",
+        "title": "Gramática útil",
+        "text": "Repaso de lo que más necesitas para expresarte bien."
+      },
+      {
+        "icon": "user",
+        "title": "Grupos reducidos",
+        "text": "Más tiempo para participar y recibir correcciones."
+      },
+      {
+        "icon": "calendar",
+        "title": "Clases particulares",
+        "text": "Si buscas un nivel más alto o un horario a tu medida."
+      },
+      {
+        "icon": "check",
+        "title": "Hacia el B1",
+        "text": "Sigue avanzando hacia el nivel que te piden muchos trámites."
+      }
+    ],
+    "audience": [
+      "Personas con nivel A1 terminado",
+      "Quienes entienden algo pero no se atreven a hablar",
+      "Quienes quieren preparar el siguiente nivel",
+      "Quienes necesitan alemán para el trabajo o los trámites"
+    ],
+    "documents": [
+      "Tu nivel aproximado o tu último certificado, si lo tienes",
+      "Disponibilidad para el horario del grupo",
+      "El libro del curso (te lo damos nosotros)"
+    ],
+    "steps": [
+      {
+        "title": "Nos escribes",
+        "description": "Por el formulario o por WhatsApp."
+      },
+      {
+        "title": "Vemos tu nivel",
+        "description": "Y elegimos el grupo o las clases que te encajan."
+      },
+      {
+        "title": "Reservas tu plaza",
+        "description": "Las plazas de cada grupo son limitadas."
+      },
+      {
+        "title": "Empiezas a aprender",
+        "description": "Con un grupo pequeño y en un ambiente cercano."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo sé si estoy en A2?",
+        "answer": "Si terminaste un A1 o te defiendes en situaciones sencillas, probablemente sí. Te ayudamos a comprobarlo."
+      },
+      {
+        "question": "¿Hay grupos de B1 o más?",
+        "answer": "En este trimestre los grupos llegan hasta A2. Para niveles superiores, pregúntanos por las clases particulares."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "290 CHF al mes, más 60 CHF del libro."
+      },
+      {
+        "question": "¿Puedo unirme con el curso empezado?",
+        "answer": "Escríbenos y vemos si quedan plazas y cómo ponerte al día."
+      }
+    ]
+  },
+  "idiomas-trabajo": {
+    "parent": "idiomas",
+    "parent_title": "Idiomas",
+    "area": "Idiomas",
+    "cta": "Inscríbete",
+    "whatsapp": "https://wa.me/41772054980",
+    "form": "courses",
+    "form_title": "Inscríbete o pide información",
+    "price_title": "Precio",
+    "price": "Las clases particulares y para empresas se presupuestan según tus necesidades. Los cursos en grupo cuestan 290 CHF al mes, más 60 CHF del libro.",
+    "price_cta": "Reservar plaza",
+    "documents_eyebrow": "ANTES DE EMPEZAR",
+    "documents_title": "Lo que necesitas",
+    "documents_note": "Si no sabes tu nivel, te ayudamos a averiguarlo antes de empezar.",
+    "box_courses": false,
+    "title": "Alemán para el trabajo",
+    "eyebrow": "IDIOMAS · TRABAJO",
+    "headline": "Alemán para <strong>tu trabajo.</strong>",
+    "intro": "Aprende el alemán que necesitas en tu profesión: hablar con clientes y compañeros, entender instrucciones o preparar una entrevista. Te proponemos clases a tu medida, solas o en grupo.",
+    "description": "Alemán para el trabajo en Opfikon, con apoyo en español: vocabulario profesional, entrevistas y comunicación con clientes.",
+    "image": "idiomas-trabajo.jpg",
+    "image_alt": "Profesional estudiando con su portátil",
+    "levels": [
+      "No lo sé",
+      "Inicial / A1",
+      "A2",
+      "B1",
+      "B2 o superior"
+    ],
+    "levels_filter": [],
+    "includes": [
+      {
+        "icon": "briefcase",
+        "title": "Vocabulario de tu sector",
+        "text": "Hostelería, limpieza, construcción, cuidados, oficina…"
+      },
+      {
+        "icon": "chat",
+        "title": "Hablar con clientes",
+        "text": "Saludar, atender, explicar y resolver situaciones habituales."
+      },
+      {
+        "icon": "user",
+        "title": "Entrevistas de trabajo",
+        "text": "Prepara tu presentación y las preguntas más frecuentes."
+      },
+      {
+        "icon": "mail",
+        "title": "Correos y mensajes",
+        "text": "Escribir y entender mensajes sencillos del trabajo."
+      },
+      {
+        "icon": "calendar",
+        "title": "Horario a tu medida",
+        "text": "Clases particulares adaptadas a tus turnos."
+      },
+      {
+        "icon": "check",
+        "title": "Para empresas",
+        "text": "Clases para equipos que necesitan mejorar su alemán."
+      }
+    ],
+    "audience": [
+      "Personas que trabajan en contacto con clientes",
+      "Quienes buscan trabajo y quieren preparar entrevistas",
+      "Empresas con trabajadores hispanohablantes",
+      "Quienes necesitan un horario flexible"
+    ],
+    "documents": [
+      "Tu nivel aproximado de alemán",
+      "Tu sector y las situaciones que más te cuestan",
+      "Tu disponibilidad horaria"
+    ],
+    "steps": [
+      {
+        "title": "Nos escribes",
+        "description": "Por el formulario o por WhatsApp."
+      },
+      {
+        "title": "Vemos tu nivel",
+        "description": "Y elegimos el grupo o las clases que te encajan."
+      },
+      {
+        "title": "Reservas tu plaza",
+        "description": "Las plazas de cada grupo son limitadas."
+      },
+      {
+        "title": "Empiezas a aprender",
+        "description": "Con un grupo pequeño y en un ambiente cercano."
+      }
+    ],
+    "box": {
+      "icon": "briefcase",
+      "title": "Cómo lo organizamos",
+      "items": [
+        {
+          "date": "Particulares",
+          "text": "Clases a tu medida, en el horario que necesitas."
+        },
+        {
+          "date": "Grupos",
+          "text": "Puedes combinarlo con un grupo del nivel que te toque."
+        },
+        {
+          "date": "Empresas",
+          "text": "Clases para equipos: cuéntanos qué necesitáis."
+        }
+      ],
+      "note": "Te proponemos un plan y un precio antes de empezar."
+    },
+    "faqs": [
+      {
+        "question": "¿Es un curso con grupo fijo?",
+        "answer": "Lo más habitual son clases particulares a tu medida. Si te viene mejor, puedes combinarlo con uno de nuestros grupos."
+      },
+      {
+        "question": "¿Podéis dar clases a mi equipo?",
+        "answer": "Sí. Cuéntanos cuántas personas son, su nivel y vuestros horarios y te hacemos una propuesta."
+      },
+      {
+        "question": "¿Me ayudáis a preparar una entrevista?",
+        "answer": "Sí, practicamos tu presentación y las preguntas más habituales. Si además necesitas el CV, tenemos el servicio de currículum adaptado a Suiza."
+      },
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende del formato. Te damos el precio antes de empezar."
+      }
+    ]
+  },
+  "movilidad-alquiler": {
+    "parent": "movilidad",
+    "parent_title": "Movilidad",
+    "area": "Movilidad",
+    "title": "Alquiler de vehículos",
+    "eyebrow": "MOVILIDAD · ALQUILER",
+    "cta": "Consultar disponibilidad",
+    "form": "rental",
+    "form_title": "Consulta disponibilidad",
+    "headline": "El vehículo que necesitas, <strong>cuando lo necesitas.</strong>",
+    "intro": "Alquila un turismo o una furgoneta para una mudanza, un viaje o tu trabajo. Dinos las fechas y el tipo de vehículo y te confirmamos disponibilidad y condiciones.",
+    "description": "Alquiler de coches y furgonetas en Opfikon (Zúrich), con atención en español. Consulta disponibilidad y condiciones.",
+    "image": "movilidad-alquiler.jpg",
+    "image_alt": "Coche y furgoneta de alquiler aparcados",
+    "includes": [
+      {
+        "icon": "search",
+        "title": "Turismos",
+        "text": "Para tus desplazamientos, viajes o visitas."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Furgonetas",
+        "text": "Para mudanzas, transportes o tu trabajo."
+      },
+      {
+        "icon": "calendar",
+        "title": "Por días o más tiempo",
+        "text": "Dinos las fechas y buscamos la mejor opción."
+      },
+      {
+        "icon": "doc",
+        "title": "Condiciones claras",
+        "text": "Te explicamos fianza, kilometraje y seguro antes de reservar."
+      },
+      {
+        "icon": "chat",
+        "title": "Atención en español",
+        "text": "Resolvemos tus dudas antes, durante y después del alquiler."
+      },
+      {
+        "icon": "check",
+        "title": "Cerca de ti",
+        "text": "Recogida en nuestra zona de Opfikon, junto a Zúrich."
+      }
+    ],
+    "audience": [
+      "Quienes se mudan de casa",
+      "Autónomos y empresas que necesitan una furgoneta",
+      "Quienes reciben visitas o hacen un viaje",
+      "Quienes tienen el coche en el taller"
+    ],
+    "documents_title": "Qué necesitas para alquilar",
+    "documents": [
+      "Tu permiso de conducir válido",
+      "Tu documento de identidad o permiso de residencia",
+      "Un medio de pago para la fianza",
+      "Las fechas y el tipo de vehículo que necesitas"
+    ],
+    "documents_note": "Las condiciones exactas (edad mínima, antigüedad del permiso, fianza) te las confirmamos al consultar.",
+    "steps": [
+      {
+        "title": "Consultas",
+        "description": "Fechas y tipo de vehículo."
+      },
+      {
+        "title": "Te confirmamos",
+        "description": "Disponibilidad, precio y condiciones."
+      },
+      {
+        "title": "Recoges el vehículo",
+        "description": "Con la documentación revisada."
+      },
+      {
+        "title": "Lo devuelves",
+        "description": "En la fecha acordada."
+      }
+    ],
+    "price": "Te damos el precio y las condiciones para tus fechas antes de reservar.",
+    "price_cta": "Pedir precio",
+    "faqs": [
+      {
+        "question": "¿Qué necesito para alquilar?",
+        "answer": "Permiso de conducir válido, identificación y un medio de pago para la fianza. Te confirmamos las condiciones exactas al consultar."
+      },
+      {
+        "question": "¿El seguro está incluido?",
+        "answer": "Te explicamos qué cubre el seguro del alquiler y la franquicia antes de reservar."
+      },
+      {
+        "question": "¿Puedo alquilar solo un día?",
+        "answer": "Sí, dinos las fechas que necesitas y te confirmamos la disponibilidad."
+      },
+      {
+        "question": "¿La fecha del formulario es una reserva?",
+        "answer": "No. Es una solicitud: la reserva queda confirmada cuando te respondemos con la disponibilidad y las condiciones."
+      }
+    ]
+  },
+  "movilidad-taller": {
+    "parent": "movilidad",
+    "parent_title": "Movilidad",
+    "area": "Movilidad",
+    "title": "Taller y mantenimiento",
+    "eyebrow": "MOVILIDAD · TALLER",
+    "cta": "Pedir cita en el taller",
+    "form": "taller",
+    "form_title": "Pide cita en el taller",
+    "external": {
+      "label": "Web del taller",
+      "url": "https://phautoservice.ch/de"
+    },
+    "headline": "Tu coche, <strong>en buenas manos.</strong>",
+    "intro": "Revisión, mantenimiento y reparaciones para tu vehículo, con atención en español. Cuéntanos qué le pasa a tu coche y te damos cita.",
+    "description": "Taller mecánico con atención en español cerca de Zúrich: revisión, mantenimiento, reparaciones y cambio de neumáticos.",
+    "image": "movilidad-taller.jpg",
+    "image_alt": "Mecánico revisando el motor de un coche",
+    "includes": [
+      {
+        "icon": "check",
+        "title": "Revisión y mantenimiento",
+        "text": "Cambio de aceite, filtros y revisiones periódicas."
+      },
+      {
+        "icon": "search",
+        "title": "Diagnóstico",
+        "text": "Te decimos qué le pasa a tu coche antes de reparar."
+      },
+      {
+        "icon": "doc",
+        "title": "Reparaciones",
+        "text": "Frenos, embrague, suspensión y otras averías."
+      },
+      {
+        "icon": "calendar",
+        "title": "Cambio de neumáticos",
+        "text": "Neumáticos de invierno y de verano, cada temporada."
+      },
+      {
+        "icon": "coins",
+        "title": "Presupuesto previo",
+        "text": "Te damos el precio antes de empezar cualquier reparación."
+      },
+      {
+        "icon": "chat",
+        "title": "Te lo explicamos",
+        "text": "En español, sin tecnicismos innecesarios."
+      }
+    ],
+    "audience": [
+      "Particulares con coche propio",
+      "Autónomos y empresas con furgonetas",
+      "Quienes necesitan preparar su coche para el invierno",
+      "Quienes buscan un taller de confianza que hable español"
+    ],
+    "documents_title": "Qué traer al taller",
+    "documents": [
+      "El permiso de circulación del vehículo",
+      "El libro de mantenimiento, si lo tienes",
+      "Una descripción de lo que notas (ruidos, avisos, testigos)"
+    ],
+    "documents_note": "Si no sabes qué le pasa, no te preocupes: lo diagnosticamos.",
+    "steps": [
+      {
+        "title": "Pides cita",
+        "description": "Por el formulario, por WhatsApp o en la web del taller."
+      },
+      {
+        "title": "Diagnóstico",
+        "description": "Revisamos el vehículo y te explicamos qué necesita."
+      },
+      {
+        "title": "Presupuesto",
+        "description": "Te damos el precio antes de reparar."
+      },
+      {
+        "title": "Recoges tu coche",
+        "description": "Listo y con la reparación explicada."
+      }
+    ],
+    "price": "Te damos el presupuesto antes de empezar cualquier reparación.",
+    "faqs": [
+      {
+        "question": "¿Dónde está el taller?",
+        "answer": "Te damos la dirección y la cita al confirmar. También puedes consultar la web del taller."
+      },
+      {
+        "question": "¿Hacéis cambio de neumáticos?",
+        "answer": "Sí, consúltanos para el cambio de temporada."
+      },
+      {
+        "question": "¿Me dais presupuesto antes?",
+        "answer": "Sí. Ninguna reparación se hace sin que antes conozcas el precio."
+      },
+      {
+        "question": "¿La fecha del formulario es una cita confirmada?",
+        "answer": "No. Es tu preferencia: te confirmamos la cita con el horario exacto."
+      }
+    ]
+  },
+  "digital-web": {
+    "parent": "digital",
+    "parent_title": "Digital",
+    "area": "Digital",
+    "form": "digital",
+    "cta": "Pedir propuesta",
+    "form_title": "Cuéntanos tu proyecto",
+    "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
+    "price_cta": "Pedir propuesta",
+    "documents_eyebrow": "PARA EMPEZAR",
+    "documents_title": "Qué nos ayuda saber",
+    "documents_note": "Si aún no lo tienes claro, lo definimos juntos en la primera reunión.",
+    "title": "Diseño web",
+    "eyebrow": "DIGITAL · DISEÑO WEB",
+    "headline": "Una web que <strong>trabaja para ti.</strong>",
+    "intro": "Diseñamos webs claras y modernas que explican lo que haces, transmiten confianza y facilitan que tus clientes te contacten, desde el móvil o el ordenador.",
+    "description": "Diseño de páginas web para negocios en Suiza, con atención en español: webs adaptadas al móvil, claras y fáciles de actualizar.",
+    "image": "digital-web.jpg",
+    "image_alt": "Portátil mostrando una página web",
+    "includes": [
+      {
+        "icon": "doc",
+        "title": "Diseño a medida",
+        "text": "Con tu marca, tus colores y tus textos."
+      },
+      {
+        "icon": "search",
+        "title": "Adaptada al móvil",
+        "text": "Se ve bien en cualquier pantalla."
+      },
+      {
+        "icon": "chat",
+        "title": "Contacto fácil",
+        "text": "Formularios, WhatsApp y mapas para que te encuentren."
+      },
+      {
+        "icon": "percent",
+        "title": "Pensada para Google",
+        "text": "Estructura y textos que ayudan a aparecer en las búsquedas."
+      },
+      {
+        "icon": "user",
+        "title": "Varios idiomas",
+        "text": "En español, alemán u otros idiomas si los necesitas."
+      },
+      {
+        "icon": "check",
+        "title": "Fácil de mantener",
+        "text": "Te enseñamos a actualizarla o lo hacemos por ti."
+      }
+    ],
+    "audience": [
+      "Negocios que todavía no tienen web",
+      "Quienes tienen una web antigua o que no funciona en el móvil",
+      "Autónomos que quieren una presencia profesional",
+      "Empresas que quieren captar más clientes"
+    ],
+    "documents": [
+      "A qué se dedica tu negocio y a quién se dirige",
+      "Tu logotipo y tus colores, si los tienes",
+      "Webs que te gustan como referencia",
+      "Los textos y fotos que ya tengas"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu idea",
+        "description": "Tu negocio, tus objetivos y tus plazos."
+      },
+      {
+        "title": "Te hacemos una propuesta",
+        "description": "Con el alcance, los plazos y el precio."
+      },
+      {
+        "title": "Lo desarrollamos",
+        "description": "Contigo, revisando cada fase."
+      },
+      {
+        "title": "Lo lanzamos y te acompañamos",
+        "description": "Y te enseñamos a usarlo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánto tarda una web?",
+        "answer": "Depende del tamaño y de que tengamos los contenidos. Te damos un plazo en la propuesta."
+      },
+      {
+        "question": "¿Puedo mejorar la web que ya tengo?",
+        "answer": "Sí. Revisamos tu web actual y te decimos qué se puede aprovechar y qué conviene cambiar."
+      },
+      {
+        "question": "¿Me ayudáis con los textos y las fotos?",
+        "answer": "Sí, te ayudamos a preparar los contenidos para que expliquen bien tu negocio."
+      },
+      {
+        "question": "¿Y el dominio y el alojamiento?",
+        "answer": "Te orientamos para contratarlos o te ayudamos con lo que ya tienes."
+      }
+    ]
+  },
+  "digital-tienda": {
+    "parent": "digital",
+    "parent_title": "Digital",
+    "area": "Digital",
+    "form": "digital",
+    "cta": "Pedir propuesta",
+    "form_title": "Cuéntanos tu proyecto",
+    "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
+    "price_cta": "Pedir propuesta",
+    "documents_eyebrow": "PARA EMPEZAR",
+    "documents_title": "Qué nos ayuda saber",
+    "documents_note": "Si aún no lo tienes claro, lo definimos juntos en la primera reunión.",
+    "title": "Tiendas online",
+    "eyebrow": "DIGITAL · TIENDAS ONLINE",
+    "headline": "Vende también <strong>por internet.</strong>",
+    "intro": "Creamos tu tienda online para que muestres tus productos, recibas pedidos y cobres de forma segura, con una gestión sencilla del día a día.",
+    "description": "Creación de tiendas online para negocios en Suiza, con atención en español: catálogo, pagos, envíos y gestión de pedidos.",
+    "image": "digital-shop.jpg",
+    "image_alt": "Portátil mostrando una tienda online",
+    "includes": [
+      {
+        "icon": "copy",
+        "title": "Catálogo de productos",
+        "text": "Fotos, descripciones, precios y variantes bien presentados."
+      },
+      {
+        "icon": "coins",
+        "title": "Pagos seguros",
+        "text": "Tarjeta, TWINT u otros medios según la plataforma."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Envíos y recogida",
+        "text": "Configuramos cómo entregas tus pedidos."
+      },
+      {
+        "icon": "search",
+        "title": "Adaptada al móvil",
+        "text": "Para que compren cómodamente desde cualquier pantalla."
+      },
+      {
+        "icon": "doc",
+        "title": "Gestión sencilla",
+        "text": "Pedidos, stock y clientes en un solo lugar."
+      },
+      {
+        "icon": "check",
+        "title": "Formación",
+        "text": "Te enseñamos a gestionar la tienda tú mismo."
+      }
+    ],
+    "audience": [
+      "Comercios que quieren vender también online",
+      "Productores y artesanos",
+      "Negocios que venden por redes sociales y quieren ordenarlo",
+      "Quienes empiezan un proyecto de venta online"
+    ],
+    "documents": [
+      "Qué productos vendes y cuántos son",
+      "Cómo quieres cobrar y entregar",
+      "Tus fotos y descripciones, si las tienes",
+      "Tiendas que te gustan como referencia"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu idea",
+        "description": "Tu negocio, tus objetivos y tus plazos."
+      },
+      {
+        "title": "Te hacemos una propuesta",
+        "description": "Con el alcance, los plazos y el precio."
+      },
+      {
+        "title": "Lo desarrollamos",
+        "description": "Contigo, revisando cada fase."
+      },
+      {
+        "title": "Lo lanzamos y te acompañamos",
+        "description": "Y te enseñamos a usarlo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué plataforma usáis?",
+        "answer": "Elegimos la plataforma según tu catálogo, tu presupuesto y cómo quieres gestionarla. Te lo explicamos en la propuesta."
+      },
+      {
+        "question": "¿Puedo cobrar con TWINT?",
+        "answer": "Muchas plataformas lo permiten. Lo revisamos según la solución elegida."
+      },
+      {
+        "question": "¿Quién sube los productos?",
+        "answer": "Podemos cargarlos nosotros o enseñarte a hacerlo."
+      },
+      {
+        "question": "¿Tiene costes mensuales?",
+        "answer": "Algunas plataformas y pasarelas de pago tienen cuotas o comisiones. Te las detallamos en la propuesta."
+      }
+    ]
+  },
+  "digital-crm": {
+    "parent": "digital",
+    "parent_title": "Digital",
+    "area": "Digital",
+    "form": "digital",
+    "cta": "Pedir propuesta",
+    "form_title": "Cuéntanos tu proyecto",
+    "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
+    "price_cta": "Pedir propuesta",
+    "documents_eyebrow": "PARA EMPEZAR",
+    "documents_title": "Qué nos ayuda saber",
+    "documents_note": "Si aún no lo tienes claro, lo definimos juntos en la primera reunión.",
+    "title": "CRM y automatización",
+    "eyebrow": "DIGITAL · CRM",
+    "headline": "Tus clientes, <strong>bien organizados.</strong>",
+    "intro": "Te ayudamos a centralizar consultas, clientes y seguimientos en un CRM, y a automatizar tareas repetitivas para que no se te escape ninguna oportunidad.",
+    "description": "CRM y automatización para pequeñas empresas en Suiza, con atención en español: consultas, clientes y tareas en un solo lugar.",
+    "image": "digital-crm.jpg",
+    "image_alt": "Portátil mostrando un panel de gestión de clientes",
+    "includes": [
+      {
+        "icon": "user",
+        "title": "Clientes en un solo lugar",
+        "text": "Contactos, historial y notas siempre a mano."
+      },
+      {
+        "icon": "mail",
+        "title": "Consultas centralizadas",
+        "text": "Formularios web, correo y otros canales conectados."
+      },
+      {
+        "icon": "clock",
+        "title": "Seguimiento",
+        "text": "Recordatorios para que ningún cliente se quede sin respuesta."
+      },
+      {
+        "icon": "percent",
+        "title": "Automatizaciones",
+        "text": "Respuestas, avisos y tareas que se hacen solas."
+      },
+      {
+        "icon": "search",
+        "title": "Informes",
+        "text": "Ve de un vistazo cómo va tu negocio."
+      },
+      {
+        "icon": "check",
+        "title": "Formación",
+        "text": "Enseñamos a tu equipo a usarlo en el día a día."
+      }
+    ],
+    "audience": [
+      "Negocios que gestionan clientes en hojas de cálculo o libretas",
+      "Equipos que pierden consultas entre correos y WhatsApp",
+      "Empresas que quieren crecer sin aumentar el papeleo",
+      "Quienes ya tienen un CRM y no le sacan partido"
+    ],
+    "documents": [
+      "Cómo te llegan hoy las consultas",
+      "Qué herramientas usáis (correo, web, hojas de cálculo)",
+      "Cuántas personas lo van a usar",
+      "Qué tareas os quitan más tiempo"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu idea",
+        "description": "Tu negocio, tus objetivos y tus plazos."
+      },
+      {
+        "title": "Te hacemos una propuesta",
+        "description": "Con el alcance, los plazos y el precio."
+      },
+      {
+        "title": "Lo desarrollamos",
+        "description": "Contigo, revisando cada fase."
+      },
+      {
+        "title": "Lo lanzamos y te acompañamos",
+        "description": "Y te enseñamos a usarlo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué CRM recomendáis?",
+        "answer": "Depende de tu negocio y de las herramientas que ya usas. Si ya trabajas con alguna, intentamos aprovecharla."
+      },
+      {
+        "question": "¿Se puede conectar con mi web?",
+        "answer": "Normalmente sí: los formularios de la web pueden llegar directamente al CRM."
+      },
+      {
+        "question": "¿Es caro?",
+        "answer": "Hay opciones para todos los tamaños, incluso gratuitas para empezar. Te lo detallamos en la propuesta."
+      },
+      {
+        "question": "¿Mi equipo sabrá usarlo?",
+        "answer": "Incluimos formación y lo configuramos para que sea sencillo."
+      }
+    ]
+  },
+  "digital-marketing": {
+    "parent": "digital",
+    "parent_title": "Digital",
+    "area": "Digital",
+    "form": "digital",
+    "cta": "Pedir propuesta",
+    "form_title": "Cuéntanos tu proyecto",
+    "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
+    "price_cta": "Pedir propuesta",
+    "documents_eyebrow": "PARA EMPEZAR",
+    "documents_title": "Qué nos ayuda saber",
+    "documents_note": "Si aún no lo tienes claro, lo definimos juntos en la primera reunión.",
+    "title": "Marketing digital",
+    "eyebrow": "DIGITAL · MARKETING",
+    "headline": "Que te encuentren <strong>y te elijan.</strong>",
+    "intro": "Te ayudamos a comunicar mejor tu negocio en redes sociales, Google y otros canales digitales, con acciones coherentes con tus objetivos.",
+    "description": "Marketing digital para negocios en Suiza, con atención en español: redes sociales, Google, contenidos y campañas.",
+    "image": "digital-marketing.jpg",
+    "image_alt": "Portátil con gráficos de marketing digital",
+    "includes": [
+      {
+        "icon": "search",
+        "title": "Estrategia",
+        "text": "Definimos a quién te diriges y qué mensaje quieres transmitir."
+      },
+      {
+        "icon": "chat",
+        "title": "Redes sociales",
+        "text": "Contenidos y calendario para tus perfiles."
+      },
+      {
+        "icon": "percent",
+        "title": "Google y búsquedas",
+        "text": "Mejoramos tu presencia en Google y en Google Maps."
+      },
+      {
+        "icon": "coins",
+        "title": "Campañas",
+        "text": "Anuncios en redes o Google con un presupuesto controlado."
+      },
+      {
+        "icon": "doc",
+        "title": "Contenidos",
+        "text": "Textos, imágenes y publicaciones con tu estilo."
+      },
+      {
+        "icon": "check",
+        "title": "Resultados",
+        "text": "Revisamos qué funciona y ajustamos."
+      }
+    ],
+    "audience": [
+      "Negocios que quieren más clientes",
+      "Quienes publican en redes sin un plan",
+      "Negocios con buenas reseñas que nadie ve",
+      "Quienes quieren probar la publicidad online"
+    ],
+    "documents": [
+      "Tus objetivos (más llamadas, más ventas, más visitas…)",
+      "Tus perfiles en redes y tu web, si los tienes",
+      "Tu público y tu zona",
+      "El presupuesto aproximado que quieres invertir"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu idea",
+        "description": "Tu negocio, tus objetivos y tus plazos."
+      },
+      {
+        "title": "Te hacemos una propuesta",
+        "description": "Con el alcance, los plazos y el precio."
+      },
+      {
+        "title": "Lo desarrollamos",
+        "description": "Contigo, revisando cada fase."
+      },
+      {
+        "title": "Lo lanzamos y te acompañamos",
+        "description": "Y te enseñamos a usarlo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Gestionáis mis redes sociales?",
+        "answer": "Podemos preparar un plan y los contenidos, o encargarnos de la gestión. Lo vemos en la propuesta."
+      },
+      {
+        "question": "¿Cuánto tengo que invertir en anuncios?",
+        "answer": "Depende de tus objetivos. Empezamos con un presupuesto que te resulte cómodo y lo ajustamos según los resultados."
+      },
+      {
+        "question": "¿Cuándo se ven resultados?",
+        "answer": "Las campañas pueden dar resultados rápido; la presencia en Google y redes se construye con constancia."
+      },
+      {
+        "question": "¿Me ayudáis con las reseñas de Google?",
+        "answer": "Sí, te orientamos para cuidar tu ficha de Google y animar a tus clientes a dejar su opinión."
+      }
+    ]
+  },
+  "digital-identidad": {
+    "parent": "digital",
+    "parent_title": "Digital",
+    "area": "Digital",
+    "form": "digital",
+    "cta": "Pedir propuesta",
+    "form_title": "Cuéntanos tu proyecto",
+    "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
+    "price_cta": "Pedir propuesta",
+    "documents_eyebrow": "PARA EMPEZAR",
+    "documents_title": "Qué nos ayuda saber",
+    "documents_note": "Si aún no lo tienes claro, lo definimos juntos en la primera reunión.",
+    "title": "Identidad visual",
+    "eyebrow": "DIGITAL · IDENTIDAD VISUAL",
+    "headline": "Una marca <strong>que se recuerda.</strong>",
+    "intro": "Creamos o renovamos el logotipo, los colores y el estilo visual de tu negocio, para que tengas una imagen coherente en tu web, tus redes y tu material impreso.",
+    "description": "Diseño de identidad visual y logotipos para negocios en Suiza, con atención en español.",
+    "image": "digital-identity.jpg",
+    "image_alt": "Tarjeta con logotipo y muestrario de colores",
+    "includes": [
+      {
+        "icon": "doc",
+        "title": "Logotipo",
+        "text": "Un logotipo claro, que funcione en grande y en pequeño."
+      },
+      {
+        "icon": "search",
+        "title": "Colores y tipografías",
+        "text": "Una paleta y unas letras propias para tu marca."
+      },
+      {
+        "icon": "copy",
+        "title": "Manual de marca",
+        "text": "Las normas para usar tu imagen siempre igual."
+      },
+      {
+        "icon": "mail",
+        "title": "Papelería",
+        "text": "Tarjetas, facturas y documentos con tu imagen."
+      },
+      {
+        "icon": "chat",
+        "title": "Redes sociales",
+        "text": "Plantillas para tus publicaciones."
+      },
+      {
+        "icon": "check",
+        "title": "Archivos listos",
+        "text": "Todos los formatos que necesitas, para web e imprenta."
+      }
+    ],
+    "audience": [
+      "Negocios nuevos que necesitan su imagen",
+      "Marcas con un logotipo antiguo o poco profesional",
+      "Negocios con una imagen distinta en cada canal",
+      "Quienes van a lanzar web o tienda y quieren empezar bien"
+    ],
+    "documents": [
+      "A qué se dedica tu negocio y cómo quieres que te vean",
+      "Tu logotipo actual, si lo tienes",
+      "Marcas o estilos que te gustan",
+      "Dónde vas a usar tu imagen (web, local, vehículos…)"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu idea",
+        "description": "Tu negocio, tus objetivos y tus plazos."
+      },
+      {
+        "title": "Te hacemos una propuesta",
+        "description": "Con el alcance, los plazos y el precio."
+      },
+      {
+        "title": "Lo desarrollamos",
+        "description": "Contigo, revisando cada fase."
+      },
+      {
+        "title": "Lo lanzamos y te acompañamos",
+        "description": "Y te enseñamos a usarlo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Puedo mantener mi logotipo y solo mejorarlo?",
+        "answer": "Sí. Podemos actualizar tu logotipo actual en lugar de empezar de cero."
+      },
+      {
+        "question": "¿Cuántas propuestas me hacéis?",
+        "answer": "Te lo detallamos en la propuesta, junto con las rondas de cambios incluidas."
+      },
+      {
+        "question": "¿Me dais los archivos?",
+        "answer": "Sí, te entregamos los archivos en los formatos necesarios para web e impresión."
+      },
+      {
+        "question": "¿Hacéis también la web?",
+        "answer": "Sí. Tenemos el servicio de diseño web para aplicar tu nueva imagen."
+      }
+    ]
+  },
+  "digital-soporte": {
+    "parent": "digital",
+    "parent_title": "Digital",
+    "area": "Digital",
+    "form": "digital",
+    "cta": "Pedir propuesta",
+    "form_title": "Cuéntanos tu proyecto",
+    "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
+    "price_cta": "Pedir propuesta",
+    "documents_eyebrow": "PARA EMPEZAR",
+    "documents_title": "Qué nos ayuda saber",
+    "documents_note": "Si aún no lo tienes claro, lo definimos juntos en la primera reunión.",
+    "title": "Soporte y mantenimiento",
+    "eyebrow": "DIGITAL · SOPORTE",
+    "headline": "Tus herramientas digitales, <strong>siempre a punto.</strong>",
+    "intro": "Mantenemos tu web y tus herramientas actualizadas y seguras, resolvemos incidencias y te ayudamos a planificar mejoras.",
+    "description": "Soporte y mantenimiento de webs y herramientas digitales para negocios en Suiza, con atención en español.",
+    "image": "digital-support.jpg",
+    "image_alt": "Portátil con icono de herramientas",
+    "includes": [
+      {
+        "icon": "shield",
+        "title": "Actualizaciones y seguridad",
+        "text": "Mantenemos tu web al día y protegida."
+      },
+      {
+        "icon": "copy",
+        "title": "Copias de seguridad",
+        "text": "Para recuperar tu web si algo falla."
+      },
+      {
+        "icon": "clock",
+        "title": "Resolución de incidencias",
+        "text": "Te ayudamos cuando algo no funciona."
+      },
+      {
+        "icon": "doc",
+        "title": "Cambios de contenido",
+        "text": "Actualizamos textos, fotos y precios por ti."
+      },
+      {
+        "icon": "search",
+        "title": "Revisión periódica",
+        "text": "Comprobamos velocidad, enlaces y formularios."
+      },
+      {
+        "icon": "check",
+        "title": "Plan de mejoras",
+        "text": "Te proponemos mejoras según tus objetivos."
+      }
+    ],
+    "audience": [
+      "Negocios con web que no saben quién la mantiene",
+      "Quienes no tienen tiempo para actualizarla",
+      "Quienes han tenido problemas de seguridad o caídas",
+      "Empresas que quieren un contacto técnico de confianza"
+    ],
+    "documents": [
+      "La dirección de tu web y dónde está alojada",
+      "Qué herramientas usáis (web, tienda, CRM, correo)",
+      "Los problemas que habéis tenido",
+      "Con qué frecuencia necesitáis cambios"
+    ],
+    "steps": [
+      {
+        "title": "Nos cuentas tu idea",
+        "description": "Tu negocio, tus objetivos y tus plazos."
+      },
+      {
+        "title": "Te hacemos una propuesta",
+        "description": "Con el alcance, los plazos y el precio."
+      },
+      {
+        "title": "Lo desarrollamos",
+        "description": "Contigo, revisando cada fase."
+      },
+      {
+        "title": "Lo lanzamos y te acompañamos",
+        "description": "Y te enseñamos a usarlo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Mantenéis webs que no habéis hecho vosotros?",
+        "answer": "Sí. Primero revisamos tu web para ver cómo está y qué necesita."
+      },
+      {
+        "question": "¿Es un servicio mensual?",
+        "answer": "Puede ser un mantenimiento continuo o una ayuda puntual. Lo adaptamos a lo que necesitas."
+      },
+      {
+        "question": "¿Qué pasa si mi web se cae?",
+        "answer": "Escríbenos cuanto antes. Con copias de seguridad al día, recuperarla es mucho más rápido."
+      },
+      {
+        "question": "¿Os encargáis también del correo?",
+        "answer": "Cuéntanos qué usas y vemos cómo podemos ayudarte."
+      }
+    ]
   }
 }
