@@ -275,23 +275,29 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 @media(prefers-reduced-motion:reduce){.rv-belt{animation:none}.rv-marquee{overflow-x:auto}.rv-set[aria-hidden]{display:none}}
 .location-photo{position:relative;margin:0;border-radius:8px;overflow:hidden;box-shadow:0 10px 30px #0000001a}.location-photo img{width:100%;aspect-ratio:1.5;object-fit:cover}.location-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 16px;background:linear-gradient(transparent,#000a);color:#fff;font-weight:700;font-size:.9rem}
 .card>video{display:block;width:100%;height:auto;aspect-ratio:1.65;object-fit:cover;background:#e9e7e3}
-/* Bloque cursos: vídeo horizontal */
-.promo-courses{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px 44px;align-items:center;background:radial-gradient(120% 90% at 0% 0%,#3a1418 0%,transparent 55%),radial-gradient(90% 80% at 100% 100%,#1f2a44 0%,transparent 60%),#121826}
+/* Bloque cursos: vídeo de fondo en la parte superior */
+.promo-courses{display:block;padding:0;background:#121826}
 .promo-courses::before{display:none}
+.promo-hero{position:relative;isolation:isolate;min-height:clamp(420px,40vw,560px);display:flex;align-items:center;padding:56px 48px}
+.promo-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 18%;z-index:-2}
+.promo-hero::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,24,38,.94) 0%,rgba(18,24,38,.82) 34%,rgba(18,24,38,.25) 62%,rgba(18,24,38,0) 80%),linear-gradient(180deg,rgba(18,24,38,0) 70%,#121826 100%)}
+.promo-courses .promo-text{max-width:500px}
 .promo-courses .promo-text p{margin-bottom:24px}
-.promo-media{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#1d2433;box-shadow:0 24px 60px #0008}
-.promo-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.promo-media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0000 60%,#000b)}
-.promo-media-tag{position:absolute;left:18px;bottom:16px;z-index:1;color:#fff;font-weight:600;font-size:.95rem;text-shadow:0 1px 4px #000a}
-.promo-grid{grid-column:1/-1;display:grid;grid-template-columns:1.5fr repeat(4,minmax(0,1fr));gap:12px}
+.promo-media-tag{position:absolute;right:24px;bottom:22px;color:#fff;font-weight:600;font-size:.9rem;background:#00000073;border:1px solid #ffffff33;border-radius:999px;padding:6px 14px}
+.promo-bottom{padding:8px 48px 36px}
+.promo-grid{display:grid;grid-template-columns:1.5fr repeat(4,minmax(0,1fr));gap:12px}
 .promo-wide{grid-column:auto}
-.promo-card{background:#ffffff14;border-color:#ffffff26;-webkit-backdrop-filter:none;backdrop-filter:none}
+.promo-card{background:#ffffff12;border-color:#ffffff26;-webkit-backdrop-filter:none;backdrop-filter:none}
 .promo-price{background:#f3ece2;border-color:#f3ece2}
-.promo-slot{font-size:clamp(1.1rem,1.5vw,1.35rem)}
-.promo-private{font-size:clamp(1.1rem,1.5vw,1.35rem)}
+.promo-slot,.promo-private{font-size:clamp(1.1rem,1.5vw,1.35rem)}
+.promo-courses .promo-note{margin-top:16px}
 @media(max-width:1180px){.promo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.promo-wide{grid-column:1/-1}}
-@media(max-width:960px){.promo-courses{grid-template-columns:minmax(0,1fr);gap:26px}
+@media(max-width:960px){.promo-hero{padding:40px 32px 64px;min-height:440px;align-items:flex-end}
+.promo-video{object-position:65% 30%}
+.promo-hero::before{background:linear-gradient(180deg,rgba(18,24,38,.15) 0%,rgba(18,24,38,.55) 40%,rgba(18,24,38,.92) 72%,#121826 100%)}
+.promo-media-tag{top:18px;bottom:auto;right:auto;left:32px;font-size:.8rem}
+.promo-bottom{padding:4px 32px 32px}
 .promo-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -32px;padding:2px 32px 8px;scroll-padding:0 32px;scrollbar-width:none}
 .promo-grid::-webkit-scrollbar{display:none}
 .promo-grid .promo-card{flex:0 0 min(78%,300px);scroll-snap-align:start}}
-@media(max-width:520px){.promo-grid{margin:0 -20px;padding:2px 20px 8px;scroll-padding:0 20px}.promo-media-tag{font-size:.82rem;left:14px;bottom:12px}}
+@media(max-width:520px){.promo-hero{padding:28px 20px 48px;min-height:500px}.promo-media-tag{left:20px}.promo-bottom{padding:4px 20px 26px}.promo-grid{margin:0 -20px;padding:2px 20px 8px;scroll-padding:0 20px}}
