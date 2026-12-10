@@ -16,7 +16,7 @@
       {
         "title": "Declaración de impuestos",
         "description": "Preparamos tu declaración, revisamos tus deducciones y te orientamos si tributas en la fuente.",
-        "image": "service-gestoria.jpg",
+        "image": "svc-gestoria.jpg",
         "topic": "Declaración de impuestos",
         "page": "gestoria-impuestos"
       },
@@ -44,7 +44,7 @@
       {
         "title": "Gestiones para empresas",
         "description": "Cuéntanos qué tareas administrativas necesita tu negocio y revisamos cómo acompañarte.",
-        "image": "service-empresas.jpg",
+        "image": "svc-empresas.jpg",
         "topic": "Gestiones para empresas",
         "page": "gestoria-empresas"
       }
