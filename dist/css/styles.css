@@ -301,4 +301,4 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 .promo-grid::-webkit-scrollbar{display:none}
 .promo-grid .promo-card{flex:0 0 min(78%,300px);scroll-snap-align:start}}
 @media(max-width:520px){.promo-hero{padding:28px 20px 48px;min-height:500px}.promo-media-tag{left:20px}.promo-bottom{padding:4px 20px 26px}.promo-grid{margin:0 -20px;padding:2px 20px 8px;scroll-padding:0 20px}}
-.promo-video{opacity:0;transition:opacity .9s ease}.promo-video.is-on{opacity:1}
+.promo-video{opacity:0;transition:opacity 1.6s ease-in-out}.promo-video.is-on{opacity:1}

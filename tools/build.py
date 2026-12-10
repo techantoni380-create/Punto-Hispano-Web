@@ -101,7 +101,7 @@ def courses():
  cards+='<article class="course-card"><span class="course-days">Particulares</span><p class="course-private">Clases a tu medida</p><a class="text-link" href="#consulta">Consultar</a></article>'
  return f'<section class="section section-alt" id="cursos"><div class="container"><span class="eyebrow">ENERO – ABRIL 2027</span><h2>Nuevos cursos <strong>de alemán</strong></h2><p>Elige el horario que mejor te encaje.</p><div class="course-grid">{cards}</div><div class="course-bar"><span>Plazas limitadas · Escríbenos</span><a class="course-phone" href="{wa}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al {COURSES_PHONE}">{COURSES_PHONE}</a>{btn("Inscríbete","#consulta")}</div><p class="example-note">* Niveles orientativos, pueden variar.</p></div></section>'
 # Vídeos de fondo del bloque de cursos (se encadenan en bucle con fundido). Para añadir uno: ponlo en dist/assets/video/<nombre>.webm/.mp4 + dist/assets/img/<nombre>-poster.jpg y añade <nombre> aquí.
-PROMO_VIDEOS=['cursos-aleman','cursos-aleman-2']
+PROMO_VIDEOS=['cursos-aleman','cursos-aleman-3','cursos-aleman-2','cursos-aleman-4']
 def courses_promo():
  """Bloque promocional de los cursos de alemán en el Inicio (usa COURSES). Para quitarlo, borra la línea home+=courses_promo()."""
  slots=''.join(f'<div class="promo-card promo-time{" promo-wide" if len(sl)>1 else ""}"><div class="promo-card-head"><span>{d}</span><span class="promo-dates">{dates}</span></div>'+''.join(f'<div class="promo-slot"><span>{t}</span><span class="promo-level">{lv}</span></div>' for t,lv in sl)+'</div>' for d,dates,sl in COURSES)
