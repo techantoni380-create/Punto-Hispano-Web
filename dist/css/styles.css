@@ -263,3 +263,13 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 .rv-track{padding-inline:6px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
 .rv-foot{flex-direction:column;justify-content:center;gap:18px;margin-top:14px}
 @media(max-width:680px){.rv-section{padding-block:60px 54px}.rv-badge{flex:1 1 100%;padding:12px 16px}.rv-top{margin-bottom:30px}}
+
+/* Testimonios en movimiento continuo (se pausa al pasar el ratón) */
+.rv-marquee{position:relative;overflow:hidden;padding-block:8px 26px;margin-inline:calc(50% - 50vw);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%)}
+.rv-belt{display:flex;width:max-content;animation:rv-scroll var(--rv-dur,42s) linear infinite}
+.rv-set{display:flex;gap:22px;padding-right:22px}
+.rv-marquee:hover .rv-belt,.rv-marquee:focus-within .rv-belt{animation-play-state:paused}
+.rv-marquee .rv-card{flex:0 0 380px;width:380px}
+@keyframes rv-scroll{to{transform:translateX(-50%)}}
+@media(max-width:680px){.rv-marquee .rv-card{flex-basis:290px;width:290px}.rv-marquee{-webkit-mask-image:none;mask-image:none}}
+@media(prefers-reduced-motion:reduce){.rv-belt{animation:none}.rv-marquee{overflow-x:auto}.rv-set[aria-hidden]{display:none}}

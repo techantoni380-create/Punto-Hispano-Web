@@ -64,6 +64,9 @@ def stars(): return '<span class="stars" aria-hidden="true">★★★★★</spa
 AVATAR_COLORS=['#1a7f4b','#7c3aed','#c2410c','#0e7490','#ac0808','#4338ca']
 def reviews(alt=False):
  cards=''.join(f'<article class="rv-card" role="group" aria-roledescription="reseña" aria-label="{i+1} de {len(REVIEWS)}"><header class="rv-head"><span class="rv-avatar" style="background:{AVATAR_COLORS[i%len(AVATAR_COLORS)]}" aria-hidden="true">{e(n[:1])}</span><span class="rv-who"><strong>{e(n)}</strong><span class="rv-src">{G_ICON}Google · {e(w)}</span></span></header><span class="rv-stars" aria-label="5 de 5 estrellas">★★★★★</span><blockquote class="rv-text"><!--i18n:off-->{e(t)}<!--i18n:on--></blockquote></article>' for i,(n,t,w) in enumerate(REVIEWS))
+ one=[c for c in cards.split('</article>') if c]
+ one=[c+'</article>' for c in one]
+ half=one*max(1,-(-6//len(one)))
  people='<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></svg>'
  chat='<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/></svg>'
  stats=f'<a class="rv-badge" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener">{G_ICON_L}<span><span class="rv-num">{GOOGLE_RATING} <span class="rv-stars" aria-hidden="true">★★★★★</span></span><span class="rv-label">valoración en Google</span></span></a>'
@@ -71,8 +74,8 @@ def reviews(alt=False):
  stats+=f'<div class="rv-badge"><span class="rv-badge-icon">{chat}</span><span><span class="rv-num">Español</span><span class="rv-label">atención en tu idioma</span></span></div>'
  more=f'Ver las {GOOGLE_REVIEW_COUNT} reseñas en Google' if GOOGLE_REVIEW_COUNT else 'Ver todas las reseñas en Google'
  return f"""<section class="rv-section" id="resenas"><div class="rv-bg" aria-hidden="true"></div><div class="container rv-inner"><div class="rv-top"><span class="eyebrow">TESTIMONIOS</span><h2>Ellos ya viven en Suiza <strong>con tranquilidad</strong></h2><p>Historias reales de personas como tú que confiaron en Punto Hispano.</p><div class="rv-stats">{stats}</div></div>
-<div class="rv-carousel" data-rv><button class="rv-btn rv-prev" type="button" aria-label="Reseña anterior" data-prev>‹</button><div class="rv-track" tabindex="0" aria-label="Reseñas de Google" data-track>{cards}</div><button class="rv-btn rv-next" type="button" aria-label="Reseña siguiente" data-next>›</button></div>
-<div class="rv-foot"><div class="rv-dots" data-dots aria-hidden="true"></div><a class="rv-more" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener">{G_ICON}{more} ↗</a></div></div></section>"""
+<div class="rv-marquee" aria-label="Reseñas de Google"><div class="rv-belt" style="--rv-dur:{len(half)*7}s"><div class="rv-set">{''.join(half)}</div><div class="rv-set" aria-hidden="true" inert>{''.join(half)}</div></div></div>
+<div class="rv-foot"><a class="rv-more" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener">{G_ICON}{more} ↗</a></div></div></section>"""
 def faqs(items):
  return '<section class="section container narrow"><span class="eyebrow">RESOLVEMOS TUS DUDAS</span><h2>Preguntas frecuentes</h2><div class="faq">'+''.join(f'<details><summary>{e(x["question"])}</summary><p>{e(x["answer"])}</p></details>' for x in items)+'</div></section>'
 def steps(items):
