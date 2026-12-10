@@ -242,3 +242,24 @@ h1 strong,h2 strong{font-weight:800;letter-spacing:-.05em}h3{letter-spacing:-.02
 @media(max-width:960px){.rv-card{flex-basis:calc((100% - 22px)/2)}.rv-prev{left:-6px}.rv-next{right:-6px}}
 @media(max-width:680px){.rv-card{flex-basis:86%}.rv-btn{display:none}.rv-stats{width:100%}.rv-stat{padding:12px 16px;flex:1}.rv-foot{justify-content:center}}
 @media(prefers-reduced-motion:reduce){.rv-track{scroll-behavior:auto}}
+
+/* Bloque de testimonios a pantalla completa */
+.rv-section{position:relative;overflow:hidden;padding-block:90px 80px;background:linear-gradient(180deg,#f6f5f3 0%,#fbf3f2 55%,#f6f5f3 100%)}
+.rv-bg{position:absolute;inset:0;background:url(../assets/img/hero.jpg) center/cover;opacity:.12;filter:blur(18px) saturate(.8);transform:scale(1.1)}
+.rv-bg:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,#ffffff00 0%,#f6f5f3 75%)}
+.rv-inner{position:relative}
+.rv-top{display:block;text-align:center;max-width:900px;margin:0 auto 46px}
+.rv-top h2{font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.08;margin-bottom:14px}
+.rv-top p{font-size:1.1rem;color:var(--color-text-muted);margin:0 auto}
+.rv-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:30px;background:none;border:0;box-shadow:none}
+.rv-stats:hover{transform:none;box-shadow:none}
+.rv-badge{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #ece8e4;border-radius:14px;padding:14px 22px;box-shadow:0 10px 30px #2525250d;color:var(--color-text);text-align:left;transition:transform .2s,box-shadow .2s}
+a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
+.rv-badge>span:last-child{display:flex;flex-direction:column}
+.rv-badge-icon{color:var(--color-primary);display:grid;place-items:center}
+.rv-badge .rv-num{font-size:1.55rem;display:flex;align-items:center;gap:8px}
+.rv-badge .rv-stars{font-size:1rem}
+.rv-carousel{margin-inline:-6px}
+.rv-track{padding-inline:6px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
+.rv-foot{flex-direction:column;justify-content:center;gap:18px;margin-top:14px}
+@media(max-width:680px){.rv-section{padding-block:60px 54px}.rv-badge{flex:1 1 100%;padding:12px 16px}.rv-top{margin-bottom:30px}}
