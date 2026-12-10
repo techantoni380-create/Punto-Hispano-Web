@@ -87,3 +87,4 @@
   const ro=new ResizeObserver(build);ro.observe(track);build();auto();});
 
 })();
+(()=>{const v=[...document.querySelectorAll('video.card-video')];if(!v.length)return;const m=matchMedia('(prefers-reduced-motion: reduce)');const set=()=>v.forEach(x=>{if(m.matches){x.removeAttribute('autoplay');x.pause();x.currentTime=0}else{x.play().catch(()=>{})}});set();m.addEventListener?.('change',set);})();
