@@ -4,7 +4,7 @@
     "eyebrow": "Gestiones, con claridad",
     "headline": "Tus gestiones en Suiza, <strong>más claras.</strong>",
     "intro": "Cuéntanos qué necesitas. Te ayudamos a ordenar tu situación y a entender los siguientes pasos, en tu idioma.",
-    "image": "hero-digital.jpg",
+    "image": "hero-gestoria.jpg",
     "cards": [
       {
         "title": "Trámites administrativos",
@@ -83,7 +83,7 @@
     "eyebrow": "Tu tranquilidad, bien informada",
     "headline": "Protege lo que más importa.",
     "intro": "Orientación sobre seguros y previsión en Suiza. Entiende tus opciones y plantea tus dudas, en tu idioma.",
-    "image": "hero-seguros.jpg",
+    "image": "hero-seguros-familia.jpg",
     "cards": [
       {
         "title": "Seguro de salud",
@@ -162,7 +162,7 @@
     "eyebrow": "Más confianza en tu día a día",
     "headline": "Abre nuevas puertas <strong>con el alemán.</strong>",
     "intro": "Da el siguiente paso para tu vida y tu trabajo en Suiza. Cuéntanos tu nivel, tus objetivos y cuándo puedes dedicar tiempo a aprender.",
-    "image": "hero-idiomas.jpg",
+    "image": "hero-idiomas-aprender.jpg",
     "cards": [
       {
         "title": "Alemán desde cero",
@@ -220,7 +220,7 @@
     "eyebrow": "En marcha, con tranquilidad",
     "headline": "Muévete con tranquilidad en Suiza.",
     "intro": "Alquiler de vehículos y atención para tu coche. Consulta las opciones para tus desplazamientos o cuéntanos qué necesita tu vehículo.",
-    "image": "hero-movilidad.jpg",
+    "image": "hero-movilidad-taller.jpg",
     "cards": [
       {
         "title": "Alquiler de vehículos",
@@ -271,7 +271,7 @@
     "eyebrow": "Tu negocio, conectado",
     "headline": "Haz crecer tu negocio en digital.",
     "intro": "Web, herramientas y comunicación para tu empresa. Empezamos por entender lo que necesitas y dar forma a un proyecto con objetivos claros.",
-    "image": "hero-digital.jpg",
+    "image": "hero-soluciones-digitales.jpg",
     "cards": [
       {
         "title": "Diseño web",
