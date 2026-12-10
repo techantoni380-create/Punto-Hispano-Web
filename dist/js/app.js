@@ -68,4 +68,22 @@
  // Selector de idioma: conservar parámetros (p. ej. vivienda.html?id=h01) y anclas al cambiar.
  const langDetails=$('.lang-switch details');document.addEventListener('click',ev=>{if(langDetails?.open&&!ev.target.closest('.lang-switch'))langDetails.open=false;});document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&langDetails?.open){langDetails.open=false;$('summary',langDetails).focus();}});
  $$('.lang-switch a').forEach(a=>{if(location.search||location.hash)a.href=a.getAttribute('href').split(/[?#]/)[0]+location.search+location.hash;});
+ // Carrusel de reseñas: flechas, puntos, teclado y avance automático suave (se pausa al pasar el ratón o al tocar).
+ $$('[data-rv]').forEach(car=>{const track=$('[data-track]',car),cards=$$('.rv-card',track),prev=$('[data-prev]',car),next=$('[data-next]',car),dotsBox=$('[data-dots]',car.parentElement);if(!track||!cards.length)return;
+  const step=()=>cards[0].getBoundingClientRect().width+(parseFloat(getComputedStyle(track).columnGap)||22);
+  const pages=()=>Math.max(1,Math.round((track.scrollWidth-track.clientWidth)/step())+1);
+  const idx=()=>Math.round(track.scrollLeft/step());
+  const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const go=i=>{const n=pages();i=(i+n)%n;track.scrollTo({left:i*step(),behavior:reduce()?'auto':'smooth'});};
+  let dots=[],timer,stopped=false;
+  const update=()=>{const i=idx();dots.forEach((d,j)=>d.setAttribute('aria-current',j===i?'true':'false'));const over=track.scrollWidth>track.clientWidth+4;prev.disabled=!over||track.scrollLeft<4;next.disabled=!over||track.scrollLeft>track.scrollWidth-track.clientWidth-4;};
+  const pause=()=>{stopped=true;clearInterval(timer);};
+  const auto=()=>{clearInterval(timer);if(stopped||reduce()||pages()<2)return;timer=setInterval(()=>go(idx()+1),6000);};
+  const build=()=>{if(dotsBox){const n=pages();dotsBox.innerHTML=n>1?Array.from({length:n},(_,i)=>`<button type="button" aria-label="${t('Ir a la reseña')} ${i+1}"></button>`).join(''):'';dots=$$('button',dotsBox);dots.forEach((d,i)=>d.addEventListener('click',()=>{go(i);pause();}));}update();};
+  prev.addEventListener('click',()=>{go(idx()-1);pause();});next.addEventListener('click',()=>{go(idx()+1);pause();});
+  track.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(idx()+1);pause();}if(ev.key==='ArrowLeft'){ev.preventDefault();go(idx()-1);pause();}});
+  let raf;track.addEventListener('scroll',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(update);},{passive:true});
+  car.addEventListener('mouseenter',()=>clearInterval(timer));car.addEventListener('mouseleave',auto);track.addEventListener('touchstart',pause,{passive:true});car.addEventListener('focusin',()=>clearInterval(timer));
+  const ro=new ResizeObserver(build);ro.observe(track);build();auto();});
+
 })();

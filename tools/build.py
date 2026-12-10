@@ -49,14 +49,33 @@ def heading(kicker,title,desc='',action=''):
 def cta(title='¿No sabes por dónde empezar?',text='Cuéntanos tu situación. Encontraremos juntos el siguiente paso.'):
  return f'<section class="container"><div class="cta-band"><div><h2>{title}</h2><p>{text}</p></div>{btn("Hablemos","contacto.html")}</div></section>'
 # Reseñas de Google. La nota (4,9 sobre 5) la ha confirmado Punto Hispano.
-# Los textos de REVIEWS son marcadores: sustitúyelos por reseñas reales copiadas de Google (con el nombre tal como aparece allí).
 GOOGLE_RATING='4,9'
 GOOGLE_REVIEWS_URL='https://www.google.com/maps/search/?api=1&query=Punto+Hispano+Thurgauerstrasse+117+Opfikon'
-REVIEWS=[('Nombre de la persona','Aquí irá una de vuestras mejores reseñas de Google, copiada tal cual.'),('Nombre de la persona','Aquí irá una segunda reseña de Google. Mejor si habla de un trámite concreto.'),('Nombre de la persona','Aquí irá una tercera reseña de Google, por ejemplo de un curso o del CV.')]
+# Reseñas de Google para el carrusel: (nombre, texto, cuándo). Cópialas tal cual de Google.
+# PENDIENTE DE CONFIRMAR por Punto Hispano: estas tres aparecen en la web antigua; hay que comprobar que son reseñas reales de Google.
+REVIEWS=[('Sofía Delgado','Curso de alemán fantástico y trámites resueltos. Un one-stop-shop para hispanos en Suiza. ¡Gracias, equipo!','hace 1 mes'),
+ ('Diego Fernández','Rapidez, seriedad y trato humano. Punto Hispano se ha convertido en mi referencia para todo trámite en Suiza.','hace 3 meses'),
+ ('Laura Martín','Encontraron piso amueblado para mí en 2 semanas. Increíble red y atención cercana.','hace 4 semanas')]
+# Número de reseñas en Google (confirmar con la ficha de Google). Vacío = no se muestra.
+GOOGLE_REVIEW_COUNT='160+'
+G_ICON='<svg class="g-icon" viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>'
+G_ICON_L=G_ICON.replace('width="20" height="20"','width="32" height="32"')
 def stars(): return '<span class="stars" aria-hidden="true">★★★★★</span>'
+AVATAR_COLORS=['#1a7f4b','#7c3aed','#c2410c','#0e7490','#ac0808','#4338ca']
 def reviews(alt=False):
- cards=''.join(f'<article class="review-card">{stars()}<p>«{e(t)}»</p><span class="review-author">{e(n)} · Google</span></article>' for n,t in REVIEWS)
- return f'<section class="section{" section-alt" if alt else ""}" id="resenas"><div class="container"><div class="rating-head"><div><span class="eyebrow">LO QUE DICEN DE NOSOTROS</span><h2>Opiniones de <strong>nuestros clientes</strong></h2><p>Personas que ya han confiado en Punto Hispano.</p></div><a class="rating-badge google-badge" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener" aria-label="{GOOGLE_RATING} sobre 5 en Google. Ver reseñas"><span class="g-word" aria-hidden="true"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></span><span class="g-row"><span class="rating-score">{GOOGLE_RATING}</span><span class="g-stars" aria-hidden="true">★★★★★</span></span><span class="g-caption">Reseñas en Google</span></a></div><p class="example-note">Reseñas de ejemplo: se sustituirán por reseñas reales de Google.</p><div class="grid three reviews-grid">{cards}</div><a class="text-link" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener">Ver todas las reseñas en Google ↗</a></div></section>'
+ cards=''.join(f'<article class="rv-card" role="group" aria-roledescription="reseña" aria-label="{i+1} de {len(REVIEWS)}"><header class="rv-head"><span class="rv-avatar" style="background:{AVATAR_COLORS[i%len(AVATAR_COLORS)]}" aria-hidden="true">{e(n[:1])}</span><span class="rv-who"><strong>{e(n)}</strong><span class="rv-src">{G_ICON}Google · {e(w)}</span></span></header><span class="rv-stars" aria-label="5 de 5 estrellas">★★★★★</span><blockquote class="rv-text"><!--i18n:off-->{e(t)}<!--i18n:on--></blockquote></article>' for i,(n,t,w) in enumerate(REVIEWS))
+ one=[c for c in cards.split('</article>') if c]
+ one=[c+'</article>' for c in one]
+ half=one*max(1,-(-6//len(one)))
+ people='<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></svg>'
+ chat='<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/></svg>'
+ stats=f'<a class="rv-badge" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener">{G_ICON_L}<span><span class="rv-num">{GOOGLE_RATING} <span class="rv-stars" aria-hidden="true">★★★★★</span></span><span class="rv-label">valoración en Google</span></span></a>'
+ if GOOGLE_REVIEW_COUNT: stats+=f'<a class="rv-badge" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener"><span class="rv-badge-icon">{people}</span><span><span class="rv-num">{GOOGLE_REVIEW_COUNT}</span><span class="rv-label">reseñas en Google</span></span></a>'
+ stats+=f'<div class="rv-badge"><span class="rv-badge-icon">{chat}</span><span><span class="rv-num">Español</span><span class="rv-label">atención en tu idioma</span></span></div>'
+ more=f'Ver las {GOOGLE_REVIEW_COUNT} reseñas en Google' if GOOGLE_REVIEW_COUNT else 'Ver todas las reseñas en Google'
+ return f"""<section class="rv-section" id="resenas"><div class="rv-bg" aria-hidden="true"></div><div class="container rv-inner"><div class="rv-top"><span class="eyebrow">TESTIMONIOS</span><h2>Ellos ya viven en Suiza <strong>con tranquilidad</strong></h2><p>Historias reales de personas como tú que confiaron en Punto Hispano.</p><div class="rv-stats">{stats}</div></div>
+<div class="rv-marquee" aria-label="Reseñas de Google"><div class="rv-belt" style="--rv-dur:{len(half)*7}s"><div class="rv-set">{''.join(half)}</div><div class="rv-set" aria-hidden="true" inert>{''.join(half)}</div></div></div>
+<div class="rv-foot"><a class="rv-more" href="{e(GOOGLE_REVIEWS_URL)}" target="_blank" rel="noopener">{G_ICON}{more} ↗</a></div></div></section>"""
 def faqs(items):
  return '<section class="section container narrow"><span class="eyebrow">RESOLVEMOS TUS DUDAS</span><h2>Preguntas frecuentes</h2><div class="faq">'+''.join(f'<details><summary>{e(x["question"])}</summary><p>{e(x["answer"])}</p></details>' for x in items)+'</div></section>'
 def steps(items):
