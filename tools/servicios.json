@@ -8,8 +8,8 @@
     "headline": "Entiende cada carta <strong>y responde a tiempo.</strong>",
     "intro": "¿Te ha llegado una carta en alemán y no sabes qué te piden? Te la explicamos en español, preparamos la respuesta o la solicitud que haga falta y te decimos qué hacer y cuándo.",
     "description": "Trámites administrativos en Suiza en español: cartas oficiales, solicitudes, respuestas a la administración y seguimiento. Punto Hispano, Opfikon.",
-    "image": "service-legal.jpg",
-    "image_alt": "Asesor explicando un trámite a una pareja",
+    "image": "gestoria-tramites-foto.jpg",
+    "image_alt": "Documentos con gráficos y un portátil sobre la mesa",
     "includes": [
       {
         "icon": "mail",
@@ -243,8 +243,8 @@
     "headline": "Tus formularios, <strong>bien rellenados a la primera.</strong>",
     "intro": "Te ayudamos a saber qué documentos necesitas, a rellenar los formularios oficiales sin errores y a organizarlo todo para que tu solicitud no se retrase.",
     "description": "Ayuda con documentación y formularios en Suiza en español: permisos, ayudas, subsidios y solicitudes oficiales. Punto Hispano, Opfikon.",
-    "image": "idiomas-inicial.jpg",
-    "image_alt": "Persona rellenando un formulario",
+    "image": "gestoria-documentacion-foto.jpg",
+    "image_alt": "Mano firmando un formulario",
     "includes": [
       {
         "icon": "search",
@@ -361,8 +361,8 @@
     "headline": "Un currículum <strong>a la suiza.</strong>",
     "intro": "Adaptamos tu currículum a lo que esperan las empresas en Suiza, mejoramos tu foto de perfil y te preparamos una carta de recomendación. Además, te llevas 50 copias impresas.",
     "description": "Currículum adaptado al mercado suizo en español: CV, foto de perfil mejorada, carta de recomendación y 50 fotocopias. Punto Hispano, Opfikon.",
-    "image": "idiomas-trabajo.jpg",
-    "image_alt": "Persona revisando su currículum en el portátil",
+    "image": "gestoria-curriculum-foto.jpg",
+    "image_alt": "Currículum en una carpeta sujetapapeles",
     "includes": [
       {
         "icon": "doc",
@@ -468,8 +468,8 @@
     "headline": "Tus primeros pasos en Suiza, <strong>en orden.</strong>",
     "intro": "Llegar a un país nuevo trae muchas preguntas a la vez. Te ayudamos a saber qué hacer primero, qué documentos necesitas y dónde hacer cada gestión, en español.",
     "description": "Ayuda para llegar a Suiza en español: registro en el municipio, permiso, seguro médico y primeras gestiones. Punto Hispano, Opfikon.",
-    "image": "insurance-life.jpg",
-    "image_alt": "Familia contemplando un lago y las montañas en Suiza",
+    "image": "gestoria-llegada-foto.jpg",
+    "image_alt": "Avión de SWISS a punto de aterrizar",
     "includes": [
       {
         "icon": "home",
