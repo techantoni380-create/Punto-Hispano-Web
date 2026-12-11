@@ -276,42 +276,42 @@
       {
         "title": "Diseño web",
         "description": "Una presencia digital que explique tus servicios, refleje tu marca y facilite el contacto desde cualquier pantalla.",
-        "image": "digital-web.jpg",
+        "image": "digital-web-foto.jpg",
         "topic": "Diseño web",
         "page": "digital-web"
       },
       {
         "title": "Tiendas online",
         "description": "Organiza tu catálogo y define cómo presentar tus productos y gestionar el proceso de compra.",
-        "image": "digital-shop.jpg",
+        "image": "digital-tienda-foto.jpg",
         "topic": "Tiendas online",
         "page": "digital-tienda"
       },
       {
         "title": "CRM y automatización",
         "description": "Centraliza consultas y seguimiento. Identifica tareas repetitivas que puedan simplificarse.",
-        "image": "digital-crm.jpg",
+        "image": "digital-crm-foto.jpg",
         "topic": "CRM y automatización",
         "page": "digital-crm"
       },
       {
         "title": "Marketing digital",
         "description": "Conecta tus objetivos de negocio con contenidos y acciones de comunicación coherentes.",
-        "image": "digital-marketing.jpg",
+        "image": "digital-marketing-foto.jpg",
         "topic": "Marketing digital",
         "page": "digital-marketing"
       },
       {
         "title": "Identidad visual",
         "description": "Da consistencia a tu marca con una dirección visual que puedas aplicar en tus canales.",
-        "image": "digital-identity.jpg",
+        "image": "digital-identidad-foto.jpg",
         "topic": "Identidad visual",
         "page": "digital-identidad"
       },
       {
         "title": "Soporte y mantenimiento",
         "description": "Consulta cómo mantener tus herramientas, resolver incidencias y planificar futuras mejoras.",
-        "image": "digital-support.jpg",
+        "image": "digital-soporte-foto.jpg",
         "topic": "Soporte y mantenimiento",
         "page": "digital-soporte"
       }
