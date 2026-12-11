@@ -20,7 +20,7 @@ LANGS = ['de', 'fr', 'it', 'pt', 'en']
 # Textos que no se traducen (nombres propios, códigos, etc.).
 KEEP = {'Punto Hispano', '8152 Opfikon, Zürich', 'Thurgauerstrasse 117', 'Thurgauerstrasse 117, 1.ª planta, oficina 181', 'Yonathan Alvarado · Full Stack Developer', 'Punto Hispano Holding GmbH', 'Punto Hispano Gestoria GmbH', 'Punto Hispano Immobilien GmbH', 'Punto Hispano Seguros y Pensiones GmbH', 'CHE-340.218.268', 'CHE-374.730.280', 'CHE-240.749.559', 'CHE-241.821.751', 'WhatsApp +41 77 231 72 88', 'ES', 'DE', 'FR', 'IT', 'PUNTO', 'HISPANO', 'PH', '×', 'Opfikon', 'Digital', 'A2', 'B1',
         'Español', 'Deutsch', 'Français', 'Italiano', 'Português', 'English', '@@LANGSWITCH@@', 'WhatsApp +41 77 231 72 88', 'Pack Express', 'CRM', 'WhatsApp',
-        'info@puntohispano.ch', '© 2027 Punto Hispano', 'Opfikon, Suiza',
+        'info@puntohispano.ch', '© 2027 Punto Hispano', 'Opfikon, Suiza', 'Santiago', 'Castillo', 'Iker', 'Mar', 'Silvia', 'Anabel', 'Aleu', 'Maria', 'Yonathan', 'A', 'M', 'Y', '+12',
         'CHF', 'Dietikon', 'Dübendorf', 'Kloten', 'Oerlikon', 'Schlieren', 'Wallisellen', 'Winterthur', 'Zúrich'}
 TEXT_ATTRS = ('alt', 'placeholder', 'aria-label', 'title')
 
