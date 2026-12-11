@@ -327,3 +327,4 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 @media(max-width:520px){.team-grid{gap:12px}.team-card div{padding:12px}.founder-badge{right:12px;bottom:16px}}
 .team-avatar{aspect-ratio:4/5;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,#3a1418,transparent 60%),#1d2433}
 .team-avatar span{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:#b3141c;color:#fff;font-size:2.4rem;font-weight:800;border:3px solid #fff3}
+.project-link{display:block;overflow:hidden;border-radius:8px}.project-link img{transition:transform .35s}.project-link:hover img{transform:scale(1.02)}
