@@ -695,8 +695,8 @@
     "headline": "Tu seguro médico, <strong>bien elegido.</strong>",
     "intro": "En Suiza el seguro médico básico es obligatorio y las diferencias de precio entre compañías y modelos son grandes. Te explicamos en español cómo funciona y te ayudamos a elegir el que mejor encaja contigo.",
     "description": "Seguro médico en Suiza en español: seguro básico obligatorio, franquicias, modelos y seguros complementarios. Punto Hispano, Opfikon.",
-    "image": "insurance-health.jpg",
-    "image_alt": "Botiquín y fonendoscopio sobre una mesa",
+    "image": "seguros-salud-foto.jpg",
+    "image_alt": "Doctora con estetoscopio",
     "includes": [
       {
         "icon": "shield",
@@ -929,8 +929,8 @@
     "headline": "Si causas un daño, <strong>que no te cueste caro.</strong>",
     "intro": "El seguro de responsabilidad civil privada paga los daños que tú o tu familia causáis sin querer a otras personas o a sus cosas. En Suiza es casi imprescindible, sobre todo si vives de alquiler.",
     "description": "Seguro de responsabilidad civil privada en Suiza en español: daños a terceros y daños en la vivienda de alquiler. Punto Hispano, Opfikon.",
-    "image": "insurance-civil.jpg",
-    "image_alt": "Padre e hijo jugando al fútbol en un parque",
+    "image": "seguros-rc-foto.jpg",
+    "image_alt": "Apretón de manos para cerrar un acuerdo",
     "includes": [
       {
         "icon": "shield",
@@ -1046,8 +1046,8 @@
     "headline": "Tu coche asegurado, <strong>a tu medida.</strong>",
     "intro": "Para circular en Suiza necesitas al menos el seguro de responsabilidad civil del vehículo. Te explicamos las coberturas adicionales y te ayudamos a elegir la que conviene según tu coche y cómo lo usas.",
     "description": "Seguro de coche y moto en Suiza en español: responsabilidad civil obligatoria, casco parcial y casco total. Punto Hispano, Opfikon.",
-    "image": "insurance-car.jpg",
-    "image_alt": "Coche aparcado junto a un lago con montañas al fondo",
+    "image": "seguros-vehiculos-foto.jpg",
+    "image_alt": "Coche en una carretera de montaña",
     "includes": [
       {
         "icon": "shield",
@@ -1163,8 +1163,8 @@
     "headline": "Tranquilidad <strong>para los tuyos.</strong>",
     "intro": "Un seguro de vida protege a tu familia si te pasa algo y, en algunos casos, también te ayuda a ahorrar. Te explicamos las opciones con claridad para que decidas qué necesitas de verdad.",
     "description": "Seguro de vida en Suiza en español: seguro de riesgo, ahorro vinculado y protección familiar. Punto Hispano, Opfikon.",
-    "image": "insurance-life.jpg",
-    "image_alt": "Familia contemplando un lago y las montañas",
+    "image": "seguros-vida-foto.jpg",
+    "image_alt": "Familia corriendo feliz en el parque",
     "includes": [
       {
         "icon": "user",
@@ -1280,8 +1280,8 @@
     "headline": "Tu jubilación en Suiza, <strong>sin sorpresas.</strong>",
     "intro": "El sistema de pensiones suizo tiene tres pilares y no siempre es fácil saber cuánto vas a cobrar. Te explicamos cómo funciona en español y te ayudamos a planificar tu previsión.",
     "description": "Pensiones y previsión en Suiza en español: los tres pilares, 3.er pilar (3a), lagunas de cotización y planificación de la jubilación. Punto Hispano, Opfikon.",
-    "image": "insurance-pension.jpg",
-    "image_alt": "Pareja mayor sentada en un banco frente a un lago",
+    "image": "seguros-pensiones-foto.jpg",
+    "image_alt": "Pareja mayor sentada en un banco",
     "includes": [
       {
         "icon": "search",

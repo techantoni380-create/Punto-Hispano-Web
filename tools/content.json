@@ -88,7 +88,7 @@
       {
         "title": "Seguro de salud",
         "description": "El seguro médico obligatorio, franquicias, modelos y complementarios, explicados en español.",
-        "image": "insurance-health.jpg",
+        "image": "seguros-salud-foto.jpg",
         "topic": "Seguro de salud",
         "page": "seguros-salud"
       },
@@ -102,28 +102,28 @@
       {
         "title": "Responsabilidad civil",
         "description": "Los daños que causas sin querer a otros, también en tu piso de alquiler.",
-        "image": "insurance-civil.jpg",
+        "image": "seguros-rc-foto.jpg",
         "topic": "Responsabilidad civil",
         "page": "seguros-responsabilidad-civil"
       },
       {
         "title": "Seguro de vehículos",
         "description": "Responsabilidad civil obligatoria, casco parcial y casco total para tu coche o moto.",
-        "image": "insurance-car.jpg",
+        "image": "seguros-vehiculos-foto.jpg",
         "topic": "Seguro de vehículos",
         "page": "seguros-vehiculos"
       },
       {
         "title": "Seguro de vida",
         "description": "Protección para tu familia si te pasa algo, con o sin ahorro.",
-        "image": "insurance-life.jpg",
+        "image": "seguros-vida-foto.jpg",
         "topic": "Seguro de vida",
         "page": "seguros-vida"
       },
       {
         "title": "Pensiones y previsión",
         "description": "Los tres pilares, el 3a y tu jubilación en Suiza, sin sorpresas.",
-        "image": "insurance-pension.jpg",
+        "image": "seguros-pensiones-foto.jpg",
         "topic": "Pensiones y previsión",
         "page": "seguros-pensiones"
       }
