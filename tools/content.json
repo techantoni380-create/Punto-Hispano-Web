@@ -225,14 +225,14 @@
       {
         "title": "Alquiler de vehículos",
         "description": "Indica qué vehículo necesitas y las fechas de tu desplazamiento para consultar disponibilidad y condiciones.",
-        "image": "movilidad-alquiler.jpg",
+        "image": "movilidad-alquiler-foto.jpg",
         "topic": "Alquiler de vehículos",
         "page": "movilidad-alquiler"
       },
       {
         "title": "Taller y mantenimiento",
         "description": "Explica el motivo de la visita y propone una fecha. El equipo confirmará la atención y los detalles.",
-        "image": "movilidad-taller.jpg",
+        "image": "movilidad-taller-foto.jpg",
         "topic": "Taller y mantenimiento",
         "page": "movilidad-taller"
       }

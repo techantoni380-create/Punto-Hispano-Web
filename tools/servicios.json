@@ -1745,8 +1745,8 @@
     "headline": "El vehículo que necesitas, <strong>cuando lo necesitas.</strong>",
     "intro": "Alquila un turismo o una furgoneta para una mudanza, un viaje o tu trabajo. Dinos las fechas y el tipo de vehículo y te confirmamos disponibilidad y condiciones.",
     "description": "Alquiler de coches y furgonetas en Opfikon (Zúrich), con atención en español. Consulta disponibilidad y condiciones.",
-    "image": "movilidad-alquiler.jpg",
-    "image_alt": "Coche y furgoneta de alquiler aparcados",
+    "image": "movilidad-alquiler-foto.jpg",
+    "image_alt": "Frontal de un coche verde junto a otro coche rojo",
     "includes": [
       {
         "icon": "search",
@@ -1848,8 +1848,8 @@
     "headline": "Tu coche, <strong>en buenas manos.</strong>",
     "intro": "Revisión, mantenimiento y reparaciones para tu vehículo, con atención en español. Cuéntanos qué le pasa a tu coche y te damos cita.",
     "description": "Taller mecánico con atención en español cerca de Zúrich: revisión, mantenimiento, reparaciones y cambio de neumáticos.",
-    "image": "movilidad-taller.jpg",
-    "image_alt": "Mecánico revisando el motor de un coche",
+    "image": "movilidad-taller-foto.jpg",
+    "image_alt": "Mecánico revisando el motor con el capó abierto",
     "includes": [
       {
         "icon": "check",
