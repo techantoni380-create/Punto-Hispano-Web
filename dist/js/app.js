@@ -87,3 +87,10 @@
   const ro=new ResizeObserver(build);ro.observe(track);build();auto();});
 
 })();
+(()=>{const v=[...document.querySelectorAll('video.card-video,video.reel-video')];if(!v.length)return;const m=matchMedia('(prefers-reduced-motion: reduce)');const set=()=>v.forEach(x=>{if(m.matches){x.removeAttribute('autoplay');x.pause();x.currentTime=0}else{x.play().catch(()=>{})}});set();m.addEventListener?.('change',set);})();
+(()=>{const vs=[...document.querySelectorAll('video.promo-video')];if(vs.length<2)return;const m=matchMedia('(prefers-reduced-motion: reduce)');const FADE=1.6;let i=0,busy=false;vs[0].loop=false;vs[0].autoplay=false;vs[0].preload='auto';
+const prep=k=>{const v=vs[k%vs.length];if(v.preload!=='auto'){v.preload='auto';v.load()}};prep(1);
+const go=()=>{if(busy||m.matches)return;const cur=vs[i],n=(i+1)%vs.length,nx=vs[n];if(nx.readyState<3){prep(n);return}busy=true;nx.currentTime=0;
+nx.play().then(()=>{nx.classList.add('is-on');cur.classList.remove('is-on');i=n;prep(n+1);setTimeout(()=>{cur.pause();cur.currentTime=0;busy=false},FADE*1000+100)}).catch(()=>{busy=false})};
+vs.forEach((v,k)=>{v.addEventListener('timeupdate',()=>{if(k===i&&v.duration&&v.duration-v.currentTime<FADE+.3)go()});v.addEventListener('ended',()=>{if(k===i)go()})});
+const set=()=>{if(m.matches)vs.forEach(v=>v.pause());else vs[i].play().catch(()=>{})};set();m.addEventListener?.('change',set);})();

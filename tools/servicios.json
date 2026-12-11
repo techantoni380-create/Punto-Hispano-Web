@@ -8,8 +8,8 @@
     "headline": "Entiende cada carta <strong>y responde a tiempo.</strong>",
     "intro": "¿Te ha llegado una carta en alemán y no sabes qué te piden? Te la explicamos en español, preparamos la respuesta o la solicitud que haga falta y te decimos qué hacer y cuándo.",
     "description": "Trámites administrativos en Suiza en español: cartas oficiales, solicitudes, respuestas a la administración y seguimiento. Punto Hispano, Opfikon.",
-    "image": "service-legal.jpg",
-    "image_alt": "Asesor explicando un trámite a una pareja",
+    "image": "gestoria-tramites-foto.jpg",
+    "image_alt": "Documentos con gráficos y un portátil sobre la mesa",
     "includes": [
       {
         "icon": "mail",
@@ -126,7 +126,7 @@
     "headline": "Tu declaración de impuestos, <strong>sin complicaciones.</strong>",
     "intro": "Preparamos contigo tu declaración de impuestos en Suiza (Steuererklärung): revisamos tus documentos, aplicamos las deducciones que te corresponden y te explicamos cada paso en español.",
     "description": "Declaración de impuestos en Suiza en español: preparación, deducciones, impuesto en la fuente (Quellensteuer) y prórrogas. Punto Hispano, Opfikon.",
-    "image": "service-gestoria.jpg",
+    "image": "svc-gestoria.jpg",
     "image_alt": "Preparación de documentos para la declaración de impuestos",
     "includes": [
       {
@@ -243,8 +243,8 @@
     "headline": "Tus formularios, <strong>bien rellenados a la primera.</strong>",
     "intro": "Te ayudamos a saber qué documentos necesitas, a rellenar los formularios oficiales sin errores y a organizarlo todo para que tu solicitud no se retrase.",
     "description": "Ayuda con documentación y formularios en Suiza en español: permisos, ayudas, subsidios y solicitudes oficiales. Punto Hispano, Opfikon.",
-    "image": "idiomas-inicial.jpg",
-    "image_alt": "Persona rellenando un formulario",
+    "image": "gestoria-documentacion-foto.jpg",
+    "image_alt": "Mano firmando un formulario",
     "includes": [
       {
         "icon": "search",
@@ -361,8 +361,8 @@
     "headline": "Un currículum <strong>a la suiza.</strong>",
     "intro": "Adaptamos tu currículum a lo que esperan las empresas en Suiza, mejoramos tu foto de perfil y te preparamos una carta de recomendación. Además, te llevas 50 copias impresas.",
     "description": "Currículum adaptado al mercado suizo en español: CV, foto de perfil mejorada, carta de recomendación y 50 fotocopias. Punto Hispano, Opfikon.",
-    "image": "idiomas-trabajo.jpg",
-    "image_alt": "Persona revisando su currículum en el portátil",
+    "image": "gestoria-curriculum-foto.jpg",
+    "image_alt": "Currículum en una carpeta sujetapapeles",
     "includes": [
       {
         "icon": "doc",
@@ -468,8 +468,8 @@
     "headline": "Tus primeros pasos en Suiza, <strong>en orden.</strong>",
     "intro": "Llegar a un país nuevo trae muchas preguntas a la vez. Te ayudamos a saber qué hacer primero, qué documentos necesitas y dónde hacer cada gestión, en español.",
     "description": "Ayuda para llegar a Suiza en español: registro en el municipio, permiso, seguro médico y primeras gestiones. Punto Hispano, Opfikon.",
-    "image": "insurance-life.jpg",
-    "image_alt": "Familia contemplando un lago y las montañas en Suiza",
+    "image": "gestoria-llegada-foto.jpg",
+    "image_alt": "Avión de SWISS a punto de aterrizar",
     "includes": [
       {
         "icon": "home",
@@ -577,7 +577,7 @@
     "headline": "Más tiempo para tu negocio, <strong>menos papeleo.</strong>",
     "intro": "Si tienes un negocio o trabajas por tu cuenta en Suiza, te ayudamos con las gestiones administrativas del día a día para que puedas centrarte en tus clientes.",
     "description": "Gestiones administrativas para empresas y autónomos en Suiza en español: altas, correspondencia, documentación y organización. Punto Hispano, Opfikon.",
-    "image": "service-empresas.jpg",
+    "image": "svc-empresas.jpg",
     "image_alt": "Pareja de emprendedores revisando gestiones en el portátil",
     "includes": [
       {
@@ -695,8 +695,8 @@
     "headline": "Tu seguro médico, <strong>bien elegido.</strong>",
     "intro": "En Suiza el seguro médico básico es obligatorio y las diferencias de precio entre compañías y modelos son grandes. Te explicamos en español cómo funciona y te ayudamos a elegir el que mejor encaja contigo.",
     "description": "Seguro médico en Suiza en español: seguro básico obligatorio, franquicias, modelos y seguros complementarios. Punto Hispano, Opfikon.",
-    "image": "insurance-health.jpg",
-    "image_alt": "Botiquín y fonendoscopio sobre una mesa",
+    "image": "seguros-salud-foto.jpg",
+    "image_alt": "Doctora con estetoscopio",
     "includes": [
       {
         "icon": "shield",
@@ -812,8 +812,8 @@
     "headline": "Lo que hay en tu casa, <strong>protegido.</strong>",
     "intro": "El seguro de hogar protege tus muebles, aparatos y objetos personales frente a incendios, daños por agua, robos y otros imprevistos. Te ayudamos a asegurar lo que tienes, ni más ni menos.",
     "description": "Seguro de hogar en Suiza en español: protección de tus pertenencias frente a incendio, agua, robo y rotura de cristales. Punto Hispano, Opfikon.",
-    "image": "insurance-home.jpg",
-    "image_alt": "Salón luminoso de una vivienda",
+    "image": "seguros-hogar-foto.jpg",
+    "image_alt": "Manos sosteniendo una casita de juguete",
     "includes": [
       {
         "icon": "home",
@@ -929,8 +929,8 @@
     "headline": "Si causas un daño, <strong>que no te cueste caro.</strong>",
     "intro": "El seguro de responsabilidad civil privada paga los daños que tú o tu familia causáis sin querer a otras personas o a sus cosas. En Suiza es casi imprescindible, sobre todo si vives de alquiler.",
     "description": "Seguro de responsabilidad civil privada en Suiza en español: daños a terceros y daños en la vivienda de alquiler. Punto Hispano, Opfikon.",
-    "image": "insurance-civil.jpg",
-    "image_alt": "Padre e hijo jugando al fútbol en un parque",
+    "image": "seguros-rc-foto.jpg",
+    "image_alt": "Apretón de manos para cerrar un acuerdo",
     "includes": [
       {
         "icon": "shield",
@@ -1046,8 +1046,8 @@
     "headline": "Tu coche asegurado, <strong>a tu medida.</strong>",
     "intro": "Para circular en Suiza necesitas al menos el seguro de responsabilidad civil del vehículo. Te explicamos las coberturas adicionales y te ayudamos a elegir la que conviene según tu coche y cómo lo usas.",
     "description": "Seguro de coche y moto en Suiza en español: responsabilidad civil obligatoria, casco parcial y casco total. Punto Hispano, Opfikon.",
-    "image": "insurance-car.jpg",
-    "image_alt": "Coche aparcado junto a un lago con montañas al fondo",
+    "image": "seguros-vehiculos-foto.jpg",
+    "image_alt": "Coche en una carretera de montaña",
     "includes": [
       {
         "icon": "shield",
@@ -1163,8 +1163,8 @@
     "headline": "Tranquilidad <strong>para los tuyos.</strong>",
     "intro": "Un seguro de vida protege a tu familia si te pasa algo y, en algunos casos, también te ayuda a ahorrar. Te explicamos las opciones con claridad para que decidas qué necesitas de verdad.",
     "description": "Seguro de vida en Suiza en español: seguro de riesgo, ahorro vinculado y protección familiar. Punto Hispano, Opfikon.",
-    "image": "insurance-life.jpg",
-    "image_alt": "Familia contemplando un lago y las montañas",
+    "image": "seguros-vida-foto.jpg",
+    "image_alt": "Familia corriendo feliz en el parque",
     "includes": [
       {
         "icon": "user",
@@ -1280,8 +1280,8 @@
     "headline": "Tu jubilación en Suiza, <strong>sin sorpresas.</strong>",
     "intro": "El sistema de pensiones suizo tiene tres pilares y no siempre es fácil saber cuánto vas a cobrar. Te explicamos cómo funciona en español y te ayudamos a planificar tu previsión.",
     "description": "Pensiones y previsión en Suiza en español: los tres pilares, 3.er pilar (3a), lagunas de cotización y planificación de la jubilación. Punto Hispano, Opfikon.",
-    "image": "insurance-pension.jpg",
-    "image_alt": "Pareja mayor sentada en un banco frente a un lago",
+    "image": "seguros-pensiones-foto.jpg",
+    "image_alt": "Pareja mayor sentada en un banco",
     "includes": [
       {
         "icon": "search",
@@ -1403,8 +1403,8 @@
     "headline": "Tus primeras palabras <strong>en alemán.</strong>",
     "intro": "Si estás empezando, nuestros grupos de nivel A1 te dan la base para defenderte en el día a día: presentarte, comprar, ir al médico o entender una carta sencilla. Con explicaciones también en español.",
     "description": "Cursos de alemán para principiantes (A1) en Opfikon, con apoyo en español. Grupos reducidos, horarios de tarde y sábados.",
-    "image": "idiomas-inicial.jpg",
-    "image_alt": "Alumna tomando apuntes en clase de alemán",
+    "image": "idiomas-inicial-foto.jpg",
+    "image_alt": "Fichas de letras que forman la palabra GERMAN",
     "levels": [
       "Inicial / A1",
       "No lo sé",
@@ -1513,8 +1513,8 @@
     "headline": "Atrévete a hablar <strong>alemán.</strong>",
     "intro": "Si ya tienes una base pero te cuesta hablar, nuestros grupos A2 y las clases particulares te ayudan a ganar soltura, ampliar vocabulario y entender mejor lo que te dicen.",
     "description": "Cursos de alemán A2 y clases de conversación en Opfikon, con apoyo en español. Gana soltura para tu vida en Suiza.",
-    "image": "idiomas-conversacion.jpg",
-    "image_alt": "Grupo de alumnos conversando en clase",
+    "image": "idiomas-conversacion-foto.jpg",
+    "image_alt": "Mujer sonriente saludando con la mano",
     "levels": [
       "A2",
       "B1",
@@ -1624,8 +1624,8 @@
     "headline": "Alemán para <strong>tu trabajo.</strong>",
     "intro": "Aprende el alemán que necesitas en tu profesión: hablar con clientes y compañeros, entender instrucciones o preparar una entrevista. Te proponemos clases a tu medida, solas o en grupo.",
     "description": "Alemán para el trabajo en Opfikon, con apoyo en español: vocabulario profesional, entrevistas y comunicación con clientes.",
-    "image": "idiomas-trabajo.jpg",
-    "image_alt": "Profesional estudiando con su portátil",
+    "image": "idiomas-trabajo-foto.jpg",
+    "image_alt": "Profesional explicando en una pizarra de papel",
     "levels": [
       "No lo sé",
       "Inicial / A1",
@@ -1745,8 +1745,8 @@
     "headline": "El vehículo que necesitas, <strong>cuando lo necesitas.</strong>",
     "intro": "Alquila un turismo o una furgoneta para una mudanza, un viaje o tu trabajo. Dinos las fechas y el tipo de vehículo y te confirmamos disponibilidad y condiciones.",
     "description": "Alquiler de coches y furgonetas en Opfikon (Zúrich), con atención en español. Consulta disponibilidad y condiciones.",
-    "image": "movilidad-alquiler.jpg",
-    "image_alt": "Coche y furgoneta de alquiler aparcados",
+    "image": "movilidad-alquiler-foto.jpg",
+    "image_alt": "Frontal de un coche verde junto a otro coche rojo",
     "includes": [
       {
         "icon": "search",
@@ -1848,8 +1848,8 @@
     "headline": "Tu coche, <strong>en buenas manos.</strong>",
     "intro": "Revisión, mantenimiento y reparaciones para tu vehículo, con atención en español. Cuéntanos qué le pasa a tu coche y te damos cita.",
     "description": "Taller mecánico con atención en español cerca de Zúrich: revisión, mantenimiento, reparaciones y cambio de neumáticos.",
-    "image": "movilidad-taller.jpg",
-    "image_alt": "Mecánico revisando el motor de un coche",
+    "image": "movilidad-taller-foto.jpg",
+    "image_alt": "Mecánico revisando el motor con el capó abierto",
     "includes": [
       {
         "icon": "check",
@@ -1950,8 +1950,8 @@
     "headline": "Una web que <strong>trabaja para ti.</strong>",
     "intro": "Diseñamos webs claras y modernas que explican lo que haces, transmiten confianza y facilitan que tus clientes te contacten, desde el móvil o el ordenador.",
     "description": "Diseño de páginas web para negocios en Suiza, con atención en español: webs adaptadas al móvil, claras y fáciles de actualizar.",
-    "image": "digital-web.jpg",
-    "image_alt": "Portátil mostrando una página web",
+    "image": "digital-web-foto.jpg",
+    "image_alt": "Pantallas de ordenador con diseños de páginas web",
     "includes": [
       {
         "icon": "doc",
@@ -2050,8 +2050,8 @@
     "headline": "Vende también <strong>por internet.</strong>",
     "intro": "Creamos tu tienda online para que muestres tus productos, recibas pedidos y cobres de forma segura, con una gestión sencilla del día a día.",
     "description": "Creación de tiendas online para negocios en Suiza, con atención en español: catálogo, pagos, envíos y gestión de pedidos.",
-    "image": "digital-shop.jpg",
-    "image_alt": "Portátil mostrando una tienda online",
+    "image": "digital-tienda-foto.jpg",
+    "image_alt": "Portátil con el texto Online Shopping y un carrito con paquetes",
     "includes": [
       {
         "icon": "copy",
@@ -2150,8 +2150,8 @@
     "headline": "Tus clientes, <strong>bien organizados.</strong>",
     "intro": "Te ayudamos a centralizar consultas, clientes y seguimientos en un CRM, y a automatizar tareas repetitivas para que no se te escape ninguna oportunidad.",
     "description": "CRM y automatización para pequeñas empresas en Suiza, con atención en español: consultas, clientes y tareas en un solo lugar.",
-    "image": "digital-crm.jpg",
-    "image_alt": "Portátil mostrando un panel de gestión de clientes",
+    "image": "digital-crm-foto.jpg",
+    "image_alt": "Portátil y tableta con un formulario de gestión de clientes",
     "includes": [
       {
         "icon": "user",
@@ -2250,8 +2250,8 @@
     "headline": "Que te encuentren <strong>y te elijan.</strong>",
     "intro": "Te ayudamos a comunicar mejor tu negocio en redes sociales, Google y otros canales digitales, con acciones coherentes con tus objetivos.",
     "description": "Marketing digital para negocios en Suiza, con atención en español: redes sociales, Google, contenidos y campañas.",
-    "image": "digital-marketing.jpg",
-    "image_alt": "Portátil con gráficos de marketing digital",
+    "image": "digital-marketing-foto.jpg",
+    "image_alt": "Equipo revisando gráficos de marketing en portátiles",
     "includes": [
       {
         "icon": "search",
@@ -2350,8 +2350,8 @@
     "headline": "Una marca <strong>que se recuerda.</strong>",
     "intro": "Creamos o renovamos el logotipo, los colores y el estilo visual de tu negocio, para que tengas una imagen coherente en tu web, tus redes y tu material impreso.",
     "description": "Diseño de identidad visual y logotipos para negocios en Suiza, con atención en español.",
-    "image": "digital-identity.jpg",
-    "image_alt": "Tarjeta con logotipo y muestrario de colores",
+    "image": "digital-identidad-foto.jpg",
+    "image_alt": "Carpeta con un documento sobre estrategia de marca",
     "includes": [
       {
         "icon": "doc",
@@ -2450,8 +2450,8 @@
     "headline": "Tus herramientas digitales, <strong>siempre a punto.</strong>",
     "intro": "Mantenemos tu web y tus herramientas actualizadas y seguras, resolvemos incidencias y te ayudamos a planificar mejoras.",
     "description": "Soporte y mantenimiento de webs y herramientas digitales para negocios en Suiza, con atención en español.",
-    "image": "digital-support.jpg",
-    "image_alt": "Portátil con icono de herramientas",
+    "image": "digital-soporte-foto.jpg",
+    "image_alt": "Persona programando con varios monitores",
     "includes": [
       {
         "icon": "shield",

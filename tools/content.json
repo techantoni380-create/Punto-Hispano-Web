@@ -9,42 +9,42 @@
       {
         "title": "Trámites administrativos",
         "description": "Orientación para entender una comunicación, preparar una solicitud o saber por dónde empezar.",
-        "image": "service-legal.jpg",
+        "image": "gestoria-tramites-foto.jpg",
         "topic": "Trámites administrativos",
         "page": "gestoria-tramites"
       },
       {
         "title": "Declaración de impuestos",
         "description": "Preparamos tu declaración, revisamos tus deducciones y te orientamos si tributas en la fuente.",
-        "image": "service-gestoria.jpg",
+        "image": "svc-gestoria.jpg",
         "topic": "Declaración de impuestos",
         "page": "gestoria-impuestos"
       },
       {
         "title": "Documentación y formularios",
         "description": "Revisa los requisitos de tu gestión y organiza los documentos antes de dar el siguiente paso.",
-        "image": "idiomas-inicial.jpg",
+        "image": "gestoria-documentacion-foto.jpg",
         "topic": "Documentación y formularios",
         "page": "gestoria-documentacion"
       },
       {
         "title": "Currículum adaptado a Suiza",
         "description": "Adaptamos tu CV al mercado suizo y mejoramos tu foto de perfil para que se vea más profesional. Incluye una carta de recomendación y hasta 50 fotocopias. No es un servicio de búsqueda de empleo.",
-        "image": "idiomas-trabajo.jpg",
+        "image": "gestoria-curriculum-foto.jpg",
         "topic": "Currículum adaptado a Suiza",
         "page": "gestoria-curriculum"
       },
       {
         "title": "Llegada a Suiza",
         "description": "Pon en orden tus primeras dudas sobre instalación, documentación y servicios cotidianos.",
-        "image": "insurance-life.jpg",
+        "image": "gestoria-llegada-foto.jpg",
         "topic": "Llegada a Suiza",
         "page": "gestoria-llegada"
       },
       {
         "title": "Gestiones para empresas",
         "description": "Cuéntanos qué tareas administrativas necesita tu negocio y revisamos cómo acompañarte.",
-        "image": "service-empresas.jpg",
+        "image": "svc-empresas.jpg",
         "topic": "Gestiones para empresas",
         "page": "gestoria-empresas"
       }
@@ -88,42 +88,42 @@
       {
         "title": "Seguro de salud",
         "description": "El seguro médico obligatorio, franquicias, modelos y complementarios, explicados en español.",
-        "image": "insurance-health.jpg",
+        "image": "seguros-salud-foto.jpg",
         "topic": "Seguro de salud",
         "page": "seguros-salud"
       },
       {
         "title": "Seguro de hogar",
         "description": "Protege tus muebles y pertenencias frente a incendio, agua y robo.",
-        "image": "insurance-home.jpg",
+        "image": "seguros-hogar-foto.jpg",
         "topic": "Seguro de hogar",
         "page": "seguros-hogar"
       },
       {
         "title": "Responsabilidad civil",
         "description": "Los daños que causas sin querer a otros, también en tu piso de alquiler.",
-        "image": "insurance-civil.jpg",
+        "image": "seguros-rc-foto.jpg",
         "topic": "Responsabilidad civil",
         "page": "seguros-responsabilidad-civil"
       },
       {
         "title": "Seguro de vehículos",
         "description": "Responsabilidad civil obligatoria, casco parcial y casco total para tu coche o moto.",
-        "image": "insurance-car.jpg",
+        "image": "seguros-vehiculos-foto.jpg",
         "topic": "Seguro de vehículos",
         "page": "seguros-vehiculos"
       },
       {
         "title": "Seguro de vida",
         "description": "Protección para tu familia si te pasa algo, con o sin ahorro.",
-        "image": "insurance-life.jpg",
+        "image": "seguros-vida-foto.jpg",
         "topic": "Seguro de vida",
         "page": "seguros-vida"
       },
       {
         "title": "Pensiones y previsión",
         "description": "Los tres pilares, el 3a y tu jubilación en Suiza, sin sorpresas.",
-        "image": "insurance-pension.jpg",
+        "image": "seguros-pensiones-foto.jpg",
         "topic": "Pensiones y previsión",
         "page": "seguros-pensiones"
       }
@@ -167,21 +167,21 @@
       {
         "title": "Alemán desde cero",
         "description": "Grupos A1 para empezar desde cero, con apoyo en español.",
-        "image": "idiomas-inicial.jpg",
+        "image": "idiomas-inicial-foto.jpg",
         "topic": "Alemán inicial",
         "page": "idiomas-inicial"
       },
       {
         "title": "Ganar confianza en alemán",
         "description": "Grupos A2 y clases para hablar con más soltura.",
-        "image": "idiomas-conversacion.jpg",
+        "image": "idiomas-conversacion-foto.jpg",
         "topic": "Conversación en alemán",
         "page": "idiomas-conversacion"
       },
       {
         "title": "Alemán para el trabajo",
         "description": "Vocabulario de tu sector, clientes y entrevistas. Clases a tu medida.",
-        "image": "idiomas-trabajo.jpg",
+        "image": "idiomas-trabajo-foto.jpg",
         "topic": "Alemán para el trabajo",
         "page": "idiomas-trabajo"
       }
@@ -225,14 +225,14 @@
       {
         "title": "Alquiler de vehículos",
         "description": "Indica qué vehículo necesitas y las fechas de tu desplazamiento para consultar disponibilidad y condiciones.",
-        "image": "movilidad-alquiler.jpg",
+        "image": "movilidad-alquiler-foto.jpg",
         "topic": "Alquiler de vehículos",
         "page": "movilidad-alquiler"
       },
       {
         "title": "Taller y mantenimiento",
         "description": "Explica el motivo de la visita y propone una fecha. El equipo confirmará la atención y los detalles.",
-        "image": "movilidad-taller.jpg",
+        "image": "movilidad-taller-foto.jpg",
         "topic": "Taller y mantenimiento",
         "page": "movilidad-taller"
       }
@@ -276,42 +276,42 @@
       {
         "title": "Diseño web",
         "description": "Una presencia digital que explique tus servicios, refleje tu marca y facilite el contacto desde cualquier pantalla.",
-        "image": "digital-web.jpg",
+        "image": "digital-web-foto.jpg",
         "topic": "Diseño web",
         "page": "digital-web"
       },
       {
         "title": "Tiendas online",
         "description": "Organiza tu catálogo y define cómo presentar tus productos y gestionar el proceso de compra.",
-        "image": "digital-shop.jpg",
+        "image": "digital-tienda-foto.jpg",
         "topic": "Tiendas online",
         "page": "digital-tienda"
       },
       {
         "title": "CRM y automatización",
         "description": "Centraliza consultas y seguimiento. Identifica tareas repetitivas que puedan simplificarse.",
-        "image": "digital-crm.jpg",
+        "image": "digital-crm-foto.jpg",
         "topic": "CRM y automatización",
         "page": "digital-crm"
       },
       {
         "title": "Marketing digital",
         "description": "Conecta tus objetivos de negocio con contenidos y acciones de comunicación coherentes.",
-        "image": "digital-marketing.jpg",
+        "image": "digital-marketing-foto.jpg",
         "topic": "Marketing digital",
         "page": "digital-marketing"
       },
       {
         "title": "Identidad visual",
         "description": "Da consistencia a tu marca con una dirección visual que puedas aplicar en tus canales.",
-        "image": "digital-identity.jpg",
+        "image": "digital-identidad-foto.jpg",
         "topic": "Identidad visual",
         "page": "digital-identidad"
       },
       {
         "title": "Soporte y mantenimiento",
         "description": "Consulta cómo mantener tus herramientas, resolver incidencias y planificar futuras mejoras.",
-        "image": "digital-support.jpg",
+        "image": "digital-soporte-foto.jpg",
         "topic": "Soporte y mantenimiento",
         "page": "digital-soporte"
       }
