@@ -328,3 +328,9 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 .team-avatar{aspect-ratio:4/5;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,#3a1418,transparent 60%),#1d2433}
 .team-avatar span{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:#b3141c;color:#fff;font-size:2.4rem;font-weight:800;border:3px solid #fff3}
 .project-link{display:block;overflow:hidden;border-radius:8px}.project-link img{transition:transform .35s}.project-link:hover img{transform:scale(1.02)}
+
+/* Cabecera del Inicio con vídeos de fondo (HERO_VIDEOS en tools/build.py) */
+.hero-video{position:absolute;right:0;top:0;width:72%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.6s ease-in-out}
+.hero-video.is-on{opacity:1}
+@media(max-width:680px){.hero-video{width:100%;object-position:60% center}}
+@media(prefers-reduced-motion:reduce){.hero-video{display:none}}
