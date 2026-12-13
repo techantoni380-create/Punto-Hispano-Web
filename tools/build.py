@@ -45,9 +45,9 @@ def page(slug,title,body,description='Gestoría, seguros, vivienda e idiomas. Se
  (D/(slug+'.html')).write_text(f'''<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)} | Punto Hispano</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="#AC0808"><meta property="og:title" content="{e(title)} | Punto Hispano"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website"><link rel="icon" href="assets/favicon.png" type="image/png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="stylesheet" href="css/styles.css?v={V}"><script src="js/config.js?v={V}" defer></script><script src="js/data.js?v={V}" defer></script><script src="js/app.js?v={V}" defer></script></head><body data-page="{slug}">{header(slug)}<main id="main">{body}</main>{footer()}</body></html>''',encoding='utf8')
 def crumb(title): return f'<div class="container breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>{title}</span></div>'
 # Vídeos de fondo de la cabecera del Inicio, en este orden (assets/video/<nombre>.mp4; el primero lleva
-# assets/img/<nombre>-poster.jpg). Cada clip dura 15 s (el 4.º, 11,5 s: el original no da para más) y pasa al siguiente con un fundido. Los clips se cargan
+# assets/img/<nombre>-poster.jpg). Cada clip dura 15 s, salvo los que son más cortos en origen (acuerdo 8 s, suiza-4 11,5 s), y pasa al siguiente con un fundido. Los clips se cargan
 # de uno en uno, justo antes de mostrarse. La foto hero-home.jpg queda de respaldo (p. ej. con "reducir movimiento").
-HERO_VIDEOS=['inicio-suiza-1','inicio-suiza-2','inicio-suiza-3','inicio-suiza-4','inicio-suiza-5','inicio-suiza-6']
+HERO_VIDEOS=['inicio-acuerdo','inicio-suiza-1','inicio-suiza-2','inicio-suiza-3','inicio-suiza-4','inicio-suiza-5','inicio-suiza-6']
 def hero_videos(names):
  one=len(names)==1
  return ''.join(f'<video class="hero-video{" is-on" if k==0 else ""}"{" autoplay" if k==0 else ""}{" loop" if one else ""} muted playsinline preload="{"auto" if k==0 else "none"}"{f' poster="assets/img/{n}-poster.jpg"' if k==0 else ""} aria-hidden="true" width="1280" height="720"><source src="assets/video/{n}.mp4" type="video/mp4"></video>' for k,n in enumerate(names))
