@@ -330,7 +330,10 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 .project-link{display:block;overflow:hidden;border-radius:8px}.project-link img{transition:transform .35s}.project-link:hover img{transform:scale(1.02)}
 
 /* Cabecera del Inicio con vídeos de fondo (HERO_VIDEOS en tools/build.py) */
-.hero-video{position:absolute;right:0;top:0;width:72%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.6s ease-in-out}
+.hero-video{position:absolute;right:0;top:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.6s ease-in-out}
 .hero-video.is-on{opacity:1}
-@media(max-width:680px){.hero-video{width:100%;object-position:60% center}}
+@media(max-width:680px){.hero-video{object-position:60% center}}
+.home-hero.has-video .hero-image{width:100%}
+.home-hero.has-video:after{background:linear-gradient(90deg,#1a201ee0 0%,#1a201ebd 28%,#1a201e66 52%,#1a201e14 75%,#1a201e00 100%)}
+@media(max-width:680px){.home-hero.has-video:after{background:linear-gradient(90deg,#19211fd9,#19211f40),linear-gradient(0deg,#19211fe0,transparent)}}
 @media(prefers-reduced-motion:reduce){.hero-video{display:none}}
