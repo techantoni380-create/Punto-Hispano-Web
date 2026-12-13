@@ -331,9 +331,14 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 
 /* Cabecera del Inicio con vídeos de fondo (HERO_VIDEOS en tools/build.py) */
 .hero-video{position:absolute;right:0;top:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.6s ease-in-out}
-.hero-video.is-on{opacity:1}
+.hero-video.is-on{opacity:1;z-index:1}
+/* El vídeo que sale se queda opaco debajo mientras entra el siguiente, para que no se vea nada detrás. */
+.hero-video.is-out,.promo-video.is-out{opacity:1;transition:none}
+.promo-video.is-on{z-index:-1}
+.home-hero.has-video:after{z-index:2}.home-hero.has-video .hero-content{z-index:3}
+.home-hero.has-video .hero-image{visibility:hidden}
 @media(max-width:680px){.hero-video{object-position:60% center}}
 .home-hero.has-video .hero-image{width:100%}
 .home-hero.has-video:after{background:linear-gradient(90deg,#1a201ee0 0%,#1a201ebd 28%,#1a201e66 52%,#1a201e14 75%,#1a201e00 100%)}
 @media(max-width:680px){.home-hero.has-video:after{background:linear-gradient(90deg,#19211fd9,#19211f40),linear-gradient(0deg,#19211fe0,transparent)}}
-@media(prefers-reduced-motion:reduce){.hero-video{display:none}}
+@media(prefers-reduced-motion:reduce){.hero-video{display:none}.home-hero.has-video .hero-image{visibility:visible}}
