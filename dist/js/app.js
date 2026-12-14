@@ -98,3 +98,14 @@ nx.play().then(()=>{cur.classList.add('is-out');nx.classList.add('is-on');cur.cl
 vs.forEach((v,k)=>{v.addEventListener('timeupdate',()=>{if(k===i&&v.duration&&v.duration-v.currentTime<FADE+.3)go()});v.addEventListener('ended',()=>{if(k===i){if(vs[(i+1)%vs.length].readyState<3){v.currentTime=0;v.play().catch(()=>{})}go()}})});
 const set=()=>{if(m.matches)vs.forEach(v=>v.pause());else vs[i].play().catch(()=>{})};set();m.addEventListener?.('change',set)};
 rotateVideos('video.promo-video');rotateVideos('video.hero-video');
+// Digital: red de puntos conectados en la cabecera (canvas ligero; se para fuera de pantalla y con "reducir movimiento").
+(()=>{const c=document.querySelector('.tech-net');if(!c)return;const rm=matchMedia('(prefers-reduced-motion: reduce)');if(rm.matches)return;
+const x=c.getContext('2d');let w,h,dpr,pts=[],raf=0,vis=true;
+const size=()=>{dpr=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(70,w*h/16000));pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.6+.6}))};
+const D=130;const draw=()=>{x.clearRect(0,0,w,h);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}
+for(let i=0;i<pts.length;i++){const a=pts[i];for(let j=i+1;j<pts.length;j++){const b=pts[j],dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy);if(d<D){x.strokeStyle=`rgba(255,90,90,${(1-d/D)*.35})`;x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}
+for(const p of pts){const fade=Math.min(1,p.x/(w*.45));x.fillStyle=`rgba(255,200,200,${.25+.6*fade})`;x.beginPath();x.arc(p.x,p.y,p.r,0,Math.PI*2);x.fill()}
+raf=vis&&!document.hidden?requestAnimationFrame(draw):0};
+const start=()=>{if(!raf&&vis&&!document.hidden)raf=requestAnimationFrame(draw)};
+size();start();let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(size,200)});
+new IntersectionObserver(([en])=>{vis=en.isIntersecting;start()}).observe(c);document.addEventListener('visibilitychange',start)})();
