@@ -91,7 +91,7 @@ PRIVACIDAD = f'''
      '<strong>Datos profesionales y financieros:</strong> situación laboral, empresa y cargo, ingresos, información fiscal y la documentación necesaria para cada servicio.',
      '<strong>Datos especiales (solo con tu consentimiento expreso):</strong> estado civil, datos de salud (para seguros médicos) e información bancaria. Puedes retirar este consentimiento en cualquier momento.'])}
 <h3>Información que se recopila al usar esta web</h3>
-<p>Los formularios de esta web preparan un mensaje con los datos que escribes. La web no utiliza herramientas de analítica ni publicidad. Encontrarás el detalle en la <a href="cookies.html">política de cookies</a>.</p>
+<p>Los formularios de esta web envían los datos que escribes al correo del área que eliges. Para ello usamos el servicio FormSubmit (formsubmit.co), que solo reenvía el mensaje a nuestro buzón. La web no utiliza herramientas de analítica ni publicidad. Encontrarás el detalle en la <a href="cookies.html">política de cookies</a>.</p>
 
 <h2>¿Cómo utilizamos tu información?</h2>
 {ul(['<strong>Servicios:</strong> prestar y mantener nuestros servicios, procesar pagos y cumplir obligaciones contractuales.',

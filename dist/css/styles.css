@@ -379,3 +379,12 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 @media(max-width:680px){.tech-hero .hero-image{-webkit-mask-image:none;mask-image:none}.tech-hero:after{background:linear-gradient(0deg,#060a14eb 15%,#060a1480 55%,#060a1426)}.tech-grid{height:50%;background-size:40px 40px}.tech-glow{width:360px;height:360px;right:-20%;top:-20%}}
 .tech-term{overflow:visible}.tech-term-bar{border-radius:12px 12px 0 0}
 @media(prefers-reduced-motion:reduce){.tech-fx:after{display:none}.tech-grid,.tech-glow,.tl-status b,.tech-caret{animation:none}.tl{animation:none;opacity:1}.tech-net{display:none}}
+/* Correo de cada departamento */
+.hp-field{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.dept-mail{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:22px;padding:12px 16px;background:var(--color-primary-soft);border-radius:8px;font-size:.92rem}
+.dept-mail svg{color:var(--color-primary);width:20px;height:20px;flex:none}
+.dept-mail-link{font-weight:700;color:var(--color-primary);word-break:break-all}
+.dept-list{margin-bottom:10px}
+.dept-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:26px}
+.dept-item{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid var(--color-border);border-radius:8px}
+.dept-item .dept-mail-link{font-weight:600;font-size:.95rem}
