@@ -80,7 +80,7 @@ def translate_page(src, d, lang, missing, file):
             out.append(translate_tag(p, d, lang, missing))
             continue
         key = norm(p)
-        if skip or not key or not re.search('[A-Za-zÁ-ú]', key) or (key in KEEP and key not in d):
+        if skip or not key or not re.search('[A-Za-zÁ-ú]', key) or (key in KEEP and key not in d) or re.fullmatch(r'[\w.+-]+@[\w.-]+', key):
             out.append(p)
             continue
         if key in d:
