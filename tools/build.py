@@ -143,8 +143,6 @@ for slug,c in content.items():
  extra=''
  if slug=='idiomas': extra=field('Grupo que te interesa','grupo',options=COURSE_GROUPS)+field('Nivel aproximado','nivel',options=['No lo sé','Inicial / A1','A2','B1','B2 o superior'])+field('Modalidad preferida','modalidad',options=['Sin preferencia','Presencial','Online'])+field('Disponibilidad','disponibilidad')
  if slug=='digital':
-  # Sección de tarjetas a ancho completo, en oscuro (estilo .tech-section en styles.css).
-  body=body.replace('<section class="section container" id="opciones">','<section class="section tech-section" id="opciones"><div class="container">',1).replace('</div></section>'+steps(c['steps']),'</div></div></section>'+steps(c['steps']),1)
   body+='<section class="section section-alt"><div class="container about-split"><div><a class="project-link" href="https://www.todosconhernan.com/inicio.html" target="_blank" rel="noopener">'+img('digital-hernan-grand-tour.jpg','Web de Todos con Hernán: Grand Tour de Suiza (se abre en una pestaña nueva)')+'</a></div><div><span class="eyebrow">DE LA IDEA A LA PANTALLA</span><h2>Así podría verse tu proyecto.</h2><p>Una web clara, pensada para presentar tu negocio y facilitar el contacto desde cualquier dispositivo.</p><p class="example-note">Ejemplo conceptual del dossier, no un proyecto realizado para un cliente.</p></div></div></section>'
  if slug=='digital': extra=field('Empresa o proyecto','empresa')+field('Servicio digital','servicio',options=[x['title'] for x in c['cards']])
  if slug=='movilidad':
