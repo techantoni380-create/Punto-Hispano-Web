@@ -394,3 +394,9 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 .dept-band-text .eyebrow{margin:0}
 .dept-band-text strong{font-size:1.1rem}
 @media(max-width:700px){.dept-band{flex-wrap:wrap;padding:18px}.dept-band .button{width:100%;justify-content:center}}
+
+/* Preguntas frecuentes */
+.faq-more{margin:26px 0 0}
+.faq-sources{margin:18px 0 0;font-size:.85rem;color:var(--color-text-secondary,#666)}
+.faq-sources a{color:var(--color-primary);text-decoration:underline}
+.faq-revised{margin-block:10px 40px}
