@@ -1,6 +1,7 @@
 """Textos legales de Punto Hispano (facilitados por la empresa).
 
-Se publican en español en todas las versiones de idioma: el generador de
+La versión alemana está en legal_de.py: si cambias un texto aquí, cámbialo también allí.
+En francés, italiano, portugués e inglés se publican en español: el generador de
 traducciones no toca lo que está entre <!--i18n:off--> y <!--i18n:on-->.
 """
 
@@ -23,6 +24,15 @@ COMPANY = {
 }
 C = COMPANY
 
+# Registro público de la FINMA. El número es de Santiago Castillo como persona, no de la GmbH.
+INSURANCE = {
+    'person': 'Santiago Castillo',
+    'finma': 'F01468595',
+    'register': 'https://www.finma.ch/en/supervision/versicherungsvermittler/registersuche/F01468595/',
+    'entity': C['entities'][3],
+}
+I = INSURANCE
+
 ADDRESS = f'{C["street"]}, {C["floor"]}<br>{C["city"]}, Suiza'
 CONTACT = (f'<p><strong>Email:</strong> <a href="mailto:{C["email"]}">{C["email"]}</a><br>'
            f'<strong>Teléfono:</strong> <a href="tel:{C["phone_href"]}">{C["phone"]}</a><br>'
@@ -42,6 +52,12 @@ AVISO_LEGAL = f'''
 <p><strong>{C["holding"]}</strong> ({C["entities"][0][1]})<br>Gestoría y asesoría en Suiza<br>{ADDRESS}</p>
 <p><strong>Email:</strong> <a href="mailto:{C["email"]}">{C["email"]}</a><br><strong>Teléfono:</strong> <a href="tel:{C["phone_href"]}">{C["phone"]}</a><br><strong>Horario de atención:</strong> lunes a viernes de 8:00 a 18:00. Recomendamos concertar cita previa.</p>
 <p>Las sociedades del grupo y sus números de identificación (UID) figuran al pie de esta página.</p>
+
+<h2 id="seguros">Intermediación de seguros</h2>
+<p>Los servicios de seguros y previsión del grupo corresponden a <strong>{I["entity"][0]}</strong> ({I["entity"][1]}), con domicilio en la misma dirección.</p>
+<p><strong>Intermediario registrado:</strong> {I["person"]}<br><strong>Número de registro FINMA:</strong> {I["finma"]}<br><strong>Categoría:</strong> intermediario de seguros no vinculado (<span lang="de">ungebundener Versicherungsvermittler</span>)<br><strong>Ramos registrados:</strong> seguro complementario de salud, vida, vehículos y no vida</p>
+<p>Puede comprobar estos datos en el <a href="{I["register"]}" target="_blank" rel="noopener">registro público de la FINMA</a>, la Autoridad Federal de Supervisión de los Mercados Financieros.</p>
+<p>Antes de contratar un seguro le entregaremos la información que la Ley suiza de Supervisión de Seguros (art. 45 y siguientes de la VAG) exige a los intermediarios, incluida la relativa a las remuneraciones que recibimos de las aseguradoras.</p>
 
 <h2>Condiciones de uso del sitio web</h2>
 <h3>1. Aceptación de condiciones</h3>
@@ -73,7 +89,7 @@ AVISO_LEGAL = f'''
 </div>
 
 <p>Consulte también la <a href="privacidad.html">política de privacidad y protección de datos</a> y la <a href="cookies.html">política de cookies</a>.</p>
-<p class="legal-date">Última actualización: 24 de junio de 2025</p>
+<p class="legal-date">Última actualización: 22 de diciembre de 2026</p>
 '''
 
 PRIVACIDAD = f'''
@@ -91,7 +107,7 @@ PRIVACIDAD = f'''
      '<strong>Datos profesionales y financieros:</strong> situación laboral, empresa y cargo, ingresos, información fiscal y la documentación necesaria para cada servicio.',
      '<strong>Datos especiales (solo con tu consentimiento expreso):</strong> estado civil, datos de salud (para seguros médicos) e información bancaria. Puedes retirar este consentimiento en cualquier momento.'])}
 <h3>Información que se recopila al usar esta web</h3>
-<p>Los formularios de esta web envían los datos que escribes al correo del área que eliges. Para ello usamos el servicio FormSubmit (formsubmit.co), que solo reenvía el mensaje a nuestro buzón. La web no utiliza herramientas de analítica ni publicidad. Encontrarás el detalle en la <a href="cookies.html">política de cookies</a>.</p>
+<p>Los formularios de esta web envían los datos que escribes al correo del área que eliges. Para ello usamos el servicio externo FormSubmit (formsubmit.co, de Devro LABS), que recibe el contenido del formulario y nos lo reenvía por correo. FormSubmit no publica en qué país trata los datos, así que pueden tratarse fuera de Suiza y del Espacio Económico Europeo. Si prefieres que tus datos no pasen por este servicio, escríbenos directamente por correo o llámanos. La web no utiliza herramientas de analítica ni publicidad. Encontrarás el detalle en la <a href="cookies.html">política de cookies</a>.</p>
 
 <h2>¿Cómo utilizamos tu información?</h2>
 {ul(['<strong>Servicios:</strong> prestar y mantener nuestros servicios, procesar pagos y cumplir obligaciones contractuales.',
@@ -114,6 +130,7 @@ PRIVACIDAD = f'''
 
 <h2>Transferencias internacionales</h2>
 <p>Si es necesario transferir datos fuera de Suiza o del Espacio Económico Europeo, solo lo hacemos a países con un nivel de protección adecuado (como España) o con garantías apropiadas, como las cláusulas contractuales tipo aprobadas por la Comisión Europea.</p>
+<p>La excepción es el formulario de esta web: como FormSubmit no indica el país de tratamiento, no podemos confirmarte que se cumplan esas condiciones. Por eso te pedimos que no incluyas en él documentos ni datos sensibles.</p>
 
 <h2>¿Cómo protegemos tu información?</h2>
 <p>Aplicamos medidas técnicas y organizativas: cifrado de los datos almacenados, comunicaciones seguras SSL/TLS, copias de seguridad cifradas, acceso restringido al personal autorizado, formación periódica del equipo y políticas internas de seguridad. Aunque aplicamos las mejores medidas disponibles, ningún sistema es completamente invulnerable.</p>
@@ -137,6 +154,7 @@ PRIVACIDAD = f'''
 
 <h2>Cambios en esta política</h2>
 <p>Podemos actualizar esta política para reflejar cambios en nuestras prácticas o en la normativa. Publicaremos la nueva versión en esta página con su fecha de actualización.</p>
+<p class="legal-date">Última actualización: 22 de diciembre de 2026</p>
 '''
 
 COOKIES = f'''
@@ -162,7 +180,7 @@ COOKIES = f'''
 '''
 
 PAGES = [
-    ('aviso-legal', 'Aviso legal', AVISO_LEGAL),
+    ('aviso-legal', 'Impressum / Aviso legal', AVISO_LEGAL),
     ('privacidad', 'Privacidad y protección de datos', PRIVACIDAD),
     ('cookies', 'Política de cookies', COOKIES),
 ]
