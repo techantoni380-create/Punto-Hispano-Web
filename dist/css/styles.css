@@ -404,3 +404,9 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 .form-extra[hidden]{display:none}
 @media(max-width:1000px){.cta-band{flex-wrap:wrap}.cta-actions{justify-content:flex-start}}
 @media(max-width:700px){.cta-band>div:first-child{flex:none}.cta-actions{width:100%}.cta-actions .button{flex:1 1 140px;justify-content:center}}
+
+/* Preguntas frecuentes */
+.faq-more{margin:26px 0 0}
+.faq-sources{margin:18px 0 0;font-size:.85rem;color:var(--color-text-secondary,#666)}
+.faq-sources a{color:var(--color-primary);text-decoration:underline}
+.faq-revised{margin-block:10px 40px}

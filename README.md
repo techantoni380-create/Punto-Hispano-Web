@@ -56,6 +56,10 @@ La web está en español en `dist/` y en alemán, francés, italiano, portugués
 - Los textos de JavaScript (buscador, viviendas, formularios) usan los mismos diccionarios a través de `dist/js/i18n.<idioma>.js`, que se genera automáticamente.
 - Las traducciones conviene que las revise una persona nativa antes de publicar. El alemán usa «Sie» y la ortografía suiza (ss en lugar de ß); el francés, «vous»; el italiano y el portugués (de Portugal), «tu», como el español; el inglés es británico.
 
+## Google, redes y cambio de dominio
+
+`tools/seo.py` añade a cada página su dirección canónica, sus idiomas, la imagen al compartir y los datos del negocio, y genera `dist/sitemap.xml` y `dist/robots.txt`. **Al pasar a puntohispano.ch, cambia `SITE_URL` en ese archivo** y ejecuta `python3 tools/build.py`. Las preguntas frecuentes están en `tools/faq.py`: revisa importes y plazos cada año. La imagen al compartir se genera con `node tools/compartir.js`.
+
 ## Textos legales y datos de la empresa
 
 `tools/legal.py` contiene los datos de la empresa (dirección, teléfono, email, entidades del grupo con su UID) y los textos de **Aviso legal**, **Privacidad y protección de datos** y **Política de cookies**. Los datos se usan también en el pie y en la página de contacto: cámbialos solo ahí y ejecuta `python3 tools/build.py`. Los textos legales se publican en español en todos los idiomas, con un aviso traducido al principio.

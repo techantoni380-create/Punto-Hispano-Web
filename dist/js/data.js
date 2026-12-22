@@ -25,6 +25,7 @@ window.PH_SEARCH = [
  ["Empresas", "Emprender, creación y administración de empresas", "empresas.html"],
  ["Sobre nosotros", "Nuestra historia, equipo y opiniones en Google", "nosotros.html"],
  ["Contacto", "Correo, consulta, horarios, ubicación y oficina en Opfikon", "contacto.html"],
+ ["Preguntas frecuentes", "Permisos, impuestos, seguro médico y qué llevar a la cita", "preguntas-frecuentes.html"],
  ["Trámites administrativos", "Cartas oficiales, solicitudes, respuestas a la administración y seguimiento", "gestoria-tramites.html"],
  ["Declaración de impuestos", "Preparación, deducciones, impuesto en la fuente (Quellensteuer) y prórrogas", "gestoria-impuestos.html"],
  ["Documentación y formularios", "Permisos, ayudas, subsidios y solicitudes oficiales", "gestoria-documentacion.html"],
