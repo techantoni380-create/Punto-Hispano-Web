@@ -73,6 +73,8 @@ Nunca añadas contraseñas, claves privadas, tokens de Zoho ni credenciales SMTP
 
 ## Formularios y viviendas
 
+El formulario completo está solo en Contacto. Las demás páginas terminan con una franja corta (`cta()` en `tools/build.py`; títulos en `CTA_AREAS` y en `contact_title` de `tools/servicios.json`) con WhatsApp y «Escríbenos», que abre Contacto con el departamento y el servicio ya elegidos (`contacto.html?area=…&tema=…#consulta`).
+
 Los formularios preparan una consulta para revisar y abrir en una aplicación de correo mediante `mailto:`. También permiten conservar el texto preparado. **No envían mensajes automáticamente**, no registran solicitudes en una base de datos y no confirman que Punto Hispano haya recibido nada. Para enviar el mensaje, la persona debe hacerlo desde su correo; abrir `mailto:` requiere una aplicación o servicio de correo configurado.
 
 El catálogo de viviendas sirve para probar filtros, ordenación, paginación y detalles. Los anuncios, características y precios son ejemplos, sin disponibilidad real confirmada.

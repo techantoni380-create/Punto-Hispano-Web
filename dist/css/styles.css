@@ -17,8 +17,6 @@
 @media(max-width:1150px){.brand-logo{width:auto;height:40px}.brand-name{font-size:1rem}}
 @media(max-width:680px){.brand-logo{width:auto;height:36px}}
 /* Movilidad: cabeceras de alquiler y taller */
-.taller-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}.taller-head>div{max-width:640px}.taller-head p{margin-bottom:0}
-#alquiler>.form-section,#taller>.form-section{padding-top:32px;padding-bottom:0}#alquiler,#taller{padding-bottom:76px}#taller{background:#fff}#taller .form-section{background:#fff}
 
 /* Selector de idioma: desplegable con banderas */
 .lang-switch{position:relative;border-left:1px solid var(--color-border);padding-left:14px}
@@ -394,3 +392,15 @@ a.rv-badge:hover{transform:translateY(-2px);box-shadow:0 14px 36px #25252518}
 .dept-band-text .eyebrow{margin:0}
 .dept-band-text strong{font-size:1.1rem}
 @media(max-width:700px){.dept-band{flex-wrap:wrap;padding:18px}.dept-band .button{width:100%;justify-content:center}}
+/* Franja corta de contacto (cta() en build.py) y campos por área del formulario de Contacto */
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0;justify-content:flex-end}
+.cta-band>div:first-child{flex:1 1 300px}
+#alquiler .cta-band{margin-bottom:0}
+#taller .cta-band{margin-top:24px}
+.button-whatsapp{background:#0B7A3E;border-color:#0B7A3E;color:#fff;gap:9px}
+.button-whatsapp:hover{background:#086331;border-color:#086331;color:#fff}
+.button-whatsapp svg{width:20px;height:20px}
+.form-extra{display:contents}
+.form-extra[hidden]{display:none}
+@media(max-width:1000px){.cta-band{flex-wrap:wrap}.cta-actions{justify-content:flex-start}}
+@media(max-width:700px){.cta-band>div:first-child{flex:none}.cta-actions{width:100%}.cta-actions .button{flex:1 1 140px;justify-content:center}}
