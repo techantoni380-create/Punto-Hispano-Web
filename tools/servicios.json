@@ -115,7 +115,8 @@
         "question": "¿Cuánto cuesta?",
         "answer": "Depende del trámite y del tiempo que requiera. Te damos el precio antes de empezar, sin compromiso."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con un trámite o una carta oficial?"
   },
   "gestoria-impuestos": {
     "parent": "gestoria",
@@ -232,7 +233,8 @@
         }
       ],
       "note": "Otros cantones pueden tener plazos distintos. Te lo confirmamos en la cita."
-    }
+    },
+    "contact_title": "¿Dudas con tu declaración de impuestos?"
   },
   "gestoria-documentacion": {
     "parent": "gestoria",
@@ -350,7 +352,8 @@
         "question": "¿Cuánto cuesta?",
         "answer": "Depende del trámite. Te damos el precio antes de empezar, sin compromiso."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con un formulario o un documento?"
   },
   "gestoria-curriculum": {
     "parent": "gestoria",
@@ -457,7 +460,8 @@
         "question": "¿Cuánto tarda?",
         "answer": "Depende de tu caso y de la documentación que nos traigas. Te damos una fecha de entrega en la cita."
       }
-    ]
+    ],
+    "contact_title": "¿Quieres adaptar tu currículum a Suiza?"
   },
   "gestoria-llegada": {
     "parent": "gestoria",
@@ -566,7 +570,8 @@
         "question": "¿Cuánto cuesta?",
         "answer": "Depende de las gestiones que necesites. Te damos el precio antes de empezar, sin compromiso."
       }
-    ]
+    ],
+    "contact_title": "¿Acabas de llegar a Suiza?"
   },
   "gestoria-empresas": {
     "parent": "gestoria",
@@ -679,14 +684,14 @@
         "question": "¿Cuánto cuesta?",
         "answer": "Depende de las gestiones. Te damos el presupuesto antes de empezar, sin compromiso."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con las gestiones de tu empresa?"
   },
   "seguros-salud": {
     "parent": "seguros",
     "parent_title": "Seguros",
     "area": "Seguros",
     "cta": "Pedir asesoramiento",
-    "form_title": "Pide tu asesoramiento",
     "price_title": "Sin compromiso",
     "price_cta": "Pedir comparativa",
     "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
@@ -796,14 +801,14 @@
         "question": "¿Los complementarios son obligatorios?",
         "answer": "No. Son voluntarios y la compañía puede pedirte un cuestionario de salud. Te ayudamos a ver si te compensan."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con tu seguro de salud?"
   },
   "seguros-hogar": {
     "parent": "seguros",
     "parent_title": "Seguros",
     "area": "Seguros",
     "cta": "Pedir asesoramiento",
-    "form_title": "Pide tu asesoramiento",
     "price_title": "Sin compromiso",
     "price_cta": "Pedir comparativa",
     "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
@@ -913,14 +918,14 @@
         "question": "¿Qué hago si tengo un siniestro?",
         "answer": "Avisa cuanto antes a la compañía, guarda las pruebas (fotos, facturas, denuncia si hay robo) y escríbenos: te ayudamos con la declaración."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con tu seguro de hogar?"
   },
   "seguros-responsabilidad-civil": {
     "parent": "seguros",
     "parent_title": "Seguros",
     "area": "Seguros",
     "cta": "Pedir asesoramiento",
-    "form_title": "Pide tu asesoramiento",
     "price_title": "Sin compromiso",
     "price_cta": "Pedir comparativa",
     "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
@@ -1030,14 +1035,14 @@
         "question": "¿Puedo incluir a mi pareja?",
         "answer": "Sí, normalmente se puede asegurar a toda la familia que vive contigo en la misma póliza."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con la responsabilidad civil?"
   },
   "seguros-vehiculos": {
     "parent": "seguros",
     "parent_title": "Seguros",
     "area": "Seguros",
     "cta": "Pedir asesoramiento",
-    "form_title": "Pide tu asesoramiento",
     "price_title": "Sin compromiso",
     "price_cta": "Pedir comparativa",
     "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
@@ -1147,14 +1152,14 @@
         "question": "¿Tenéis también alquiler y taller?",
         "answer": "Sí. En nuestra sección de movilidad tienes alquiler de vehículos y taller."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con el seguro de tu vehículo?"
   },
   "seguros-vida": {
     "parent": "seguros",
     "parent_title": "Seguros",
     "area": "Seguros",
     "cta": "Pedir asesoramiento",
-    "form_title": "Pide tu asesoramiento",
     "price_title": "Sin compromiso",
     "price_cta": "Pedir comparativa",
     "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
@@ -1264,14 +1269,14 @@
         "question": "¿Puedo cancelarlo?",
         "answer": "Depende del tipo de seguro. En los de ahorro, cancelar pronto puede tener costes. Lo revisamos antes de firmar."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con tu seguro de vida?"
   },
   "seguros-pensiones": {
     "parent": "seguros",
     "parent_title": "Seguros",
     "area": "Seguros",
     "cta": "Pedir asesoramiento",
-    "form_title": "Pide tu asesoramiento",
     "price_title": "Sin compromiso",
     "price_cta": "Pedir comparativa",
     "documents_note": "No envíes datos médicos por el formulario: te indicamos cómo compartirlos de forma segura si hacen falta.",
@@ -1381,7 +1386,8 @@
         "question": "¿Es mejor el 3a en banco o en seguro?",
         "answer": "Cada opción tiene ventajas e inconvenientes. Te ayudamos a compararlas según tu edad y tus objetivos."
       }
-    ]
+    ],
+    "contact_title": "¿Dudas con tu pensión o tu previsión?"
   },
   "idiomas-inicial": {
     "parent": "idiomas",
@@ -1389,8 +1395,6 @@
     "area": "Idiomas",
     "cta": "Inscríbete",
     "whatsapp": "https://wa.me/41772054980",
-    "form": "courses",
-    "form_title": "Inscríbete o pide información",
     "price_title": "Precio",
     "price": "Cursos en grupo: 290 CHF al mes, más 60 CHF del libro. Las clases particulares se presupuestan según tus necesidades.",
     "price_cta": "Reservar plaza",
@@ -1405,11 +1409,6 @@
     "description": "Cursos de alemán para principiantes (A1) en Opfikon, con apoyo en español. Grupos reducidos, horarios de tarde y sábados.",
     "image": "idiomas-inicial-foto.jpg",
     "image_alt": "Fichas de letras que forman la palabra GERMAN",
-    "levels": [
-      "Inicial / A1",
-      "No lo sé",
-      "A2"
-    ],
     "levels_filter": [
       "A1"
     ],
@@ -1491,7 +1490,8 @@
         "question": "¿Hay clases particulares?",
         "answer": "Sí. Si los horarios no te encajan o prefieres ir a tu ritmo, pregúntanos por las clases particulares."
       }
-    ]
+    ],
+    "contact_title": "¿Quieres empezar con el alemán?"
   },
   "idiomas-conversacion": {
     "parent": "idiomas",
@@ -1499,8 +1499,6 @@
     "area": "Idiomas",
     "cta": "Inscríbete",
     "whatsapp": "https://wa.me/41772054980",
-    "form": "courses",
-    "form_title": "Inscríbete o pide información",
     "price_title": "Precio",
     "price": "Cursos en grupo: 290 CHF al mes, más 60 CHF del libro. Las clases particulares se presupuestan según tus necesidades.",
     "price_cta": "Reservar plaza",
@@ -1515,12 +1513,6 @@
     "description": "Cursos de alemán A2 y clases de conversación en Opfikon, con apoyo en español. Gana soltura para tu vida en Suiza.",
     "image": "idiomas-conversacion-foto.jpg",
     "image_alt": "Mujer sonriente saludando con la mano",
-    "levels": [
-      "A2",
-      "B1",
-      "B2 o superior",
-      "No lo sé"
-    ],
     "levels_filter": [
       "A2"
     ],
@@ -1602,7 +1594,8 @@
         "question": "¿Puedo unirme con el curso empezado?",
         "answer": "Escríbenos y vemos si quedan plazas y cómo ponerte al día."
       }
-    ]
+    ],
+    "contact_title": "¿Quieres soltarte hablando alemán?"
   },
   "idiomas-trabajo": {
     "parent": "idiomas",
@@ -1610,8 +1603,6 @@
     "area": "Idiomas",
     "cta": "Inscríbete",
     "whatsapp": "https://wa.me/41772054980",
-    "form": "courses",
-    "form_title": "Inscríbete o pide información",
     "price_title": "Precio",
     "price": "Las clases particulares y para empresas se presupuestan según tus necesidades. Los cursos en grupo cuestan 290 CHF al mes, más 60 CHF del libro.",
     "price_cta": "Reservar plaza",
@@ -1626,13 +1617,6 @@
     "description": "Alemán para el trabajo en Opfikon, con apoyo en español: vocabulario profesional, entrevistas y comunicación con clientes.",
     "image": "idiomas-trabajo-foto.jpg",
     "image_alt": "Profesional explicando en una pizarra de papel",
-    "levels": [
-      "No lo sé",
-      "Inicial / A1",
-      "A2",
-      "B1",
-      "B2 o superior"
-    ],
     "levels_filter": [],
     "includes": [
       {
@@ -1731,7 +1715,8 @@
         "question": "¿Cuánto cuesta?",
         "answer": "Depende del formato. Te damos el precio antes de empezar."
       }
-    ]
+    ],
+    "contact_title": "¿Necesitas alemán para tu trabajo?"
   },
   "movilidad-alquiler": {
     "parent": "movilidad",
@@ -1740,8 +1725,6 @@
     "title": "Alquiler de vehículos",
     "eyebrow": "MOVILIDAD · ALQUILER",
     "cta": "Consultar disponibilidad",
-    "form": "rental",
-    "form_title": "Consulta disponibilidad",
     "headline": "El vehículo que necesitas, <strong>cuando lo necesitas.</strong>",
     "intro": "Alquila un turismo o una furgoneta para una mudanza, un viaje o tu trabajo. Dinos las fechas y el tipo de vehículo y te confirmamos disponibilidad y condiciones.",
     "description": "Alquiler de coches y furgonetas en Opfikon (Zúrich), con atención en español. Consulta disponibilidad y condiciones.",
@@ -1830,7 +1813,8 @@
         "question": "¿La fecha del formulario es una reserva?",
         "answer": "No. Es una solicitud: la reserva queda confirmada cuando te respondemos con la disponibilidad y las condiciones."
       }
-    ]
+    ],
+    "contact_title": "¿Necesitas un coche o una furgoneta?"
   },
   "movilidad-taller": {
     "parent": "movilidad",
@@ -1839,8 +1823,6 @@
     "title": "Taller y mantenimiento",
     "eyebrow": "MOVILIDAD · TALLER",
     "cta": "Pedir cita en el taller",
-    "form": "taller",
-    "form_title": "Pide cita en el taller",
     "external": {
       "label": "Web del taller",
       "url": "https://phautoservice.ch/de"
@@ -1931,15 +1913,14 @@
         "question": "¿La fecha del formulario es una cita confirmada?",
         "answer": "No. Es tu preferencia: te confirmamos la cita con el horario exacto."
       }
-    ]
+    ],
+    "contact_title": "¿Tu coche necesita pasar por el taller?"
   },
   "digital-web": {
     "parent": "digital",
     "parent_title": "Digital",
     "area": "Digital",
-    "form": "digital",
     "cta": "Pedir propuesta",
-    "form_title": "Cuéntanos tu proyecto",
     "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
     "price_cta": "Pedir propuesta",
     "documents_eyebrow": "PARA EMPEZAR",
@@ -2031,15 +2012,14 @@
         "question": "¿Y el dominio y el alojamiento?",
         "answer": "Te orientamos para contratarlos o te ayudamos con lo que ya tienes."
       }
-    ]
+    ],
+    "contact_title": "¿Quieres una web para tu negocio?"
   },
   "digital-tienda": {
     "parent": "digital",
     "parent_title": "Digital",
     "area": "Digital",
-    "form": "digital",
     "cta": "Pedir propuesta",
-    "form_title": "Cuéntanos tu proyecto",
     "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
     "price_cta": "Pedir propuesta",
     "documents_eyebrow": "PARA EMPEZAR",
@@ -2131,15 +2111,14 @@
         "question": "¿Tiene costes mensuales?",
         "answer": "Algunas plataformas y pasarelas de pago tienen cuotas o comisiones. Te las detallamos en la propuesta."
       }
-    ]
+    ],
+    "contact_title": "¿Quieres vender por internet?"
   },
   "digital-crm": {
     "parent": "digital",
     "parent_title": "Digital",
     "area": "Digital",
-    "form": "digital",
     "cta": "Pedir propuesta",
-    "form_title": "Cuéntanos tu proyecto",
     "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
     "price_cta": "Pedir propuesta",
     "documents_eyebrow": "PARA EMPEZAR",
@@ -2231,15 +2210,14 @@
         "question": "¿Mi equipo sabrá usarlo?",
         "answer": "Incluimos formación y lo configuramos para que sea sencillo."
       }
-    ]
+    ],
+    "contact_title": "¿Quieres organizar mejor a tus clientes?"
   },
   "digital-marketing": {
     "parent": "digital",
     "parent_title": "Digital",
     "area": "Digital",
-    "form": "digital",
     "cta": "Pedir propuesta",
-    "form_title": "Cuéntanos tu proyecto",
     "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
     "price_cta": "Pedir propuesta",
     "documents_eyebrow": "PARA EMPEZAR",
@@ -2331,15 +2309,14 @@
         "question": "¿Me ayudáis con las reseñas de Google?",
         "answer": "Sí, te orientamos para cuidar tu ficha de Google y animar a tus clientes a dejar su opinión."
       }
-    ]
+    ],
+    "contact_title": "¿Quieres llegar a más clientes?"
   },
   "digital-identidad": {
     "parent": "digital",
     "parent_title": "Digital",
     "area": "Digital",
-    "form": "digital",
     "cta": "Pedir propuesta",
-    "form_title": "Cuéntanos tu proyecto",
     "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
     "price_cta": "Pedir propuesta",
     "documents_eyebrow": "PARA EMPEZAR",
@@ -2431,15 +2408,14 @@
         "question": "¿Hacéis también la web?",
         "answer": "Sí. Tenemos el servicio de diseño web para aplicar tu nueva imagen."
       }
-    ]
+    ],
+    "contact_title": "¿Tu marca necesita una nueva imagen?"
   },
   "digital-soporte": {
     "parent": "digital",
     "parent_title": "Digital",
     "area": "Digital",
-    "form": "digital",
     "cta": "Pedir propuesta",
-    "form_title": "Cuéntanos tu proyecto",
     "price": "Te preparamos una propuesta con el alcance y el precio antes de empezar.",
     "price_cta": "Pedir propuesta",
     "documents_eyebrow": "PARA EMPEZAR",
@@ -2531,6 +2507,7 @@
         "question": "¿Os encargáis también del correo?",
         "answer": "Cuéntanos qué usas y vemos cómo podemos ayudarte."
       }
-    ]
+    ],
+    "contact_title": "¿Tu web necesita mantenimiento?"
   }
 }
