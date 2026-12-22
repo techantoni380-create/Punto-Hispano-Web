@@ -22,7 +22,6 @@ IMPRESSUM = f'''
 <p>Für die Versicherungs- und Vorsorgedienstleistungen der Gruppe ist die <strong>{I["entity"][0]}</strong> ({I["entity"][1]}) zuständig. Sie hat ihren Sitz an derselben Adresse.</p>
 <p><strong>Registrierter Vermittler:</strong> {I["person"]}<br><strong>FINMA-Registernummer:</strong> {I["finma"]}<br><strong>Kategorie:</strong> ungebundener Versicherungsvermittler<br><strong>Registrierte Versicherungszweige:</strong> Krankenzusatzversicherung, Lebensversicherung, Motorfahrzeugversicherung und Nichtlebensversicherung</p>
 <p>Sie können diese Angaben im <a href="{I["register"]}" target="_blank" rel="noopener">öffentlichen Register der FINMA</a>, der Eidgenössischen Finanzmarktaufsicht, überprüfen.</p>
-<p>Vor Abschluss eines Versicherungsvertrags erhalten Sie von uns die Informationen, die das Versicherungsaufsichtsgesetz (Art. 45 ff. VAG) von Vermittlern verlangt. Dazu gehören auch Angaben zu den Entschädigungen, die wir von Versicherungsunternehmen erhalten.</p>
 
 <h2>Nutzungsbedingungen der Website</h2>
 <h3>1. Annahme der Bedingungen</h3>
