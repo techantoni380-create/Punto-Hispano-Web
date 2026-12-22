@@ -57,7 +57,6 @@ AVISO_LEGAL = f'''
 <p>Los servicios de seguros y previsión del grupo corresponden a <strong>{I["entity"][0]}</strong> ({I["entity"][1]}), con domicilio en la misma dirección.</p>
 <p><strong>Intermediario registrado:</strong> {I["person"]}<br><strong>Número de registro FINMA:</strong> {I["finma"]}<br><strong>Categoría:</strong> intermediario de seguros no vinculado (<span lang="de">ungebundener Versicherungsvermittler</span>)<br><strong>Ramos registrados:</strong> seguro complementario de salud, vida, vehículos y no vida</p>
 <p>Puede comprobar estos datos en el <a href="{I["register"]}" target="_blank" rel="noopener">registro público de la FINMA</a>, la Autoridad Federal de Supervisión de los Mercados Financieros.</p>
-<p>Antes de contratar un seguro le entregaremos la información que la Ley suiza de Supervisión de Seguros (art. 45 y siguientes de la VAG) exige a los intermediarios, incluida la relativa a las remuneraciones que recibimos de las aseguradoras.</p>
 
 <h2>Condiciones de uso del sitio web</h2>
 <h3>1. Aceptación de condiciones</h3>
