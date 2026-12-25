@@ -6,7 +6,7 @@ AL CAMBIAR DE DOMINIO: cambia solo SITE_URL (p. ej. 'https://www.puntohispano.ch
 from pathlib import Path
 import html, json, re, sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from legal import COMPANY as CO, PAGES as LEGAL_PAGES
+from legal import COMPANY as CO, PAGES as LEGAL_PAGES, SOCIAL
 
 SITE_URL = 'https://techantoni380-create.github.io/Punto-Hispano-Web'
 
@@ -43,6 +43,8 @@ def business(lang, description):
         'hasMap': 'https://www.google.com/maps/search/?api=1&query=Thurgauerstrasse+117,+8152+Opfikon',
         'openingHoursSpecification': {'@type': 'OpeningHoursSpecification', 'dayOfWeek': DAYS, 'opens': OPENS, 'closes': CLOSES},
     }
+    if any(u for _, u in SOCIAL):
+        data['sameAs'] = [u for _, u in SOCIAL if u]
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
 
 

@@ -24,6 +24,13 @@ COMPANY = {
 }
 C = COMPANY
 
+# Redes sociales del pie y de contacto. Pon solo enlaces confirmados; una red vacía no se muestra.
+SOCIAL = [
+    ('Instagram', ''),
+    ('Facebook', ''),
+    ('TikTok', ''),
+]
+
 # Registro público de la FINMA. El número es de Santiago Castillo como persona, no de la GmbH.
 INSURANCE = {
     'person': 'Santiago Castillo',
