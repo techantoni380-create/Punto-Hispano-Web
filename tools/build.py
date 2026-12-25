@@ -19,11 +19,24 @@ import sys as _sys; _sys.path.insert(0,str(Path(__file__).parent))
 from langswitch import langswitch
 from faq import GROUPS as FAQ_GROUPS, HOME as FAQ_HOME, REVISED as FAQ_REVISED, QUELLENSTEUER_Q, QUELLENSTEUER_A
 from legal import COMPANY as CO, INSURANCE as INS, PAGES as LEGAL_PAGES
-# Avisos que rotan en la barra superior (texto, enlace). Edita, añade o quita líneas aquí y ejecuta build.py.
-ANNOUNCEMENTS=[('★ 4,9 sobre 5 en Google','index.html#resenas'),('Nuevos cursos de alemán: enero – abril 2027 · Plazas limitadas','idiomas.html#cursos'),('Abiertos de lunes a viernes, de 8:00 a 18:00','contacto.html#ubicacion')]
+# Cinta de novedades de la barra superior. Un aviso por línea: (etiqueta o '', título, dato corto, texto del enlace, destino).
+# Edita, añade o quita líneas aquí (mejor 5 o 6 avisos cortos), añade sus traducciones en tools/i18n/ y ejecuta build.py.
+# Para revisar cada temporada: los cursos (precio y meses) y el plazo de la declaración de impuestos.
+ANNOUNCEMENTS=[
+ ('NUEVO','Cursos de alemán, enero a abril','290 CHF al mes, plazas limitadas','Inscríbete','idiomas.html#cursos'),
+ ('','Declaración de impuestos','En Zúrich, el plazo general acaba el 31 de marzo','Te ayudamos','gestoria-impuestos.html'),
+ ('','¿Buscas trabajo en Suiza?','Adaptamos tu CV al mercado suizo','Ver servicio','gestoria-curriculum.html'),
+ ('','¿Buscas vivienda?','Cuéntanos qué necesitas','Ver viviendas','viviendas.html'),
+ ('','★ 4,9 sobre 5 en Google','','Lee las reseñas','index.html#resenas'),
+ ('','¿Dudas?','Escríbenos por WhatsApp','Abrir chat','https://wa.me/41772317288'),
+]
 def announcements():
- items=''.join(f'<a class="announce-item" href="{u}"{"" if i==0 else " hidden"}>{t}</a>' for i,(t,u) in enumerate(ANNOUNCEMENTS))
- return f'<p class="announce" data-announce>{items}</p>'
+ def item(tag,title,text,label,url,copy):
+  ext=' data-wa="" target="_blank" rel="noopener"' if url.startswith('http') else ''
+  return f'<a class="ticker-item" href="{e(url)}"{ext}{' tabindex="-1"' if copy else ''}>{f'<span class="ticker-tag">{tag}</span> ' if tag else ''}<strong>{title}</strong> {f'<span>{text}</span> ' if text else ''}<span class="ticker-link">{label}</span></a>'
+ # La segunda copia, oculta para lectores de pantalla, permite que el bucle no tenga saltos.
+ sets=''.join(f'<div class="ticker-set"{' aria-hidden="true"' if copy else ''}>{''.join(item(*a,copy) for a in ANNOUNCEMENTS)}</div>' for copy in (False,True))
+ return f'<section class="ticker" aria-label="Novedades" data-ticker><div class="ticker-belt">{sets}</div></section>'
 def header(page):
  links=''.join(f'<a href="{k}.html" {"aria-current=page" if k==page else ""}{' class="nav-sep"' if k in ('particulares','contacto') else ''}>{v}</a>' for k,v in nav)
  return f'''<a class="skip-link" href="#main">Saltar al contenido</a><div class="utility"><div class="container utility-inner">{announcements()}<div>{langswitch(page+'.html')}</div></div></div><header class="site-header"><div class="container nav-inner"><a class="brand brand-header" href="index.html" aria-label="Punto Hispano, inicio"><img class="brand-logo" src="assets/img/logo.png" alt="" width="320" height="241"><span class="brand-name">PUNTO<br>HISPANO</span></a><nav id="navigation" aria-label="Servicios">{links}</nav><div class="nav-actions"><button class="icon-button" data-search-open aria-label="Buscar en la web">{icon('search')}</button><button class="icon-button menu-button" aria-label="Abrir menú" aria-controls="navigation" aria-expanded="false">{icon('menu')}</button></div></div></header>'''
