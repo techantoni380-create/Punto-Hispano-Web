@@ -19,7 +19,7 @@ import sys as _sys; _sys.path.insert(0,str(Path(__file__).parent))
 from langswitch import langswitch
 from faq import GROUPS as FAQ_GROUPS, HOME as FAQ_HOME, REVISED as FAQ_REVISED, QUELLENSTEUER_Q, QUELLENSTEUER_A
 from legal import COMPANY as CO, INSURANCE as INS, PAGES as LEGAL_PAGES
-# Cinta de novedades de la barra superior. Un aviso por línea: (etiqueta o '', título, dato corto, texto del enlace, destino).
+# Cinta de novedades de la barra superior. Un aviso por línea: (etiqueta o '', título, dato corto, texto del enlace, destino[, tema del mensaje de WhatsApp]).
 # Edita, añade o quita líneas aquí (avisos cortos, sin juntar dos de la misma área), añade sus traducciones en tools/i18n/ y ejecuta build.py.
 # Para revisar cada temporada: los cursos (precio y meses) y el plazo de la declaración de impuestos.
 ANNOUNCEMENTS=[
@@ -30,19 +30,20 @@ ANNOUNCEMENTS=[
  ('','¿Montas tu empresa o te haces autónomo?','Te acompañamos desde la idea','Empieza aquí','gestoria-empresas.html'),
  ('','¿Pagas demasiado por tu seguro médico?','Comparamos opciones contigo','Pide asesoramiento','seguros-salud.html'),
  ('','¿Buscas trabajo en Suiza?','Adaptamos tu CV al mercado suizo','Ver servicio','gestoria-curriculum.html'),
+ ('NUEVO','¿Necesitas una grúa?','Ahora también tenemos servicio de grúa','Pídela por WhatsApp','https://wa.me/41772317288','Servicio de grúa'),
  ('','¿Se te escapan clientes?','Organízalos en un CRM con avisos automáticos','Descubre cómo','digital-crm.html'),
  ('','★ 4,9 sobre 5 en Google','','Lee las reseñas','index.html#resenas'),
  ('','¿Tu coche necesita taller?','Dinos qué le pasa y te damos cita','Pide cita','movilidad-taller.html'),
- ('','¿Buscas vivienda?','Cuéntanos qué necesitas','Ver viviendas','viviendas.html'),
+ ('','¿Buscas piso o habitación?','Dinos zona y presupuesto y te ayudamos','Ver viviendas','viviendas.html'),
  ('','¿Dudas?','Escríbenos por WhatsApp','Abrir chat','https://wa.me/41772317288'),
 ]
 TICKER_SECONDS=9.5 # segundos por aviso: la velocidad se mantiene aunque cambie el número de avisos
 def announcements():
- def item(tag,title,text,label,url,copy):
-  ext=' data-wa="" target="_blank" rel="noopener"' if url.startswith('http') else ''
+ def item(copy,tag,title,text,label,url,topic=''):
+  ext=f' data-wa="{e(topic)}" target="_blank" rel="noopener"' if url.startswith('http') else ''
   return f'<a class="ticker-item" href="{e(url)}"{ext}{' tabindex="-1"' if copy else ''}>{f'<span class="ticker-tag">{tag}</span> ' if tag else ''}<strong>{title}</strong> {f'<span>{text}</span> ' if text else ''}<span class="ticker-link">{label}</span></a>'
  # La segunda copia, oculta para lectores de pantalla, permite que el bucle no tenga saltos.
- sets=''.join(f'<div class="ticker-set"{' aria-hidden="true"' if copy else ''}>{''.join(item(*a,copy) for a in ANNOUNCEMENTS)}</div>' for copy in (False,True))
+ sets=''.join(f'<div class="ticker-set"{' aria-hidden="true"' if copy else ''}>{''.join(item(copy,*a) for a in ANNOUNCEMENTS)}</div>' for copy in (False,True))
  return f'<section class="ticker" aria-label="Novedades" data-ticker><div class="ticker-belt" style="animation-duration:{len(ANNOUNCEMENTS)*TICKER_SECONDS:g}s">{sets}</div></section>'
 def header(page):
  links=''.join(f'<a href="{k}.html" {"aria-current=page" if k==page else ""}{' class="nav-sep"' if k in ('particulares','contacto') else ''}>{v}</a>' for k,v in nav)
