@@ -33,6 +33,8 @@ const TEXTOS={
 'Sobre Punto Hispano':['Über Punto Hispano','À propos de Punto Hispano','Chi è Punto Hispano','Sobre a Punto Hispano','About Punto Hispano'],
 'Tu taller<br>en Seuzach':['Ihre Werkstatt<br>in Seuzach','Votre garage<br>à Seuzach','La tua officina<br>a Seuzach','A tua oficina<br>em Seuzach','Your garage<br>in Seuzach'],
 'Taller independiente para todas las marcas habituales. Diagnóstico claro, presupuesto claro, factura clara.':['Unabhängige Werkstatt für alle gängigen Marken. Klare Diagnose, klare Offerte, klare Rechnung.','Garage indépendant pour toutes les marques courantes. Diagnostic clair, devis clair, facture claire.','Officina indipendente per tutte le marche più comuni. Diagnosi chiara, preventivo chiaro, fattura chiara.','Oficina independente para todas as marcas habituais. Diagnóstico claro, orçamento claro, fatura clara.','Independent garage for all common makes. Clear diagnosis, clear quote, clear invoice.'],
+'Servicio de grúa':['Abschleppdienst','Service de dépannage','Soccorso stradale','Serviço de reboque','Towing service'],
+'Escríbenos por WhatsApp y dinos dónde estás.':['Schreiben Sie uns per WhatsApp, wo Sie sind.','Écrivez-nous sur WhatsApp et dites-nous où vous êtes.','Scrivici su WhatsApp e dicci dove ti trovi.','Escreve-nos por WhatsApp e diz-nos onde estás.','Message us on WhatsApp and tell us where you are.'],
 '¿Necesitas una grúa?':['Abschleppdienst nötig?','Besoin d’une dépanneuse ?','Ti serve un carro attrezzi?','Precisas de um reboque?','Need a tow truck?'],
 'Pedir grúa por WhatsApp':['Per WhatsApp anfordern','Demander par WhatsApp','Richiedilo su WhatsApp','Pedir reboque por WhatsApp','Request one on WhatsApp'],
 'Horario':['Öffnungszeiten','Horaires','Orari','Horário','Opening hours'],
@@ -55,6 +57,7 @@ const TEXTOS={
 'Cerrar el vídeo':['Video schliessen','Fermer la vidéo','Chiudi il video','Fechar o vídeo','Close the video'],
 'Fachada del taller Punto Hispano en Seuzach':['Fassade der Werkstatt Punto Hispano in Seuzach','Façade du garage Punto Hispano à Seuzach','Facciata dell’officina Punto Hispano a Seuzach','Fachada da oficina Punto Hispano em Seuzach','Front of the Punto Hispano garage in Seuzach'],
 'Mecánico cambiando un neumático':['Mechaniker beim Reifenwechsel','Mécanicien changeant un pneu','Meccanico che cambia uno pneumatico','Mecânico a mudar um pneu','Mechanic changing a tyre'],
-'Diagnóstico electrónico con tableta':['Elektronische Diagnose mit Tablet','Diagnostic électronique sur tablette','Diagnosi elettronica con tablet','Diagnóstico eletrónico com tablet','Electronic diagnostics with a tablet'],
+'Grúa del taller Punto Hispano':['Abschleppwagen der Werkstatt Punto Hispano','Dépanneuse du garage Punto Hispano','Carro attrezzi dell’officina Punto Hispano','Reboque da oficina Punto Hispano','Punto Hispano garage tow truck'],
+'Grúa del taller, vista por detrás':['Abschleppwagen der Werkstatt von hinten','Dépanneuse du garage vue de derrière','Carro attrezzi dell’officina visto da dietro','Reboque da oficina visto de trás','The garage tow truck seen from behind'],
 'Interior del taller, con un coche en el elevador':['Innenraum der Werkstatt mit einem Auto auf der Hebebühne','Intérieur du garage avec une voiture sur le pont','Interno dell’officina con un’auto sul ponte','Interior da oficina com um carro no elevador','Inside the garage, with a car on the lift']
 };
