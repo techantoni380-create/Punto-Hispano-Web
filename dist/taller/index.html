@@ -46,7 +46,16 @@ nav>a:hover::after,nav>a.on::after{content:"";position:absolute;left:-.85rem;rig
 .lang .flag{width:1.35rem;height:1.35rem}.lang .ch{width:1rem;height:1rem;margin-left:-.5rem}
 html[lang=es] .aes,html[lang=de] .ade{display:none}
 .menu{display:none}
-.hero{position:relative;height:32.25rem;background:#08090a url(cabecera.jpg) 0 0/cover;border-bottom:1px solid #77787a}
+.hero{position:relative;height:32.25rem;background:#08090a;border-bottom:1px solid #77787a}
+.fotos{position:absolute;inset:0;overflow:hidden}
+.tira{display:flex;height:100%;transition:transform .9s cubic-bezier(.65,0,.25,1)}
+.tira img{flex:0 0 100%;width:100%;height:100%;object-fit:cover}
+.pasos{position:absolute;z-index:2;right:1.4rem;bottom:.35rem;display:flex;align-items:center}
+.pasos button{height:28px;padding:0 4px;border:0;background:none}
+.pasos button::before{content:"";display:block;width:26px;height:4px;border-radius:2px;background:#fff;opacity:.55;box-shadow:0 0 5px #000}
+.pasos button[aria-current=true]::before{background:var(--red);opacity:1}
+.pasos .pausa::before{width:10px;height:12px;border-radius:0;opacity:.9;background:linear-gradient(90deg,#fff 3px,transparent 3px 7px,#fff 7px)}
+.pasos .pausa.on::before{background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
 .txt{position:absolute;left:3.6rem;top:5.5rem}
 .place{display:flex;align-items:center;gap:.75rem;margin-left:-.1rem}
 .place svg{width:1.7rem;height:1.7rem}
@@ -164,8 +173,9 @@ dialog button{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:
  nav{display:none;position:absolute;top:72px;left:0;right:0;margin:0;padding:8px 20px 18px;background:#101113;border-bottom:1px solid var(--line);font-size:18px}
  header.open nav{display:block}nav>a,.drop>a{height:48px;padding:0;border-bottom:1px solid #26272a}
  nav>a::after,.sub,.drop svg{display:none!important}
- .hero{height:auto;background:linear-gradient(transparent 0 200px,#08090a 330px),url(cabecera.jpg) 46% 0/auto 340px no-repeat,#08090a}
- .txt{position:static;padding:286px 20px 34px}.place{font-size:17px;text-shadow:0 0 8px #000,0 0 8px #000}
+ .hero{height:auto}.fotos{bottom:auto;height:340px}.fotos::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 200px,#08090a 330px)}
+ .tira img{object-position:var(--p) 0}.pasos{bottom:auto;top:244px;right:14px}
+ .txt{position:relative;left:0;top:0;padding:286px 20px 34px}.place{font-size:17px;text-shadow:0 0 8px #000,0 0 8px #000}
  h1{font-size:clamp(2.5rem,12.2vw,4.4rem);margin-top:12px}.lead{font-size:17px;margin-top:14px;line-height:1.4}
  .acts{display:grid;gap:12px;margin-top:22px}.btn{height:54px;font-size:17px}.btn svg{width:26px;height:26px}
  .feats{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;padding:22px 20px}
@@ -181,7 +191,7 @@ dialog button{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:
  .tow{display:grid;padding-block:30px}.tow h2{font-size:1.75rem;gap:12px}.tow h2 svg{width:44px;height:44px}
  .info{grid-template-columns:1fr;gap:30px;padding-block:38px}
 }
-@media(min-width:620px) and (max-width:1080px){.acts{display:flex}.cards{grid-template-columns:1fr 1fr}.hero{background-position:0 0,100% 0,0 0;background-size:auto,auto 340px,auto}}
+@media(min-width:620px) and (max-width:1080px){.acts{display:flex}.cards{grid-template-columns:1fr 1fr}.tira img{object-position:100% 0}}
 @media(max-width:1080px) and (orientation:portrait){dialog{width:min(92vw,48vh)}dialog video{aspect-ratio:9/16}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -212,7 +222,14 @@ dialog button{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:
 </div></header>
 
 <main>
-<div class="hero" id="inicio"><div class="txt">
+<div class="hero" id="inicio">
+<!-- Fotos de la cabecera: para cambiarlas, sustituye los archivos o el src. --p es la zona que se ve en el móvil. -->
+<div class="fotos"><div class="tira" id="tira">
+  <img src="cabecera.jpg" style="--p:46%" alt="Fachada del taller Punto Hispano en Seuzach">
+  <img src="cabecera-2.jpg" style="--p:50%" alt="Interior del taller, con un coche en el elevador">
+  <img src="cabecera-3.jpg" style="--p:44%" alt="El taller visto desde la calle">
+</div></div>
+<div class="pasos" id="pasos"></div><div class="txt">
   <p class="kick place"><svg class="" style="--w:1.5;--h:2" viewBox="0 0 192 256" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M 84.6 25.1 C 69.3 27, 53.3 34.7, 41.7 45.9 C 20.2 66.5, 11.7 99.3, 22.2 121.3 C 25.6 128.4, 39.9 150.8, 44 155.5 C 44.9 156.6, 50.1 164, 55.5 172 C 83.2 213, 89.7 221, 94.9 221 C 100 221, 101.9 219.4, 108 209.8 C 120.5 190.3, 123 186.6, 135.4 169 C 154.2 142.2, 155.9 139.5, 163.1 125.5 L 169.5 112.9 169.5 96.2 C 169.5 79.5, 169.5 79.5, 164.9 70 C 154.9 49.4, 133.7 30.7, 115.9 26.6 C 107.1 24.6, 94.1 24, 84.6 25.1 M 82.2 65.1 C 70.6 69.6, 59.5 84.6, 59.6 95.5 C 59.6 111.7, 79.8 131, 95.4 129.8 C 106.3 128.9, 121.4 118.1, 126.5 107.5 C 137.7 84.4, 107.2 55.2, 82.2 65.1"/></svg><span>Seuzach · Zürich · Winterthur</span></p>
   <h1><span data-de="Ihr Auto,<br>in den besten">Tu coche,<br>en las mejores</span> <em data-de="Händen.">manos.</em></h1>
   <p class="lead" data-de="Reifen, Wartung, Reparatur<br>und Fahrzeugprüfung in der Schweiz.">Neumáticos, mantenimiento, reparación<br>e inspección de vehículos en Suiza.</p>
@@ -284,6 +301,15 @@ t.forEach(e=>e.es=e.innerHTML);
 const idioma=l=>{root.lang=l;t.forEach(e=>e.innerHTML=l==='de'?e.dataset.de:e.es);
 w.forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(l==='de'?a.dataset.wade:a.dataset.wa);a.target='_blank';a.rel='noopener'});
 $('lang').setAttribute('aria-label',l==='de'?'En español':'Auf Deutsch')};
+// Fotos de la cabecera: pasan solas en horizontal. Para cambiar el ritmo, cambia SEG.
+const SEG=5,tira=$('tira'),fotos=[...tira.children],pasos=$('pasos'),nodo=(c,n)=>{const b=document.createElement('button');b.type='button';b.className=c;b.setAttribute('aria-label',n);pasos.append(b);return b};
+let n=0,reloj,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const copia=fotos[0].cloneNode();copia.alt='';copia.setAttribute('aria-hidden','true');tira.append(copia); // para volver a la primera sin salto atrás
+const puntos=fotos.map((f,i)=>{const b=nodo('','Foto '+(i+1));b.onclick=()=>va(i);return b}),pausa=nodo('pausa','Parar o seguir');
+const pon=(i,anima=true)=>{tira.style.transition=anima?'':'none';tira.style.transform=`translateX(${-100*i}%)`;if(!anima)tira.offsetWidth};
+const cuenta=()=>{clearTimeout(reloj);if(!quieto&&!document.hidden)reloj=setTimeout(()=>va(n+1),SEG*1000)};
+const va=i=>{if(n===fotos.length){pon(0,false);if(i>n)i-=n}n=i;pon(n);puntos.forEach((b,k)=>b.setAttribute('aria-current',k===n%fotos.length));pausa.classList.toggle('on',quieto);cuenta()};
+pausa.onclick=()=>{quieto=!quieto;pausa.classList.toggle('on',quieto);cuenta()};document.addEventListener('visibilitychange',cuenta);va(0);
 idioma('es');$('lang').onclick=()=>idioma(root.lang==='es'?'de':'es');
 const cab=$('cab'),abre=s=>{cab.classList.toggle('open',s);$('menu').setAttribute('aria-expanded',s)};
 $('menu').onclick=()=>abre(!cab.classList.contains('open'));$('nav').onclick=e=>{if(e.target.closest('a'))abre(false)};
