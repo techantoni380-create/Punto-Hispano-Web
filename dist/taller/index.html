@@ -83,12 +83,27 @@ h2{font-size:2.72rem;line-height:.97}
 .card span{position:absolute;z-index:1;left:1.6rem;right:.4rem;bottom:.75rem;display:flex;align-items:center;gap:1.15rem;font-size:max(13px,1.17rem);line-height:1.13}
 .card b{font-weight:600;font-stretch:86%;text-shadow:0 0 .5rem #000}
 .card svg{width:2.5rem;height:2.5rem}
-/* marcas */
-.marcas{display:flex;align-items:center;min-height:4.8rem;background:linear-gradient(90deg,#0b0c0d,#16171a 50%,#0b0c0d);border-bottom:1px solid #44454a}
-.marcas p{padding-left:.25rem;font-weight:600;font-stretch:86%;font-size:max(13px,1.28rem);line-height:1.17;text-transform:uppercase;white-space:nowrap}
-.marcas i{width:2px;height:2.6rem;margin:0 3.6rem 0 2.6rem;background:var(--red);transform:rotate(8deg)}
-.marcas div{flex:1;margin-right:2rem;display:flex;align-items:center;justify-content:space-between}
-.marcas img{height:2.25rem;width:auto}.marcas img[alt=Michelin]{height:4.1rem}
+/* marcas: carrusel con luces LED */
+.marcas{position:relative;display:grid;grid-template-columns:23.4rem 1fr;align-items:center;background:#060708}
+.marcas p{padding-left:3.9rem;font-weight:550;font-stretch:80%;font-size:max(13px,1.35rem);line-height:1.12;text-transform:uppercase;white-space:nowrap}
+.marcas p::first-line{letter-spacing:-.045em}
+.led{position:relative;overflow:hidden;padding:.9rem 0 .95rem;background:radial-gradient(#ffffff12 1px,transparent 1.4px) 0 0/7px 7px,radial-gradient(60% 90% at 50% 50%,#3a0508,#0a0708 75%)}
+.marcas::before,.marcas::after{content:"";position:absolute;z-index:2;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent 0 40%,#fff 50%,transparent 60%) 0 0/45% 100% no-repeat,#ff0f16;box-shadow:0 0 6px #ff0f16,0 0 18px #ff0f16,0 0 38px #ff0f1699;animation:luz 4.5s linear infinite}
+.marcas::before{top:0}.marcas::after{bottom:0;animation-direction:reverse}
+@keyframes luz{from{background-position:-90% 0,0 0}to{background-position:190% 0,0 0}}
+.cinta{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7% 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7% 93%,transparent)}
+.riel{display:flex;width:max-content;animation:pasa var(--d,60s) linear infinite}
+.alt .riel{animation-direction:reverse}
+.led:hover .riel{animation-play-state:paused}
+@keyframes pasa{to{transform:translateX(calc(-100%/var(--n,2)))}}
+.cinta ul{display:flex;flex:none;align-items:center}
+.cinta li{display:grid;justify-items:center;align-items:center;flex:none;transition:filter .2s}
+.cinta img{display:block;height:auto;filter:drop-shadow(0 0 3px #ffffffb0) drop-shadow(0 0 11px #ff2a30)}
+.gomas li{height:4.3rem;padding:0 2.6rem}.gomas img{width:calc(var(--m)*1rem)}
+.gomas li:nth-child(1){--m:10.1}.gomas li:nth-child(2){--m:7.4}.gomas li:nth-child(3){--m:10.5}.gomas li:nth-child(4){--m:10.7}.gomas li:nth-child(5){--m:7.8}.gomas li:nth-child(6){--m:11}
+.coches li{grid-template-rows:3.3rem auto;gap:.45rem;padding:.55rem 1.7rem 0;min-width:7.4rem}.coches img{width:calc(var(--a)*1rem)}
+.coches span{font-size:max(11px,.86rem);line-height:1.2;color:#d9dadd;text-shadow:0 0 8px #ff2a30}
+.cinta li:hover{filter:brightness(1.25) drop-shadow(0 0 8px #ff0f16)}
 /* resto */
 .about{display:grid;grid-template-columns:1fr 1fr;align-items:center;border-bottom:1px solid #44454a}
 .about img{display:block;width:100%;height:26rem;object-fit:cover;object-position:40% 35%}
@@ -154,13 +169,6 @@ dialog button{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:
  .card:nth-child(3){--l:1.5rem;--t:4.1rem;--i:.3rem}
  .card:nth-child(4){--l:1.32rem;--t:4.2rem;--i:.18rem}
  .card:nth-child(5){--l:1.3rem;--t:4.3rem;--i:.18rem}
- .marcas{display:block;position:relative;height:4.8rem;min-height:0;padding:0}
- .marcas p{position:absolute;left:3.9rem;top:.97rem;padding:0;font-size:max(12px,1.35rem);line-height:1.5rem;font-stretch:80%;font-weight:550}.marcas p::first-line{letter-spacing:-.045em}
- .marcas i{position:absolute;left:21.8rem;top:1.05rem;margin:0}
- .marcas div{position:absolute;left:25.25rem;right:3.8125rem;top:0;height:100%;margin:0}
- .marcas img{position:relative}
- .marcas img,.marcas img[alt=Michelin]{height:auto;width:calc(var(--m)*1rem)}
- .marcas img:nth-child(1){--m:10.125}.marcas img:nth-child(2){--m:8.0625;margin-top:-.25rem;left:-.17rem}.marcas img:nth-child(3){--m:10.5;left:-.11rem}.marcas img:nth-child(4){--m:10.6875;left:.14rem}.marcas img:nth-child(5){--m:7.8125;margin-top:-.15rem;left:.2rem}.marcas img:nth-child(6){--m:11}
 }
 /* móvil y tableta */
 @media(max-width:1080px){
@@ -184,16 +192,15 @@ dialog button{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:
  .cards{grid-template-columns:1fr;gap:10px}
  .card{height:62px;border:1px solid #333438;border-radius:8px;background:linear-gradient(#1b1c1f,#131416)}.card img,.card::after{display:none}
  .card span{inset:0;padding:0 16px;font-size:17px;gap:16px}.card br{display:none}.card svg{width:32px;height:32px}
- .marcas{display:block;padding-block:24px}.marcas i{display:none}.marcas p{padding:0;font-size:17px;white-space:normal}
- .marcas div{margin-right:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px 22px;margin-top:18px;justify-items:center}
- .marcas img,.marcas img[alt=Michelin]{width:100%;height:46px;object-fit:contain}
+ .marcas{display:block;padding-top:26px}.marcas p{padding:0 20px 18px;font-size:17px}.led{padding:14px 0 16px}
+ .cinta li{font-size:12px}.gomas li{padding:0 22px}.coches li{padding:9px 14px 0;min-width:104px}
  .about{grid-template-columns:1fr}.about img{height:270px}.about div{padding:30px 20px 36px}
  .tow{display:grid;padding-block:30px}.tow h2{font-size:1.75rem;gap:12px}.tow h2 svg{width:44px;height:44px}
  .info{grid-template-columns:1fr;gap:30px;padding-block:38px}
 }
 @media(min-width:620px) and (max-width:1080px){.acts{display:flex}.cards{grid-template-columns:1fr 1fr}.tira img{object-position:100% 0}}
 @media(max-width:1080px) and (orientation:portrait){dialog{width:min(92vw,48vh)}dialog video{aspect-ratio:9/16}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.riel,.marcas::before,.marcas::after{animation:none!important}.cinta{overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -258,15 +265,60 @@ dialog button{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:
   </div>
 </section>
 
-<section class="marcas pad" id="marcas">
-  <p data-de="Wir arbeiten mit<br>den führenden Marken">Trabajamos con<br>las principales marcas</p><i></i>
-  <div>
-    <img src="m-goodyear.svg" alt="Goodyear">
-    <img src="m-michelin.svg" alt="Michelin">
-    <img src="m-yokohama.svg" alt="Yokohama">
-    <img src="m-firestone.svg" alt="Firestone">
-    <img src="m-pirelli.svg" alt="Pirelli">
-    <img src="m-bridgestone.svg" alt="Bridgestone">
+<section class="marcas" id="marcas">
+  <p data-de="Wir arbeiten mit<br>den führenden Marken">Trabajamos con<br>las principales marcas</p>
+  <!-- Carrusel: para quitar o añadir una marca, borra o copia una línea <li>. Las copias para el giro las hace el JavaScript. -->
+  <div class="led">
+    <div class="cinta" data-v="38"><ul class="gomas">
+      <li><img src="m-goodyear.svg" alt="Goodyear"></li>
+      <li><img src="m-michelin.svg" alt="Michelin"></li>
+      <li><img src="m-yokohama.svg" alt="Yokohama"></li>
+      <li><img src="m-firestone.svg" alt="Firestone"></li>
+      <li><img src="m-pirelli.svg" alt="Pirelli"></li>
+      <li><img src="m-bridgestone.svg" alt="Bridgestone"></li>
+    </ul></div>
+    <div class="cinta alt" data-v="46"><ul class="coches">
+      <li><img src="c-volkswagen.svg" alt="" style="--a:2.75"><span>Volkswagen</span></li>
+      <li><img src="c-mercedes.svg" alt="" style="--a:2.75"><span>Mercedes-Benz</span></li>
+      <li><img src="c-skoda.svg" alt="" style="--a:2.75"><span>Škoda</span></li>
+      <li><img src="c-bmw.svg" alt="" style="--a:2.75"><span>BMW</span></li>
+      <li><img src="c-toyota.svg" alt="" style="--a:3.34"><span>Toyota</span></li>
+      <li><img src="c-porsche.svg" alt="" style="--a:2.38"><span>Porsche</span></li>
+      <li><img src="c-audi.svg" alt="" style="--a:4.68"><span>Audi</span></li>
+      <li><img src="c-dacia.svg" alt="" style="--a:4.70"><span>Dacia</span></li>
+      <li><img src="c-volvo.svg" alt="" style="--a:2.75"><span>Volvo</span></li>
+      <li><img src="c-renault.svg" alt="" style="--a:2.32"><span>Renault</span></li>
+      <li><img src="c-ferrari.svg" alt="" style="--a:2.19"><span>Ferrari</span></li>
+      <li><img src="c-seat.svg" alt="" style="--a:2.91"><span>SEAT</span></li>
+      <li><img src="c-cupra.svg" alt="" style="--a:3.14"><span>CUPRA</span></li>
+      <li><img src="c-ford.svg" alt="" style="--a:4.49"><span>Ford</span></li>
+      <li><img src="c-tesla.svg" alt="" style="--a:2.75"><span>Tesla</span></li>
+      <li><img src="c-hyundai.svg" alt="" style="--a:3.84"><span>Hyundai</span></li>
+      <li><img src="c-landrover.svg" alt="" style="--a:3.79"><span>Land Rover</span></li>
+      <li><img src="c-fiat.svg" alt="" style="--a:2.75"><span>Fiat</span></li>
+      <li><img src="c-peugeot.svg" alt="" style="--a:2.62"><span>Peugeot</span></li>
+      <li><img src="c-maserati.svg" alt="" style="--a:2.16"><span>Maserati</span></li>
+      <li><img src="c-kia.svg" alt="" style="--a:4.70"><span>Kia</span></li>
+      <li><img src="c-mini.svg" alt="" style="--a:4.15"><span>MINI</span></li>
+      <li><img src="c-citroen.svg" alt="" style="--a:2.47"><span>Citroën</span></li>
+      <li><img src="c-jaguar.svg" alt="" style="--a:4.10"><span>Jaguar</span></li>
+      <li><img src="c-opel.svg" alt="" style="--a:3.49"><span>Opel</span></li>
+      <li><img src="c-mazda.svg" alt="" style="--a:3.07"><span>Mazda</span></li>
+      <li><img src="c-lamborghini.svg" alt="" style="--a:2.55"><span>Lamborghini</span></li>
+      <li><img src="c-suzuki.svg" alt="" style="--a:2.74"><span>Suzuki</span></li>
+      <li><img src="c-nissan.svg" alt="" style="--a:3.01"><span>Nissan</span></li>
+      <li><img src="c-alfaromeo.svg" alt="" style="--a:2.75"><span>Alfa Romeo</span></li>
+      <li><img src="c-honda.svg" alt="" style="--a:3.05"><span>Honda</span></li>
+      <li><img src="c-bentley.svg" alt="" style="--a:4.70"><span>Bentley</span></li>
+      <li><img src="c-jeep.svg" alt="" style="--a:4.33"><span>Jeep</span></li>
+      <li><img src="c-subaru.svg" alt="" style="--a:3.60"><span>Subaru</span></li>
+      <li><img src="c-astonmartin.svg" alt="" style="--a:4.70"><span>Aston Martin</span></li>
+      <li><img src="c-mitsubishi.svg" alt="" style="--a:2.96"><span>Mitsubishi</span></li>
+      <li><img src="c-smart.svg" alt="" style="--a:2.85"><span>smart</span></li>
+      <li><img src="c-lexus.svg" alt="" style="--a:3.27"><span>Lexus</span></li>
+      <li><img src="c-mg.svg" alt="" style="--a:2.80"><span>MG</span></li>
+      <li><img src="c-polestar.svg" alt="" style="--a:2.73"><span>Polestar</span></li>
+    </ul></div>
   </div>
 </section>
 
@@ -288,7 +340,7 @@ dialog button{position:absolute;top:12px;right:12px;z-index:1;width:44px;height:
 </section>
 </main>
 
-<footer class="pad"><span data-de="PH Autoservice, ein Unternehmen der Gruppe Punto Hispano">PH Autoservice, del grupo Punto Hispano</span><a href="https://techantoni380-create.github.io/Punto-Hispano-Web/" target="_blank" rel="noopener" data-de="Zu Punto Hispano">Ir a Punto Hispano</a></footer>
+<footer class="pad"><span data-de="PH Autoservice, ein Unternehmen der Gruppe Punto Hispano">PH Autoservice, del grupo Punto Hispano</span><span data-de="Freie Werkstatt. Marken und Logos gehören ihren jeweiligen Inhabern.">Taller independiente. Las marcas y los logotipos pertenecen a sus propietarios.</span><a href="https://techantoni380-create.github.io/Punto-Hispano-Web/" target="_blank" rel="noopener" data-de="Zu Punto Hispano">Ir a Punto Hispano</a></footer>
 
 <dialog id="video" aria-label="Vídeo del taller">
   <button type="button" id="cerrar" aria-label="Cerrar el vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6l-12 12" /><path d="M6 6l12 12" /></svg></button>
@@ -301,6 +353,12 @@ t.forEach(e=>e.es=e.innerHTML);
 const idioma=l=>{root.lang=l;t.forEach(e=>e.innerHTML=l==='de'?e.dataset.de:e.es);
 w.forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(l==='de'?a.dataset.wade:a.dataset.wa);a.target='_blank';a.rel='noopener'});
 $('lang').setAttribute('aria-label',l==='de'?'En español':'Auf Deutsch')};
+// Carrusel de marcas: repite la lista hasta llenar la pantalla y gira sin saltos. data-v = velocidad en px/s.
+const quietas=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.cinta').forEach(c=>{const l=c.firstElementChild,r=document.createElement('div');r.className='riel';c.append(r);r.append(l);
+if(quietas)return;const a=l.offsetWidth,n=Math.ceil(Math.max(c.offsetWidth,screen.width)/a)+1;
+for(let i=1;i<n;i++){const k=l.cloneNode(true);k.setAttribute('aria-hidden','true');k.querySelectorAll('img').forEach(x=>x.alt='');r.append(k)}
+r.style.setProperty('--n',n);r.style.setProperty('--d',a/c.dataset.v+'s')});
 // Fotos de la cabecera: pasan solas en horizontal. Para cambiar el ritmo, cambia SEG.
 const SEG=5,tira=$('tira'),fotos=[...tira.children],pasos=$('pasos'),nodo=(c,n)=>{const b=document.createElement('button');b.type='button';b.className=c;b.setAttribute('aria-label',n);pasos.append(b);return b};
 let n=0,reloj,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
