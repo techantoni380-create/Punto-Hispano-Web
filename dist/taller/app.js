@@ -37,6 +37,13 @@ const cab=$('cab'),abre=s=>{cab.classList.toggle('open',s);$('menu').setAttribut
 // Al bajar, el logo se encoge para no montarse sobre el contenido.
 const baja=()=>cab.classList.toggle('baja',scrollY>8);addEventListener('scroll',baja,{passive:true});baja();
 $('menu').onclick=()=>abre(!cab.classList.contains('open'));$('nav').onclick=e=>{if(e.target.closest('a'))abre(false)};
+if($('fun')){// Fotos de Ubicación: se funden una con otra. SEG es lo que se ve cada una, sin contar el fundido.
+const SEG=3,caja=$('fun'),fotos=[...caja.querySelectorAll('img')],pasos=caja.querySelector('.pasos');let n=0,reloj,visible=false,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const nodo=(c,t)=>{const b=document.createElement('button');b.type='button';b.className=c;b.setAttribute('aria-label',t);pasos.append(b);return b};
+const puntos=fotos.map((f,i)=>{const b=nodo('','Foto '+(i+1));b.onclick=()=>va(i);return b}),pausa=nodo('pausa','Parar o seguir');
+const cuenta=()=>{clearTimeout(reloj);if(!quieto&&visible&&!document.hidden)reloj=setTimeout(()=>{const s=(n+1)%fotos.length;fotos[s].complete&&fotos[s].naturalWidth?va(s):cuenta()},SEG*1000+900)};
+const va=i=>{n=i;fotos.forEach((f,k)=>{f.classList.toggle('on',k===n);f.setAttribute('aria-hidden',k!==n)});puntos.forEach((b,k)=>b.setAttribute('aria-current',k===n));pausa.classList.toggle('on',quieto);cuenta()};
+pausa.onclick=()=>{quieto=!quieto;va(n)};document.addEventListener('visibilitychange',cuenta);new IntersectionObserver(e=>{visible=e[0].isIntersecting;cuenta()},{threshold:.2}).observe(caja);va(0)}
 // Menú: subraya la sección en la que estás. Al pulsar una opción manda esa, hasta que muevas la página.
 const opc=[...document.querySelectorAll('nav>a,.drop>a')],marca=id=>opc.forEach(a=>{const si=a.hash==='#'+id;a.classList.toggle('on',si);si?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
 if(document.body.dataset.serv)marca('servicios');else{let fijo=location.hash.slice(1);

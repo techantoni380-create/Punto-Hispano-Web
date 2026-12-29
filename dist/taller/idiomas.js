@@ -45,6 +45,8 @@ const TEXTOS={
 'Taller independiente. Las marcas y los logotipos pertenecen a sus propietarios.':['Freie Werkstatt. Marken und Logos gehören ihren jeweiligen Inhabern.','Garage indépendant. Les marques et les logos appartiennent à leurs propriétaires.','Officina indipendente. I marchi e i loghi appartengono ai rispettivi proprietari.','Oficina independente. As marcas e os logótipos pertencem aos seus proprietários.','Independent garage. Brands and logos belong to their respective owners.'],
 'Ir a Punto Hispano':['Zu Punto Hispano','Aller sur Punto Hispano','Vai a Punto Hispano','Ir para a Punto Hispano','Go to Punto Hispano'],
 // Fichas de servicio.
+'BMW negro delante del taller Punto Hispano':['Schwarzer BMW vor der Werkstatt Punto Hispano','BMW noire devant le garage Punto Hispano','BMW nera davanti all’officina Punto Hispano','BMW preto em frente à oficina Punto Hispano','Black BMW outside the Punto Hispano garage'],
+'Dodge negro dentro del taller Punto Hispano':['Schwarzer Dodge in der Werkstatt Punto Hispano','Dodge noire dans le garage Punto Hispano','Dodge nera dentro l’officina Punto Hispano','Dodge preto dentro da oficina Punto Hispano','Black Dodge inside the Punto Hispano garage'],
 'Llamar':['Anrufen','Appeler','Chiama','Ligar','Call'],
 'Qué incluye':['Das gehört dazu','Ce qui est inclus','Cosa comprende','O que inclui','What’s included'],
 'Bueno saber':['Gut zu wissen','Bon à savoir','Buono a sapersi','Bom saber','Good to know'],
